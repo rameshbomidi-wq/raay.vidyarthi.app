@@ -3,6 +3,7 @@
 చివరి అప్‌డేట్: 2026-11-18 • 1వ తరగతి సెమ్-2 (పని జరుగుతోంది)
 
 ## ఇప్పుడు నడుస్తున్న పని
+- 2026-11-30 (APPV 2026.11.30-1): ✅ హోమ్ “రా” (3వ తరగతి) లో 2 కొత్త వర్క్‌బుక్ జవాబుల టూల్స్ – tnotes/3/Class3-Sem2-Telugu-L7-Padyaratnalu-Workbook-Answers.html (సాధనపత్రాలు 1–8 + నేనేమి నేర్చుకున్నాను, పుటలు 11–19), tnotes/3/Class3-Sem2-English-U5-Good-Samaritan-Workbook-Answers.html (Worksheets 5.1–5.10, పుటలు 42–52); పుట బొమ్మలు లోపలే. మూలం scratch /home/claude/gen (repo లో లేదు).
 - 2026-11-23 (APPV 2026.11.23-1): ✅ ఆటలు పేజీలో 🔤 ఇంగ్లీష్ పదాలు నేర్చుకుందాం (English Word List 1-8, 651 పదాలు) – games/English-Word-List-AP-1-8-Tool.html, wlCard. Playwright: కార్డు → టూల్ → బ్యాక్ ✅.
 - 2026-11-22 (APPV 2026.11.22-2): యూజర్ పంపిన class_4_non_languages_sem_2.pdf (306 పుటలు, గణితం 1–186 + EVS 187–297, ద్విభాషా) = ముందే వాడిన పుస్తకం → 4వ సెమ్-2 గణితం ma5–ma9, EVS ev7–ev11 ముందే పూర్తి; కొత్త పని లేదు. ACAL 4వ సెమ్-1 తెలుగు పేర్లు సరిచేశాను (గోపాల్ తెలివి, దేశమును ప్రేమించుమన్నా, పరివర్తన, సత్యమహిమ). ⏭ 4వ తరగతి మిగిలినది: English Blossoms-4 సెమ్-2 (en5 The Magic Fish, en6 The Seed of Truth, en7 Birbal Caught the Thief, en8 The Tree and the River) – Languages సెమ్-2 PDF కావాలి.
 - 2026-11-21: ✅ Mission March టూల్ (ssc/Mission-March-SSC-2027-Action-Plan-Tool.html) లో ఫేజ్-II రివిజన్ – మెనూ 🔁 (p-ph2, `PH2`/`ph2Day`/`ph2`), హోమ్ 30-11 తర్వాత ఈరోజు పీరియడ్లు; యూజర్‌కు ఫైల్ పంపాను.
