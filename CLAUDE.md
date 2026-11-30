@@ -216,6 +216,8 @@
 
 - 🔤 2026.11.23-1 (యూజర్): ఆటలు పేజీలో బాల శిక్ష కార్డు కింద `wlCard()` → `games/English-Word-List-AP-1-8-Tool.html` (AP Word List 1-8 PDF నుండి 651 పదాలు, 7 విభాగాలు; ఉచ్చారణ/అర్థం తెలుగు సరిచేసినవి; నేర్చుకో (ఫోనిక్స్ రంగులు, TTS) / పట్టిక+ప్రింట్ / క్విజ్ 3 రకాలు / స్పెల్లింగ్; `rvBack` ఉంది). offFiles లో కూడా. మూలం scratch words.txt + template.html (repo లో లేవు) – మార్పులు నేరుగా ఈ ఫైల్‌లో (`const DATA=` JSON).
 
+- 🎯 2026.11.30-2 (యూజర్ LEAP వీడియో): ఆటలు పేజీలో బాల శిక్ష కార్డు పైన `lpCard()` – **1–5 తరగతులకు మాత్రమే** → `games/LEAP-Random-20-Types-Assessment-Practice-Tool.html?c=<తరగతి>` (LEAP app లాంటి 21 రకాలు: తెలుగు 7, English 8, గణితం 6; ప్రతిసారి random; Correct/Incorrect, Record, ఫలితం/చరిత్ర/CSV; `rvBack`). offFiles లో c≤5 కి. కంటెంట్ (పదాలు/పేరాలు) ఆ ఫైల్ CONTENT BANKS లో.
+
 - 🖼 2026.11.19-5 (యూజర్: ఫ్లాష్ ఫోటో బ్లర్): కారణం – ఫ్లాష్ ఫోటో రికార్డులోనే ≤17.5KB base64 (`shrinkImage`, 720px→చిన్నది). ఇప్పుడు `addPhoto`: ఆన్‌లైన్ సింక్ టీచర్ (`ansCanUp`) అయితే `phHQ` (1600px, q .85→) → `ansUpload` (Drive, `thumbnail…sz=w1600`) → రికార్డు `url` + చిన్న `img` (evSmall 8500, నెట్ లేనప్పుడు fallback); లేకపోతే పాత పద్ధతి. `slidesHtml` ఇప్పుడు url ముందు (onerror → data-fb చిన్నది); `imgSrc` Drive sz w1600. పాత ఫోటోలు బ్లర్‌గానే – తొలగించి మళ్ళీ జోడించాలి.
 
 ## పరీక్ష
