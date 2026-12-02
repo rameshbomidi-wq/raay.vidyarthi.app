@@ -343,6 +343,14 @@ const SUBJ=['తెలుగు','గణితం','English'];const SC=['తె'
 let profs=store.get('kprofs',[]),prog=store.get('kprog',{}),me=store.get('kme',''),kopen=store.get('kopen',false);
 const saveP=()=>{store.set('kprofs',profs);store.set('kprog',prog)};
 const P=()=>profs.find(p=>p.id===me);
+/* రాయ్ విద్యార్థి యాప్ లోపల: లాగిన్ అయిన విద్యార్థి ఆటో, ఫలితాలు టీచర్‌కు (results kind 'gfln') */
+const KCL=[1,2];
+const APP=(()=>{try{const w=window.parent;if(!w||w===window)return null;const S=w.eval('typeof S!=="undefined"?S:null');if(S&&S.cur&&S.cur.n&&!(S.cfg&&S.cfg.isT)&&typeof w.put==='function')return{S,put:(c,r)=>w.put(c,r)}}catch(e){}return null})();
+function kh(s){let h=2166136261;for(const ch of s){h^=ch.codePointAt(0);h=Math.imul(h,16777619)}return(h>>>0).toString(36)}
+function mergeProg(a,b){const o=JSON.parse(JSON.stringify(a||{}));for(const d in (b||{})){if(!(+d>=1&&+d<=75))continue;o[d]=o[d]||{};for(const si of [0,1,2]){const r=b[d]&&b[d][si];if(r&&typeof r==='object'&&(!o[d][si]||(+r.ok||0)>(+o[d][si].ok||0)))o[d][si]={ok:+r.ok||0,n:+r.n||0,st:Math.max(1,Math.min(3,+r.st||1)),at:String(r.at||'')}}}return o}
+let appP=null;
+if(APP){try{const c=+APP.S.cur.c,n=String(APP.S.cur.n).trim();if(KCL.includes(c)&&n){const id='app_'+kh(c+'|'+n);let p=profs.find(x=>x.id===id);if(!p){p={id,n,c,g:[0,1,2].map(()=>Math.max(0,Math.min(2,c-KCL[0]))),app:1};profs.push(p)}const r=(APP.S.results||[]).find(x=>x&&x.id==='gfln_'+id&&!x.del);if(r){prog[id]=mergeProg(prog[id],r.prog);if(Array.isArray(r.g)&&r.g.length===3)p.g=r.g.map(v=>Math.max(0,Math.min(2,+v||0)))}appP=p;me=id;saveP()}}catch(e){}}
+function appSync(){if(!appP)return;try{APP.put('results',{id:'gfln_'+appP.id,kind:'gfln',app:'gfln-student',n:appP.n,c:appP.c,g:appP.g.slice(),prog:JSON.parse(JSON.stringify(prog[appP.id]||{})),d:new Date().toISOString()})}catch(e){}}
 const EMO={};PICS.forEach(([w,e])=>EMO[w]=e);Object.values(AZ).forEach(([w,e])=>EMO[w]=e);Object.values(THEMES).forEach(v=>{if(typeof v!=='string')v.forEach(([w,e])=>EMO[w]=e)});
 const em=w=>EMO[w]?`<span class="em">${EMO[w]}</span>`:'';
 let view='who',kd=1,ksub=0,kq=null;
@@ -354,20 +362,22 @@ function say(t,lang){try{const u=new SpeechSynthesisUtterance(t);u.lang=lang;u.r
 const canSay=typeof speechSynthesis!=='undefined';
 const spk=(t,l)=>canSay?`<button class="spk" data-t="${esc(t)}" data-l="${l}" aria-label="వినండి">🔊</button>`:'';
 /* ---- screens ---- */
+const HASC=/[?&]c=/.test(location.search);
 const QC=(()=>{try{const c=+new URLSearchParams(location.search).get('c');return [1,2].includes(c)?c:1}catch(e){return 1}})();
-function whoHTML(){return`<section class="who"><h1>నమస్తే! 👋</h1><p class="lead">నీ పేరు నొక్కు</p><div class="plist">${profs.map(p=>`<button class="pcard" data-id="${p.id}"><span class="av">${esc(p.n.slice(0,1))}</span><b>${esc(p.n)}</b><small>${p.c}వ తరగతి · ⭐ ${totStars(p.id)}</small></button>`).join('')}</div>
- <details class="newp"${profs.length?'':' open'}><summary>+ కొత్త విద్యార్థి</summary>
+let wc=HASC?QC:(KCL.includes(+store.get('kwc',0))?+store.get('kwc',0):QC);
+function whoHTML(){return`<section class="who"><h1>నమస్తే! 👋</h1>${HASC?`<p class="lead">${QC}వ తరగతి · నీ పేరు నొక్కు</p>`:`<div class="seg wcl" id="wCls">${KCL.map(c=>`<button data-c="${c}" class="${c===wc?'on':''}">${c}వ తరగతి</button>`).join('')}</div><p class="lead">నీ పేరు నొక్కు</p>`}<div class="plist">${profs.filter(p=>p.c===wc).map(p=>`<button class="pcard" data-id="${p.id}"><span class="av">${esc(p.n.slice(0,1))}</span><b>${esc(p.n)}</b><small>${p.c}వ తరగతి · ⭐ ${totStars(p.id)}</small></button>`).join('')}</div>
+ ${profs.some(p=>p.c===wc)?'':`<p class="small">${wc}వ తరగతిలో ఇంకా ఎవరూ లేరు</p>`}<details class="newp"${profs.some(p=>p.c===wc)?'':' open'}><summary>+ కొత్త విద్యార్థి</summary>
  <label>నీ పేరు<input id="nName" maxlength="30" autocomplete="off"></label>
- <label>తరగతి<div class="seg" id="nCls">${[1,2].map(c=>`<button data-c="${c}" class="${c===QC?'on':''}">${c}వ తరగతి</button>`).join('')}</div></label>
+ <p class="small">తరగతి: <b>${wc}వ తరగతి</b></p>
  <p class="small">టీచర్ చెప్పిన సమూహం (తెలియకపోతే అలాగే వదిలేయి):</p>
- <div class="grow">${SUBN.map((s,i)=>`<label>${s}<select id="nG${i}">${GSHORT.map((g,j)=>`<option value="${j}"${j===QC-1?' selected':''}>${g}</option>`).join('')}</select></label>`).join('')}</div>
+ <div class="grow">${SUBN.map((s,i)=>`<label>${s}<select id="nG${i}">${GSHORT.map((g,j)=>`<option value="${j}"${j===Math.max(0,Math.min(2,wc-KCL[0]))?' selected':''}>${g}</option>`).join('')}</select></label>`).join('')}</div>
  <button class="big go" id="nAdd">ప్రారంభిద్దాం →</button><p id="nMsg" class="small"></p></details></section>`}
 function homeHTML(){const p=P();const ti=todayIndex();const st=totStars(p.id);const dd=Array.from({length:75},(_,i)=>i+1).filter(d=>dayDone(p.id,d)).length;
  return`<section class="home"><div class="hi"><div><h1>హాయ్ ${esc(p.n)}!</h1><p class="small">${p.c}వ తరగతి · తెలుగు: ${GSHORT[p.g[0]]} · గణితం: ${GSHORT[p.g[1]]} · English: ${GSHORT[p.g[2]]}</p></div><div class="score"><b>⭐ ${st}</b><small>${dd}/75 రోజులు</small></div></div>
  <button class="today" data-d="${ti}"><small>ఈ రోజు పాఠం</small><b>Day ${ti}</b><span>${fmt(DATES[ti-1])} · ${TEL_WD[DATES[ti-1].getDay()]}వారం</span><em>${dayDone(p.id,ti)?'పూర్తైంది ✓ — మళ్ళీ ఆడు':'ప్రారంభించు →'}</em></button>
  <div class="badges">${[5,15,30,45,60,75].map(n=>`<span class="bdg${dd>=n?' got':''}">${dd>=n?'🏅':'🔒'}<small>${n} రోజులు</small></span>`).join('')}</div>
  <h2>నా 75 రోజుల దారి</h2><div class="path">${Array.from({length:75},(_,i)=>{const d=i+1,s=starsOf(p.id,d),lk=!unlocked(d);return`<button class="stone${d===ti?' now':''}${dayDone(p.id,d)?' done':''}${lk?' lock':''}" data-d="${d}" ${lk?'aria-disabled="true"':''}><b>${lk?'🔒':d}</b><small>${s?'⭐'.repeat(s>=7?3:s>=4?2:1):fmtS(DATES[i])}</small></button>`}).join('')}</div>
- <div class="foot"><button class="lnk" id="toWho">← వేరే పేరు</button><button class="lnk" id="toCode">టీచర్‌కి నా ఫలితాలు</button><button class="lnk" id="toSet">టీచర్ సెట్టింగ్స్</button></div></section>`}
+ ${appP?'<p class="small appok">📲 రాయ్ విద్యార్థి యాప్‌తో కలిపాను – నీ ఫలితాలు ఆటోగా టీచర్‌కు చేరుతాయి.</p>':''}<div class="foot">${appP?'':'<button class="lnk" id="toWho">← వేరే పేరు</button>'}<button class="lnk" id="toCode">టీచర్‌కి నా ఫలితాలు</button><button class="lnk" id="toSet">టీచర్ సెట్టింగ్స్</button></div></section>`}
 function dayHTML(){const p=P(),d=kd,g=p.g[ksub];const x=((prog[p.id]||{})[d]||{});
  const tabs=`<div class="stabs">${SUBN.map((s,i)=>`<button class="st ${SCOL[i]}${i===ksub?' on':''}" data-s="${i}">${s}${x[i]?` <small>${'⭐'.repeat(x[i].st)}</small>`:''}</button>`).join('')}</div>`;
  const body=[kTel,kMat,kEng][ksub](d,g);
@@ -400,7 +410,7 @@ function quizHTML(){const q=kq.Q[kq.i];return`<section class="quiz ${SCOL[ksub]}
  <div class="qcard">${q.big?`<div class="qpic">${q.big}</div>`:''}<p class="qq">${esc(q.q)}</p><div class="qopts">${q.opts.map((o,j)=>`<button class="qo${kq.ans!=null?(o===q.ans?' ok':j===kq.ans?' bad':''):''}" data-j="${j}" ${kq.ans!=null?'disabled':''}>${esc(o)}</button>`).join('')}</div>
  ${kq.ans!=null?`<p class="fb ${q.opts[kq.ans]===q.ans?'y':'n'}">${q.opts[kq.ans]===q.ans?pick(Math.random,['భలే! 🎉','సూపర్! 🌟','సరైన జవాబు! 👏']):'పర్వాలేదు! సరైన జవాబు: '+esc(q.ans)}</p><button class="big go" id="qn">${kq.i+1<kq.Q.length?'తర్వాతి ప్రశ్న →':'ఫలితం చూడు'}</button>`:''}</div></section>`}
 function resultHTML(){const p=P(),n=kq.Q.length,ok=kq.ok;const st=ok>=n*0.8?3:ok>=n*0.5?2:1;
- prog[p.id]=prog[p.id]||{};prog[p.id][kd]=prog[p.id][kd]||{};const old=prog[p.id][kd][ksub];if(!old||ok>old.ok)prog[p.id][kd][ksub]={ok,n,st,at:todayISO};saveP();
+ prog[p.id]=prog[p.id]||{};prog[p.id][kd]=prog[p.id][kd]||{};const old=prog[p.id][kd][ksub];if(!old||ok>old.ok)prog[p.id][kd][ksub]={ok,n,st,at:todayISO};saveP();appSync();
  const next=[0,1,2].find(si=>!prog[p.id][kd][si]);const all=dayDone(p.id,kd);
  return`<section class="res ${SCOL[ksub]}"><div class="stars">${'⭐'.repeat(st)}${'☆'.repeat(3-st)}</div><h1>${ok}/${n} సరైనవి</h1><p class="lead">${st===3?'అద్భుతం! నువ్వు చాలా బాగా నేర్చుకున్నావు!':st===2?'బాగుంది! ఇంకొంచెం సాధన చేద్దాం.':'మళ్ళీ పాఠం చదివి ప్రయత్నిద్దాం — నువ్వు చేయగలవు!'}</p>
  ${all?`<div class="party">🎊 Day ${kd} పూర్తైంది! 🎊</div>`:''}
@@ -413,13 +423,13 @@ function setHTML(){return`<section class="code"><div class="dbar"><button class=
  <label>సెలవులు (ఒక్కో లైన్‌లో YYYY-MM-DD లేదా YYYY-MM-DD to YYYY-MM-DD)<textarea id="sHol" rows="4">${esc(cfg.hol)}</textarea></label>
  <label class="cbx"><input type="checkbox" id="sOpen" ${kopen?'checked':''}> అన్ని రోజులు తెరిచి ఉంచు (ముందు రోజులు కూడా)</label>
  <h3>${esc(P().n)} సమూహాలు</h3><div class="grow">${SUBN.map((s,i)=>`<label>${s}<select id="eG${i}">${GSHORT.map((g,j)=>`<option value="${j}"${P().g[i]===j?' selected':''}>${g}</option>`).join('')}</select></label>`).join('')}</div>
- <button class="big go" id="sSave">భద్రపరచు</button><button class="big alt" id="sDel">${delArm?'నిర్ధారించు — ఈ పేరు తొలగించు':'ఈ పేరు తొలగించు'}</button></section>`}
+ <button class="big go" id="sSave">భద్రపరచు</button>${appP?'':`<button class="big alt" id="sDel">${delArm?'నిర్ధారించు — ఈ పేరు తొలగించు':'ఈ పేరు తొలగించు'}</button>`}</section>`}
 let delArm=false;
-function draw(){const m=$('#app');if(!me||!P())view='who';
+function draw(){const m=$('#app');if(appP){me=appP.id;if(view==='who')view='home'}if(!appP&&P()&&P().c!==wc)view='who';if(!me||!P())view='who';
  m.innerHTML=view==='who'?whoHTML():view==='home'?homeHTML():view==='day'?dayHTML():view==='quiz'?quizHTML():view==='res'?resultHTML():view==='code'?codeHTML():setHTML();window.scrollTo(0,0);bind()}
 function bind(){const on=(s,f)=>{const e=$(s);if(e)e.onclick=f};
  document.querySelectorAll('.pcard').forEach(b=>b.onclick=()=>{me=b.dataset.id;store.set('kme',me);view='home';draw()});
- let cls=QC;document.querySelectorAll('#nCls button').forEach(b=>b.onclick=()=>{cls=+b.dataset.c;document.querySelectorAll('#nCls button').forEach(x=>x.classList.toggle('on',x===b));const dg=cls-1;[0,1,2].forEach(i=>$('#nG'+i).value=dg)});
+ const cls=wc;document.querySelectorAll('#wCls button').forEach(b=>b.onclick=()=>{wc=+b.dataset.c;store.set('kwc',wc);draw()});
  on('#nAdd',()=>{const n=$('#nName').value.trim();if(!n){$('#nMsg').textContent='పేరు రాయి';return}const p={id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),n,c:cls,g:[0,1,2].map(i=>+$('#nG'+i).value)};profs.push(p);me=p.id;store.set('kme',me);saveP();view='home';draw()});
  document.querySelectorAll('.today,.stone').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(!unlocked(d)){b.classList.add('shake');setTimeout(()=>b.classList.remove('shake'),400);return}kd=d;ksub=0;const x=(prog[me]||{})[d]||{};const nx=[0,1,2].find(si=>!x[si]);ksub=nx??0;view='day';draw()});
  on('#toWho',()=>{view='who';draw()});on('#toCode',()=>{view='code';draw()});on('#toSet',()=>{delArm=false;view='set';draw()});
@@ -432,7 +442,7 @@ function bind(){const on=(s,f)=>{const e=$(s);if(e)e.onclick=f};
  on('#qn',()=>{kq.i++;kq.ans=null;if(kq.i>=kq.Q.length)view='res';draw()});
  on('#rNext',()=>{ksub=+$('#rNext').dataset.s;view='day';draw()});on('#rAgain',startQuiz);on('#rHome',()=>{view='home';draw()});
  on('#cCopy',async()=>{const t=$('#cTxt');try{await navigator.clipboard.writeText(t.value);$('#cCopy').textContent='కాపీ అయింది ✓'}catch(e){t.select();$('#cCopy').textContent='ఎంచుకున్నాను — కాపీ చేయి'}});
- on('#sSave',()=>{cfg.start=$('#sStart').value||cfg.start;cfg.sun=$('#sSun').checked;cfg.sat2=$('#sSat').checked;cfg.hol=$('#sHol').value;store.set('cfg',cfg);kopen=$('#sOpen').checked;store.set('kopen',kopen);const p=P();p.g=[0,1,2].map(i=>+$('#eG'+i).value);saveP();buildDates();view='home';draw()});
+ on('#sSave',()=>{cfg.start=$('#sStart').value||cfg.start;cfg.sun=$('#sSun').checked;cfg.sat2=$('#sSat').checked;cfg.hol=$('#sHol').value;store.set('cfg',cfg);kopen=$('#sOpen').checked;store.set('kopen',kopen);const p=P();p.g=[0,1,2].map(i=>+$('#eG'+i).value);saveP();appSync();buildDates();view='home';draw()});
  on('#sDel',()=>{if(delArm){profs=profs.filter(p=>p.id!==me);delete prog[me];me='';store.set('kme','');saveP();delArm=false;view='who'}else delArm=true;draw()});
 }
 window.rvBack=()=>{if(view==='quiz'){view='day';draw();return true}if(view==='res'||view==='day'||view==='code'||view==='set'){view='home';draw();return true}return false};
