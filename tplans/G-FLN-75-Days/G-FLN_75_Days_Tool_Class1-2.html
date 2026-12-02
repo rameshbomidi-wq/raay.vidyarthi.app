@@ -58,6 +58,8 @@ table{border-collapse:collapse;width:100%}
 .plan td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
 .plan td:first-child{width:36px}.plan input{width:22px;height:22px;accent-color:var(--ok)}
 .tm{white-space:nowrap;font-size:13px!important}.tm small{display:block;color:var(--mut)}
+.ttcard{margin:10px 0 14px;padding:10px 12px;border-radius:12px;border:2px solid var(--board);background:light-dark(#f3f6ff,#18203a)}.ttcard b{display:block;margin-bottom:6px}.ttl{display:flex;flex-wrap:wrap;gap:6px}.tti{font-size:14px;padding:3px 8px;border-radius:999px;background:light-dark(#fff,#222)}.tti i{font-style:normal;font-weight:700}.tti.t-English{background:light-dark(#d9f5fb,#123c45)}.tti.t-Math{background:light-dark(#e3f8d6,#1f3a14)}.tti.t-Telugu{background:light-dark(#fdf3c4,#3d3510)}.tti.t-brk{background:light-dark(#fde0e6,#45182a)}.brkline{margin:-8px 0 14px;padding:6px 12px;border-radius:10px;background:light-dark(#fde0e6,#45182a);font-weight:700}
+.ptab+h3,.ttcard{break-inside:avoid}
 tr.brk td{background:light-dark(#fbf6e4,#2a2615);color:var(--mut)}
 .note{font-size:13px;color:var(--mut)}
 .gblock{border:2px solid var(--line);border-radius:16px;padding:6px 18px 14px;margin:16px 0}
@@ -511,6 +513,35 @@ let done=store.get('done',{}),checks=store.get('checks',{});
 let att=store.get('att',{}),diary=store.get('diary',{}),prof=store.get('prof',{school:'',teacher:'',cls:'1–2'});
 const isAbs=(d,id)=>!!(att[d]&&att[d][id]);
 const DFIELDS=[['obs','ఈ రోజు తరగతిలో జరిగిన విషయాలు / పరిశీలనలు'],['hard','పిల్లలు ఇబ్బంది పడిన అంశాలు'],['rem','పరిహార బోధన — రేపు ఎవరికి, ఏమి'],['other','ఇతర కార్యక్రమాలు (సమావేశాలు, సందర్శనలు, సెలవులు, MDM మొదలైనవి)']];
+/* ---------- రోజువారీ FLN టైమ్ టేబుల్ (2026-12-02 కొత్తది; నిమిషాలు = 12:00 తర్వాత) ---------- */
+const FLN_TTS={
+ '35':{cls:'3, 4, 5 తరగతులు',tot:[95,210],brk:[130,140],ord:['English','Math','Telugu'],seg:{English:[[95,130]],Math:[[140,170]],Telugu:[[170,210]]}},
+ '12':{cls:'1 & 2 తరగతులు',tot:[55,210],brk:[130,140],ord:['English','Math','Telugu'],seg:{English:[[55,90],[90,110]],Math:[[110,130],[140,165]],Telugu:[[165,210]]}}};
+const FLN_TT=FLN_TTS['12'];
+const SUBNM={Telugu:'తెలుగు',Math:'గణితం',English:'English'};
+function tHM(m){const h=Math.floor(m/60),mm=m%60;return(h===0?12:h)+':'+String(mm).padStart(2,'0')}
+function ttSeg(n){return FLN_TT.seg[n]||FLN_TT.seg.Telugu}
+function ttMin(n){return ttSeg(n).reduce((a,[x,y])=>a+y-x,0)}
+function ttRange(n){const S=ttSeg(n);return tHM(S[0][0])+' – '+tHM(S[S.length-1][1])}
+function ttOrder(P){return P.s.map((s,i)=>i).sort((a,b)=>{const x=FLN_TT.ord.indexOf(P.s[a].n),y=FLN_TT.ord.indexOf(P.s[b].n);return(x<0?9:x)-(y<0?9:y)||a-b})}
+function rowMin(lbl){const m=String(lbl).replace(/\s+/g,'').match(/\((\d+)min/i);if(m)return +m[1];const t=String(lbl).match(/(\d{1,2})[.:](\d{2})\s*(?:pm|am)?\s*to\s*(\d{1,2})[.:](\d{2})/i);if(t){const a=(+t[1]%12)*60+ +t[2],b=(+t[3]%12)*60+ +t[4];if(b>a)return b-a}return 10}
+/* ఒక సబ్జెక్టు వరుసలకు కొత్త సమయాలు: [{t:'1:35 – 1:45',m:10,seg,brkBefore}] */
+const ttSkip=r=>/^\s*(Water|Short\s*Break|Break|నీటి|విరామం)/i.test(r[1]||'');
+function ttRows(sub){const keep=sub.r.map((r,i)=>i).filter(i=>!ttSkip(sub.r[i]));const o=ttRows0({n:sub.n,r:keep.map(i=>sub.r[i])});const out=sub.r.map(()=>({t:'',m:0,seg:0,first:false,skip:true}));keep.forEach((i,j)=>out[i]=o[j]);return out}
+function ttRows0(sub){const n=sub.n,S=ttSeg(n),R=sub.r,N=R.length;if(!N)return[];
+ const d=R.map(r=>Math.max(1,rowMin(r[0]))),D=d.reduce((a,b)=>a+b,0),L=S.map(([x,y])=>y-x),T=L.reduce((a,b)=>a+b,0);
+ let cum=0;const sg=d.map(v=>{const mid=(cum+v/2)/D*T;cum+=v;let acc=0;for(let k=0;k<S.length;k++){acc+=L[k];if(mid<=acc||k===S.length-1)return k}});
+ for(let k=0;k<S.length;k++){while(sg.filter(x=>x===k).length>L[k]/5){const i=k<S.length-1?sg.lastIndexOf(k):sg.indexOf(k);sg[i]=k<S.length-1?k+1:k-1}}
+ for(let k=0;k<S.length&&N>=S.length;k++){if(!sg.includes(k)){if(k===0)sg[0]=0;else sg[N-1]=k}}
+ const out=new Array(N);
+ S.forEach(([x,y],k)=>{const ix=sg.map((v,i)=>v===k?i:-1).filter(i=>i>=0);if(!ix.length)return;const U=(y-x)/5,sw=ix.reduce((a,i)=>a+d[i],0);
+  let u=ix.map(i=>Math.max(1,Math.floor(d[i]/sw*U)));let left=U-u.reduce((a,b)=>a+b,0);
+  const rem=ix.map((i,j)=>[d[i]/sw*U-Math.floor(d[i]/sw*U),j]).sort((a,b)=>b[0]-a[0]);let q=0;while(left>0){u[rem[q%rem.length][1]]++;left--;q++}
+  while(left<0){const j=u.indexOf(Math.max(...u));u[j]--;left++}
+  let t=x;ix.forEach((i,j)=>{const m=u[j]*5;out[i]={t:tHM(t)+' – '+tHM(t+m),m,seg:k,first:j===0};t+=m})});
+ return out.map((o,i)=>o||{t:'',m:0,seg:0,first:false})}
+function ttCard(){const T=FLN_TT,b=T.brk;const items=[];T.ord.forEach(n=>{ttSeg(n).forEach(([x,y],k)=>items.push([x,`${tHM(x)} – ${tHM(y)}`,SUBNM[n]+(k?' కొనసాగింపు':''),n]))});items.push([b[0],`${tHM(b[0])} – ${tHM(b[1])}`,'☕ Short Break','brk']);items.sort((a,c)=>a[0]-c[0]);
+ return`<div class="ttcard"><b>⏰ రోజువారీ FLN టైమ్ టేబుల్ · ${T.cls} · మధ్యాహ్నం ${tHM(T.tot[0])} – ${tHM(T.tot[1])}</b><div class="ttl">${items.map(([,t,l,n])=>`<span class="tti t-${n}"><i>${t}</i> ${l}</span>`).join('')}</div></div>`}
 function planDone(d){const P=PLAN[d-1],ck=checks[d]||{};return P.s.map((s,si)=>{const rows=s.r.map((r,ri)=>({a:r[1],ok:!!ck[si+'_'+ri]})).filter(x=>x.a&&!/^(Water|Short|Reflection)/.test(x.a));return{n:SUBJ[si],rows}})}
 function testSummary(d){const out=[];for(let si=0;si<3;si++){const lines=[];const weak=new Set();for(let g=0;g<3;g++){const L=inGrp(si,g);if(!L.length)continue;const items=testItems(d,g)[si];items.forEach((it,i)=>{let c=[0,0,0],n=0;L.forEach(s=>{if(isAbs(d,s.id))return;const v=asr[`${d}_${s.id}_${si}_${i}`];if(v!=null){c[v]++;n++;if(v===0)weak.add(s.n)}});if(n)lines.push(`${GSHORT[g]} · ${it.t}: ✓ ${c[2]}, ½ ${c[1]}, ✗ ${c[0]} (${n} మంది)`)})}out.push({n:SUBJ[si],lines,weak:[...weak]})}return out}
 function lvChanges(d){const out=[];stu.forEach(s=>[0,1,2].forEach(si=>{const h=ensureLv(s)[si];h.forEach((x,i)=>{if(x.day===d){const prev=h[i-1];out.push(`${s.n} — ${SUBJ[si]}: ${prev?LV[si][prev.v]+' → ':''}${LV[si][x.v]}`)}})}));return out}
@@ -562,8 +593,8 @@ function renderStrip(){const ti=todayIndex();$('#strip').innerHTML=DATES.map((dt
  $('#strip').querySelectorAll('.dchip').forEach(b=>b.onclick=()=>openDay(+b.dataset.d));const s=$('#strip .sel');if(s)s.scrollIntoView({block:'nearest',inline:'center'})}
 function openDay(d){cur=Math.max(1,Math.min(75,d));qseed=0;location.hash='day-'+cur;render();$('#day').scrollIntoView({behavior:'smooth',block:'start'})}
 function planHTML(d){const P=PLAN[d-1];const gs=grp===3?[0,1,2]:[grp];let h='';const ck=checks[d]||{};
- P.s.forEach((s,si)=>{const nm={Telugu:'తెలుగు',Math:'గణితం',English:'English'}[s.n];h+=`<div class="subj s${si}"><h3>${nm} <small>40 ని.</small></h3>${stuLine(si)}<table class="plan stack"><thead><tr><th>✓</th><th>సమయం</th><th>కృత్యం</th>${gs.map(g=>`<th>${GSHORT[g]}${stu.length?` (${inGrp(si,g).length})`:''}</th>`).join('')}</tr></thead><tbody>`;
- s.r.forEach((r,ri2)=>{const key=si+'_'+ri2;const brk=/^(Water|Short|Reflection)/.test(r[1])&&!r[2];h+=`<tr${brk?' class="brk"':''}><td><input type="checkbox" data-k="${key}" ${ck[key]?'checked':''} aria-label="పూర్తి"></td><td class="tm">${esc(r[0].replace(/\(.*?\)/,'').trim())}<small>${esc((r[0].match(/\(.*?\)/)||[''])[0])}</small></td><td><b>${esc(r[1])}</b></td>${gs.map(g=>`<td>${esc(r[2+g])}</td>`).join('')}</tr>`});h+=`</tbody></table></div>`});
+ h+=ttCard();let prevEnd=0;ttOrder(P).forEach(si=>{const s=P.s[si];const nm=SUBNM[s.n]||s.n;const TR=ttRows(s);const S0=ttSeg(s.n)[0][0];if(prevEnd&&S0>prevEnd)h+=`<p class="brkline">☕ Short Break ${tHM(prevEnd)} – ${tHM(S0)}</p>`;prevEnd=ttSeg(s.n).slice(-1)[0][1];h+=`<div class="subj s${si}"><h3>${nm} <small>${ttMin(s.n)} ని. · ${ttRange(s.n)}</small></h3>${stuLine(si)}<table class="plan stack"><thead><tr><th>✓</th><th>సమయం</th><th>కృత్యం</th>${gs.map(g=>`<th>${GSHORT[g]}${stu.length?` (${inGrp(si,g).length})`:''}</th>`).join('')}</tr></thead><tbody>`;
+ s.r.forEach((r,ri2)=>{const key=si+'_'+ri2;const brk=/^(Water|Short|Reflection)/.test(r[1])&&!r[2];const tt=TR[ri2];if(tt.skip)return;if(tt.first&&tt.seg>0){const a=ttSeg(s.n)[tt.seg-1][1],b=ttSeg(s.n)[tt.seg][0];h+=b>a?`<tr class="brk"><td></td><td class="tm">${tHM(a)} – ${tHM(b)}</td><td colspan="${1+gs.length}"><b>☕ Short Break</b></td></tr>`:`<tr class="brk"><td></td><td class="tm">${tHM(b)}</td><td colspan="${1+gs.length}"><b>${esc(nm)} కొనసాగింపు</b></td></tr>`}h+=`<tr${brk?' class="brk"':''}><td><input type="checkbox" data-k="${key}" ${ck[key]?'checked':''} aria-label="పూర్తి"></td><td class="tm">${tt.t}<small>(${tt.m} ని.)</small></td><td><b>${esc(r[1])}</b></td>${gs.map(g=>`<td>${esc(r[2+g])}</td>`).join('')}</tr>`});h+=`</tbody></table></div>`});
  return h+`<p class="note">PDF స్కాన్ నుంచి తీసిన పాఠ్యం — కొన్ని చోట్ల చిన్న అక్షర దోషాలు ఉండవచ్చు. పాత తేదీ: ${P.o}</p>`}
 function contentHTML(d){const gs=grp===3?[0,1,2]:[grp];return gs.map(g=>`<div class="gblock g${g}"><h3 class="gh">${GROUPS[g]}</h3>${stu.length?`<p class="stuline">${[0,1,2].map(si=>`<b>${SUBJ[si]}:</b> ${names(inGrp(si,g))}`).join(' &nbsp;·&nbsp; ')}</p>`:''}<details open><summary>తెలుగు</summary>${telContent(d,g)}</details><details open><summary>గణితం</summary>${matContent(d,g)}</details><details open><summary>English</summary>${engContent(d,g)}</details></div>`).join('')}
 let QZ=[],ans={},showAns=false;
@@ -603,7 +634,7 @@ function printBlocks(o){const B=[];const gs=o.grp===3?[0,1,2]:[o.grp];
  for(let d=o.from;d<=o.to;d++){
   const top=`<h1>Day ${d} · ${fmt(DATES[d-1])} (${TEL_WD[DATES[d-1].getDay()]}వారం)</h1>`;
   if(o.diary)B.push(...diaryPrint(d));
-  if(o.plan){B.push({pb:true,h:top});const P=PLAN[d-1];P.s.forEach((s,si)=>{const nm={Telugu:'తెలుగు',Math:'గణితం',English:'English'}[s.n];B.push({h:`<h3>${nm} (40 ని.)</h3>${stuLine(si)}`});B.push({h:`<table class="ptab"><thead><tr><th>☐</th><th>సమయం</th><th>కృత్యం</th>${gs.map(g=>`<th>${GSHORT[g]}</th>`).join('')}</tr></thead><tbody>${s.r.map(r=>`<tr><td>☐</td><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b></td>${gs.map(g=>`<td>${esc(r[2+g])}</td>`).join('')}</tr>`).join('')}</tbody></table>`,tbl:true})})}
+  if(o.plan){B.push({pb:true,h:top});const P=PLAN[d-1];B.push({h:ttCard()});ttOrder(P).forEach(si=>{const s=P.s[si];const nm=SUBNM[s.n]||s.n;const TR=ttRows(s);B.push({h:`<h3>${nm} (${ttMin(s.n)} ని. · ${ttRange(s.n)})</h3>${stuLine(si)}`});B.push({h:`<table class="ptab"><thead><tr><th>☐</th><th>సమయం</th><th>కృత్యం</th>${gs.map(g=>`<th>${GSHORT[g]}</th>`).join('')}</tr></thead><tbody>${s.r.map((r,ri)=>TR[ri].skip?'':`<tr><td>☐</td><td>${TR[ri].t} (${TR[ri].m} ని.)</td><td><b>${esc(r[1])}</b></td>${gs.map(g=>`<td>${esc(r[2+g])}</td>`).join('')}</tr>`).join('')}</tbody></table>`,tbl:true})})}
   if(o.content){gs.forEach((g,k)=>{B.push({pb:!o.plan&&k===0,h:(o.plan||k?'':top)+`<h2>టీచర్ కంటెంట్ — ${GROUPS[g]}</h2>`});[['తెలుగు',telContent],['గణితం',matContent],['English',engContent]].forEach(([n,f])=>{B.push({h:`<h3>${n}</h3>`});const div=document.createElement('div');div.innerHTML=f(d,g);[...div.children].forEach(c=>B.push({h:c.outerHTML,tbl:c.tagName==='TABLE'}))})})}
   if(o.wt){gs.forEach((g,k)=>{B.push({pb:true,h:`<h2>Day ${d} — పదాలు & పరీక్ష — ${GROUPS[g]}</h2>`});const div=document.createElement('div');div.innerHTML=wtGroup(d,g);div.querySelectorAll('.mk').forEach(b=>{const sp=document.createElement('span');sp.textContent=b.textContent==='·'?'☐':b.textContent;b.replaceWith(sp)});div.querySelectorAll('select').forEach(x=>{const sp=document.createElement('span');sp.textContent=x.value!==''?x.options[x.selectedIndex].text:'____________';x.replaceWith(sp)});div.querySelectorAll('.note').forEach(n=>n.remove());const gb=div.firstElementChild;[...gb.children].forEach(c=>{if(c.classList.contains('gh'))return;if(c.classList.contains('scroll'))c=c.firstElementChild;B.push({h:c.outerHTML,tbl:c.tagName==='TABLE'})})})}
   if(o.quiz){const sets=o.perStu&&stu.length?stu.map(s=>({n:s.n,g:s.g,l:`తె: ${GSHORT[s.g[0]]} · గ: ${GSHORT[s.g[1]]} · En: ${GSHORT[s.g[2]]}`})):gs.map(g=>({n:'',g:[g,g,g],l:GROUPS[g]}));
