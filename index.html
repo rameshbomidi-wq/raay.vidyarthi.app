@@ -1712,15 +1712,45 @@ function rm_(b, a, sid) {
   } catch (x) { return json_({ok: false, err: 'drive'}); }
 }
 
-/* 🏫 ఒకే పాఠశాల రెండుసార్లు నమోదు కాకుండా: పేరు (ఖాళీలు/చుక్కలు తీసి) ఒకటైతే – ఊరు కూడా ఒకటైతే ఆపుతాం; ఊరు వేరైతే client “వేరే పాఠశాల” అని force:1 పంపితేనే */
+/* 🏫 ఒకే పాఠశాల రెండుసార్లు నమోదు కాకుండా: పేరు (ఖాళీలు/చుక్కలు తీసి, లేదా తెలుగు↔English ఉచ్చారణ కీ pkey_) ఒకటైతే – ఊరు కూడా ఒకటైతే ఆపుతాం; ఊరు వేరైతే client “వేరే పాఠశాల” అని force:1 పంపితేనే */
 function nkey_(t) { return String(t || '').toLowerCase().replace(/[\s.,\-_\/()'"&]+/g, ''); }
 function mask_(t) { t = String(t || '').trim(); return t ? t.slice(0, 2) + '***' : ''; }
+/* 🔤 పాఠశాల పేరు ఉచ్చారణ కీ – తెలుగు/English రెండూ ఒకే కీ (ZPHS = జడ్.పి.హెచ్.ఎస్ = జిల్లా పరిషత్ ఉన్నత పాఠశాల) */
+var PK_AB = {zphs:'zphs',zp:'zp',zpp:'zp',mpps:'mpps',mpups:'mpups',mpes:'mpes',mpp:'mp',ups:'ups',ps:'ps',hs:'hs',apms:'apms',kgbv:'kgbv',aprs:'aprs',apsws:'apsws',ghs:'ghs',mphs:'mphs',
+  zilla:'z',zila:'z',jilla:'z',parishad:'p',parishat:'p',parisad:'p',high:'h',school:'s',schools:'s',mandal:'m',mandala:'m',primary:'p',upper:'u',elementary:'e',government:'g',govt:'g',model:'m',municipal:'m',residential:'r',
+  'జిల్లా':'z','జిల్లాపరిషత్':'zp','జిల్లాపరిషత్తు':'zp','పరిషత్':'p','పరిషత్తు':'p','ఉన్నత':'h','పాఠశాల':'s','పాఠశాలలు':'s','ఉన్నతపాఠశాల':'hs','మండల':'m','మండలపరిషత్':'mp','ప్రాథమిక':'p','ప్రాధమిక':'p','ప్రాథమికోన్నత':'up','ప్రాధమికోన్నత':'up','ప్రభుత్వ':'g','హైస్కూల్':'hs','హైస్కూలు':'hs','స్కూల్':'s','స్కూలు':'s','ఆదర్శ':'m','మునిసిపల్':'m','మున్సిపల్':'m','పురపాలక':'m','ప్రాథమికపాఠశాల':'ps'};
+var PK_LN = {'ఏ':'a','ఎ':'a','బి':'b','బీ':'b','సి':'c','సీ':'c','డి':'d','డీ':'d','ఈ':'e','ఎఫ్':'f','జి':'g','జీ':'g','హెచ్':'h','ఐ':'i','జె':'j','జే':'j','కె':'k','కే':'k','ఎల్':'l','ఎం':'m','ఎమ్':'m','ఎన్':'n','ఓ':'o','పి':'p','పీ':'p','క్యూ':'q','ఆర్':'r','ఎస్':'s','టి':'t','టీ':'t','యు':'u','యూ':'u','వి':'v','వీ':'v','డబ్ల్యు':'w','డబ్ల్యూ':'w','ఎక్స్':'x','వై':'y','జడ్':'z','జెడ్':'z'};
+var PK_TC = {'క':'k','ఖ':'k','గ':'g','ఘ':'g','ఙ':'n','చ':'ch','ఛ':'ch','జ':'j','ఝ':'j','ఞ':'n','ట':'t','ఠ':'t','డ':'d','ఢ':'d','ణ':'n','త':'t','థ':'t','ద':'d','ధ':'d','న':'n','ప':'p','ఫ':'p','బ':'b','భ':'b','మ':'m','య':'y','ర':'r','ఱ':'r','ల':'l','ళ':'l','వ':'v','శ':'s','ష':'s','స':'s','హ':'h','ం':'n','ః':'h'};
+function pkSkel_(s) {
+  s = s.replace(/th/g, 't').replace(/dh/g, 'd').replace(/bh/g, 'b').replace(/ph/g, 'p').replace(/kh/g, 'k').replace(/gh/g, 'g').replace(/ch/g, '1').replace(/sh/g, 's').replace(/ck/g, 'k')
+    .replace(/c/g, 'k').replace(/1/g, 'c').replace(/q/g, 'k').replace(/w/g, 'v').replace(/x/g, 'ks').replace(/z/g, 'j').replace(/f/g, 'p').replace(/[aeiouy]/g, '').replace(/m(?=[pb])/g, 'n');
+  return s.replace(/(.)\1+/g, '$1');
+}
+function pkLetters_(t) { // తెలుగు పదం మొత్తం అక్షరాల పేర్లేనా (టీవీ, జడ్పీహెచ్ఎస్)?
+  var out = '', i = 0, n = 0;
+  while (i < t.length) { var hit = ''; for (var L = 6; L >= 1; L--) { var c = t.substr(i, L); if (PK_LN[c]) { hit = c; break; } } if (!hit) return ''; out += PK_LN[hit]; i += hit.length; n++; }
+  return n >= 1 ? out : '';
+}
+function pkey_(name) {
+  var toks = String(name || '').replace(/[\u200c\u200d]/g, '').toLowerCase().split(/[\s.,\-_\/()'"&:;]+/), out = '';
+  for (var i = 0; i < toks.length; i++) {
+    var t = toks[i]; if (!t) continue;
+    if (PK_AB[t]) { out += PK_AB[t]; continue; }
+    if (/^[a-z]$/.test(t) || /^\d+$/.test(t)) { out += t; continue; }
+    if (/[ఀ-౿]/.test(t)) { var l = pkLetters_(t); if (l) { out += l; continue; } var lat = ''; for (var j = 0; j < t.length; j++) lat += PK_TC[t[j]] || (/[a-z0-9]/.test(t[j]) ? t[j] : ''); out += pkSkel_(lat); continue; }
+    if (/^[bcdfghjklmnpqrstvwxz]{2,5}$/.test(t)) { out += t; continue; } // TV, KGBV లాంటి సంక్షిప్తాలు
+    out += pkSkel_(t.replace(/[^a-z0-9]/g, ''));
+  }
+  return out.replace(/(.)\1+/g, '$1');
+}
 function dupSchool_(name, place) {
   var sh = schoolsSh_(), n = sh.getLastRow(); if (n < 2) return null;
-  var v = sh.getRange(2, 1, n - 1, 5).getValues(), k = nkey_(name), p = nkey_(place), hit = null;
+  var v = sh.getRange(2, 1, n - 1, 5).getValues(), k = nkey_(name), kp = pkey_(name), p = nkey_(place), pp = pkey_(place), hit = null;
+  function inn(a, b) { return !a || !b || a === b || a.indexOf(b) >= 0 || b.indexOf(a) >= 0; }
   for (var i = 0; i < v.length; i++) {
-    if (!v[i][0] || nkey_(v[i][1]) !== k) continue;
-    var q = nkey_(v[i][2]), same = !p || !q || q === p || q.indexOf(p) >= 0 || p.indexOf(q) >= 0;
+    if (!v[i][0]) continue;
+    if (nkey_(v[i][1]) !== k && !(kp.length >= 4 && pkey_(v[i][1]) === kp)) continue;
+    var same = inn(p, nkey_(v[i][2])) || inn(pp, pkey_(v[i][2]));
     hit = {place: String(v[i][2] || ''), hm: mask_(v[i][3]), d: (v[i][4] instanceof Date) ? Utilities.formatDate(v[i][4], 'Asia/Kolkata', 'dd-MM-yyyy') : String(v[i][4] || '').slice(0, 10), same: same};
     if (same) return hit;
   }
@@ -3133,7 +3163,7 @@ function render0(){const app=$('#app');app.classList.toggle('v4bg',((view==='hom
 function header(){const p=pendingHw().length;return `<header class="top"><button class="ib" onclick="go('menu')" aria-label="మెనూ">☰</button><div class="who"><b>${esc(S.cur.n)}</b><small>${S.cur.c}వ తరగతి<span class="hd"> • ${fmtD(todayS())}</span></small></div>${view==='home'?`<button class="ib hstar" onclick="toast('టెస్ట్‌లో 80% పైన = 3⭐, హోంవర్క్ = 1⭐, ఆటలో 10+ = 1⭐')">⭐<small>${stars()}</small></button><button class="ib hav" onclick="go('avatar')" aria-label="బొమ్మ మార్చు">${avOf(S.cur.n)}</button>`:''}${S.cfg.type?`<button class="ib" id="syncb" onclick="go('sync')" aria-label="సింక్">${syncIcon()}</button>`:''}<button class="ib cal" onclick="go('schedule')" aria-label="షెడ్యూల్">📅</button><button class="ib bell" onclick="go('homework',{tab:'pend'})" aria-label="పెండింగ్">🔔${p?`<i>${p}</i>`:''}</button></header>`;}
 function nav(){const it=[['home','🏠','హోమ్'],['learn','📖','నేర్చుకో'],['test','📝','టెస్ట్'],['games','🎮','ఆటలు'],['homework','📒','హోంవర్క్']];
  const ph=S.cur?pendingHw().length:0;return `<nav class="bn">${it.map(([v,i,t])=>`<button class="${view===v||PARENT[view]===v?'on':''}" onclick="go('${v}')"><span>${i}${v==='homework'&&ph?`<i>${ph}</i>`:''}</span>${t}</button>`).join('')}</nav>`;}
-const APPV='2026.12.06-2';
+const APPV='2026.12.06-3';
 function footer(){return `<footer class="ft">© ${new Date().getFullYear()} <a href="${SITE}" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br><small style="opacity:.6">వెర్షన్ ${APPV}</small></footer>`;}
 const V={};
 
