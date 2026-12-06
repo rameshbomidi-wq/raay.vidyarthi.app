@@ -3339,5 +3339,23 @@ window.addEventListener('message',e=>{const f=$('#gfln iframe');if(!f||e.source!
   show('home');$('#sname').value=e.data.name;saveSetup();$('#sname').style.background='#fff7ed';setTimeout(()=>$('#sname').style.background='',1500)});
 homeUI();
 </script>
+<script>
+/* రాయ్ విద్యార్థి యాప్ బ్యాక్ అనుసంధానం (2026.12.06-10): ఫోన్ బ్యాక్ = ఒక్క అడుగు వెనక్కి
+   మెనూ → కార్డు (flash) → విభాగం → హబ్ హోమ్ → (false = యాప్ టూల్ మూసుతుంది) */
+window.rvBack=function(){
+  try{if(document.getElementById('menu').classList.contains('open')){menu(false);return true}}catch(e){}
+  var cur=(document.querySelector('.sec.show')||{}).id||'home';
+  if(FRAMES.indexOf(cur)>=0){
+    try{var f=document.querySelector('#'+cur+' iframe'),w=f&&f.contentWindow,d=w&&w.document;
+      if(d){var m=d.getElementById('flashModal');if(m&&m.classList.contains('open')&&w.closeFlashcardMode){w.closeFlashcardMode();return true}
+        m=d.getElementById('fcModal');if(m&&m.classList.contains('open')&&w.closeFlashcard){w.closeFlashcard();return true}
+        var o=d.querySelector('.modal-backdrop.open,.open[class*="modal"]');if(o){o.classList.remove('open');return true}}}catch(e){}
+  }
+  if(cur!=='home'){try{stopRec()}catch(e){}show('home');return true}
+  return false};
+(function(){function hook(f){try{if(window.parent&&window.parent!==window&&window.parent.toolNavHook&&f.contentWindow)window.parent.toolNavHook(f.contentWindow)}catch(e){}}
+ document.addEventListener('load',function(e){if(e.target&&e.target.tagName==='IFRAME')hook(e.target)},true);
+ window.addEventListener('load',function(){document.querySelectorAll('iframe').forEach(hook)});})();
+</script>
 </body>
 </html>
