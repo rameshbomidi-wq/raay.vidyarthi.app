@@ -1576,6 +1576,7 @@ function doPost(e) {
   var b;
   try { b = JSON.parse(e.postData.contents); } catch (x) { return json_({ok: false, err: 'bad'}); }
   if (b.a === 'reg') return reg_(b);
+  if (b.a === 'hi') return hi_(b);
   if (b.a === 'akey' && b.self) return akeySelf_(b);
   var a = auth_(b);
   if (a.err) return json_({ok: false, err: a.err});
@@ -1755,6 +1756,61 @@ function dupSchool_(name, place) {
     if (same) return hit;
   }
   return hit;
+}
+/* 📊 వాడేవారి సంఖ్య (2026-12-06): పేరు/ఫోన్ లేని గణన – యాప్ రోజుకు ఒక్కసారి {a:'hi', dev: యాదృచ్ఛిక పరికర కోడ్, m: solo|s|t, c: తరగతి} పంపుతుంది.
+   'Usage' షీట్: dev | m | c | మొదటి తేదీ | చివరి తేదీ | రోజులు. యజమాని Apps Script లో report ను Run చేస్తే 'Report' షీట్ తయారవుతుంది. */
+function hi_(b) {
+  var dev = String(b.dev || ''), m = String(b.m || ''), cl = Number(b.c) || 0;
+  if (!/^[a-z0-9]{8,24}$/.test(dev) || ['solo', 's', 't'].indexOf(m) < 0 || cl < 0 || cl > 10) return json_({ok: false, err: 'bad'});
+  var c = CacheService.getScriptCache(); if (c.get('hi_' + dev)) return json_({ok: true});
+  c.put('hi_' + dev, '1', 43200);
+  var lock = LockService.getScriptLock(); if (!lock.tryLock(15000)) return json_({ok: true});
+  try {
+    var sh = ss_().getSheetByName('Usage');
+    if (!sh) { sh = ss_().insertSheet('Usage'); sh.appendRow(['dev', 'mode', 'class', 'first', 'last', 'days']); sh.setFrozenRows(1); sh.getRange('A:E').setNumberFormat('@'); }
+    var today = Utilities.formatDate(new Date(), 'Asia/Kolkata', 'yyyy-MM-dd');
+    var f = sh.getRange('A:A').createTextFinder(dev).matchEntireCell(true).findNext();
+    if (f) { var r = f.getRow(), v = sh.getRange(r, 1, 1, 6).getValues()[0]; if (String(v[4]) !== today) sh.getRange(r, 2, 1, 5).setValues([[m, cl, v[3], today, (Number(v[5]) || 0) + 1]]); else sh.getRange(r, 2, 1, 2).setValues([[m, cl]]); }
+    else sh.appendRow([dev, m, cl, today, today, 1]);
+  } finally { lock.releaseLock(); }
+  return json_({ok: true});
+}
+/* యజమాని మాత్రమే: Apps Script editor లో report ఎంచుకుని ▶ Run → 'Report' షీట్ */
+function report() {
+  var out = [['📊 రాయ్ విద్యార్థి – నివేదిక', Utilities.formatDate(new Date(), 'Asia/Kolkata', 'dd-MM-yyyy HH:mm')], []];
+  var now = Date.now(), DAY = 86400000;
+  // 1) పాఠశాలల్లో చేరిన విద్యార్థులు
+  var sch = schoolsSh_(), n = sch.getLastRow(), list = n > 1 ? sch.getRange(2, 1, n - 1, 3).getValues() : [];
+  var rows = [], totS = 0, totT = 0, totR = 0, byC = {};
+  list.forEach(function (x) {
+    if (!x[0]) return; var sh = ss_().getSheetByName('S_' + x[0]); var st = {}, te = 0, ro = 0, cc = {};
+    if (sh && sh.getLastRow() > 1) {
+      var v = sh.getRange(2, 2, sh.getLastRow() - 1, 5).getValues();
+      v.forEach(function (r) { var col = r[0]; if (col !== 'students' && col !== 'teachers' && col !== 'roster') return; var o; try { o = JSON.parse(r[4]); } catch (e) { return; } if (!o || o.del) return;
+        if (col === 'students') { var k = (o.c || 0) + '|' + String(o.n || '').trim().toLowerCase(); if (!st[k]) { st[k] = 1; cc[o.c || 0] = (cc[o.c || 0] || 0) + 1; } } else if (col === 'teachers') te++; else ro++; });
+    }
+    var ns = Object.keys(st).length; totS += ns; totT += te; totR += ro; for (var k in cc) byC[k] = (byC[k] || 0) + cc[k];
+    rows.push([x[0], x[1], x[2], ns, ro, te]);
+  });
+  out.push(['🏫 పాఠశాలలు', list.length, '📱 యాప్‌లో చేరిన విద్యార్థులు', totS, '👥 జాబితాలో విద్యార్థులు', totR, '👩‍🏫 ఉపాధ్యాయులు', totT]);
+  out.push(['తరగతి వారీ (యాప్‌లో చేరినవారు)'].concat([1,2,3,4,5,6,7,8,9,10].map(function (i) { return i + 'వ: ' + (byC[i] || 0); })));
+  // 2) పేరు లేని గణన (అన్ని పరికరాలు)
+  var u = ss_().getSheetByName('Usage'), uv = u && u.getLastRow() > 1 ? u.getRange(2, 1, u.getLastRow() - 1, 6).getValues() : [];
+  var cnt = {solo: [0, 0, 0], s: [0, 0, 0], t: [0, 0, 0]}, soloC = {};
+  uv.forEach(function (r) { var m = String(r[1]); if (!cnt[m]) return; var last = new Date(String(r[4]) + 'T12:00:00+05:30').getTime(); cnt[m][0]++; if (now - last <= 7 * DAY) cnt[m][1]++; if (now - last <= 1.5 * DAY) cnt[m][2]++; if (m === 'solo') soloC[r[2]] = (soloC[r[2]] || 0) + 1; });
+  out.push([]);
+  out.push(['📱 పరికరాలు (పేరు లేని గణన)', 'మొత్తం', 'గత 7 రోజుల్లో వాడినవి', 'ఈరోజు/నిన్న']);
+  out.push(['🙋 పాఠశాల లేకుండా సొంతంగా', cnt.solo[0], cnt.solo[1], cnt.solo[2]]);
+  out.push(['🧒 పాఠశాల విద్యార్థులు', cnt.s[0], cnt.s[1], cnt.s[2]]);
+  out.push(['👩‍🏫 ఉపాధ్యాయులు', cnt.t[0], cnt.t[1], cnt.t[2]]);
+  out.push(['🙋 సొంతంగా – తరగతి వారీ'].concat([1,2,3,4,5,6,7,8,9,10].map(function (i) { return i + 'వ: ' + (soloC[i] || 0); })));
+  out.push(['(పరికరాల గణన ఈ కోడ్ deploy చేసిన రోజు నుండి మొదలవుతుంది; ఒక ఫోన్ = ఒకటి)']);
+  out.push([]);
+  out.push(['పాఠశాల కోడ్', 'పాఠశాల', 'ఊరు', 'యాప్‌లో చేరిన విద్యార్థులు', 'జాబితాలో విద్యార్థులు', 'ఉపాధ్యాయులు']);
+  rows.sort(function (a, b) { return b[3] - a[3]; }).forEach(function (r) { out.push(r); });
+  var w = 0; out.forEach(function (r) { if (r.length > w) w = r.length; }); out = out.map(function (r) { while (r.length < w) r.push(''); return r; });
+  var rs = ss_().getSheetByName('Report') || ss_().insertSheet('Report'); rs.clear(); rs.getRange(1, 1, out.length, w).setValues(out); rs.getRange(1, 1).setFontWeight('bold'); ss_().setActiveSheet(rs);
+  Logger.log('పాఠశాలలు ' + list.length + ', యాప్ విద్యార్థులు ' + totS + ', సొంతంగా పరికరాలు ' + cnt.solo[0]);
 }
 function reg_(b) {
   var name = clean_(b.name, 80), place = clean_(b.place, 80), teacher = clean_(b.teacher, 60), phone = clean_(b.phone, 15);
@@ -3163,7 +3219,7 @@ function render0(){const app=$('#app');app.classList.toggle('v4bg',((view==='hom
 function header(){const p=pendingHw().length;return `<header class="top"><button class="ib" onclick="go('menu')" aria-label="మెనూ">☰</button><div class="who"><b>${esc(S.cur.n)}</b><small>${S.cur.c}వ తరగతి<span class="hd"> • ${fmtD(todayS())}</span></small></div>${view==='home'?`<button class="ib hstar" onclick="toast('టెస్ట్‌లో 80% పైన = 3⭐, హోంవర్క్ = 1⭐, ఆటలో 10+ = 1⭐')">⭐<small>${stars()}</small></button><button class="ib hav" onclick="go('avatar')" aria-label="బొమ్మ మార్చు">${avOf(S.cur.n)}</button>`:''}${S.cfg.type?`<button class="ib" id="syncb" onclick="go('sync')" aria-label="సింక్">${syncIcon()}</button>`:''}<button class="ib cal" onclick="go('schedule')" aria-label="షెడ్యూల్">📅</button><button class="ib bell" onclick="go('homework',{tab:'pend'})" aria-label="పెండింగ్">🔔${p?`<i>${p}</i>`:''}</button></header>`;}
 function nav(){const it=[['home','🏠','హోమ్'],['learn','📖','నేర్చుకో'],['test','📝','టెస్ట్'],['games','🎮','ఆటలు'],['homework','📒','హోంవర్క్']];
  const ph=S.cur?pendingHw().length:0;return `<nav class="bn">${it.map(([v,i,t])=>`<button class="${view===v||PARENT[view]===v?'on':''}" onclick="go('${v}')"><span>${i}${v==='homework'&&ph?`<i>${ph}</i>`:''}</span>${t}</button>`).join('')}</nav>`;}
-const APPV='2026.12.06-4';
+const APPV='2026.12.06-5';
 function footer(){return `<footer class="ft">© ${new Date().getFullYear()} <a href="${SITE}" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br><small style="opacity:.6">వెర్షన్ ${APPV}</small></footer>`;}
 const V={};
 
@@ -3185,6 +3241,7 @@ V.privacy=()=>`<div class="bar"><button class="ib" onclick="history.length>1&&vi
 <li><b>విద్యార్థి:</b> మొదటి పేరు, తరగతి, టెస్ట్ మార్కులు, హోంవర్క్ పూర్తి చేసిన సమాచారం, అడిగిన సందేహాలు, ఆటల స్కోర్లు.</li>
 <li><b>ఉపాధ్యాయులు:</b> పాఠశాల పేరు, మండలం/జిల్లా, ఉపాధ్యాయుల పేరు, ఫోన్ (ఐచ్ఛికం).</li>
 <li>ఫోటోలు, ఆధార్, చిరునామా, తల్లిదండ్రుల ఫోన్, లొకేషన్ – <b>ఏవీ తీసుకోము</b>.</li>
+<li>📊 యాప్ ఎంతమంది వాడుతున్నారో తెలుసుకోవడానికి రోజుకు ఒక్కసారి <b>పేరు లేని గణన</b> మాత్రమే: యాదృచ్ఛిక పరికర కోడ్ + తరగతి (పేరు, ఫోన్ కాదు).</li>
 <li>🪪 ID కార్డు / ఫోటో / స్టిక్కర్ టూల్‌లో పెట్టే ఫోటో, వివరాలు <b>ఈ ఫోన్‌లోనే</b> ఉంటాయి – సర్వర్‌కు, సింక్‌కు వెళ్లవు; 🗑️ తో ఎప్పుడైనా తీసేయవచ్చు.</li></ul>
 <p class="mut">పిల్లల <b>మొదటి పేరు మాత్రమే</b> రాయండి (పూర్తి పేరు, ఇంటిపేరు అవసరం లేదు).</p></div>
 <div class="card"><h3>డేటా ఎక్కడ ఉంటుంది?</h3><ul class="steps">
@@ -6569,7 +6626,12 @@ setTimeout(navWatch,0);
 (function(){const sp=document.getElementById('splash');if(!sp)return;let seen=false;try{seen=sessionStorage.getItem('raiSplash')==='1';sessionStorage.setItem('raiSplash','1');}catch(e){}
  if(seen){sp.remove();return;}setTimeout(()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),500);},900);})();
 if(S.cfg.type)Sync.start();
-if(/^https?:$/.test(location.protocol))loadPubCfg();
+if(/^https?:$/.test(location.protocol))loadPubCfg().then(()=>setTimeout(hiPing,4000));
+/* 📊 పేరు లేని గణన – రోజుకు ఒక్కసారి: యాదృచ్ఛిక పరికర కోడ్ + మోడ్ + తరగతి మాత్రమే (పేరు, ఫోన్ కాదు) */
+function hiPing(){try{const sv=pubServer();if(!sv||!navigator.onLine)return;const t=new Date().toISOString().slice(0,10);if(localStorage.getItem('raiHi')===t)return;
+ let d=localStorage.getItem('raiDev');if(!/^[a-z0-9]{8,24}$/.test(d||'')){d=Array.from(crypto.getRandomValues(new Uint8Array(8)),x=>(x%36).toString(36)).join('')+Date.now().toString(36).slice(-4);localStorage.setItem('raiDev',d);}
+ const isT=!!(S.cfg&&S.cfg.isT),m=isT?'t':(S.cfg&&S.cfg.type?'s':'solo'),c=isT?0:((S.cur&&+S.cur.c)||0);if(!isT&&!c)return;
+ fetch(sv,{method:'POST',body:JSON.stringify({a:'hi',dev:d,m,c})}).then(r=>r.json()).then(j=>{if(j&&j.ok)localStorage.setItem('raiHi',t);}).catch(()=>{});}catch(e){}}
 
 /* 📤 PDF నేరుగా అప్‌లోడ్ (Google Sheets సర్వర్ → యజమాని Google Drive) */
 const UPMAX=20*1048576,UPCH=2000000;let UPBUSY=false;
