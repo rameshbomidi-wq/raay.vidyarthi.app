@@ -3163,7 +3163,7 @@ function render0(){const app=$('#app');app.classList.toggle('v4bg',((view==='hom
 function header(){const p=pendingHw().length;return `<header class="top"><button class="ib" onclick="go('menu')" aria-label="మెనూ">☰</button><div class="who"><b>${esc(S.cur.n)}</b><small>${S.cur.c}వ తరగతి<span class="hd"> • ${fmtD(todayS())}</span></small></div>${view==='home'?`<button class="ib hstar" onclick="toast('టెస్ట్‌లో 80% పైన = 3⭐, హోంవర్క్ = 1⭐, ఆటలో 10+ = 1⭐')">⭐<small>${stars()}</small></button><button class="ib hav" onclick="go('avatar')" aria-label="బొమ్మ మార్చు">${avOf(S.cur.n)}</button>`:''}${S.cfg.type?`<button class="ib" id="syncb" onclick="go('sync')" aria-label="సింక్">${syncIcon()}</button>`:''}<button class="ib cal" onclick="go('schedule')" aria-label="షెడ్యూల్">📅</button><button class="ib bell" onclick="go('homework',{tab:'pend'})" aria-label="పెండింగ్">🔔${p?`<i>${p}</i>`:''}</button></header>`;}
 function nav(){const it=[['home','🏠','హోమ్'],['learn','📖','నేర్చుకో'],['test','📝','టెస్ట్'],['games','🎮','ఆటలు'],['homework','📒','హోంవర్క్']];
  const ph=S.cur?pendingHw().length:0;return `<nav class="bn">${it.map(([v,i,t])=>`<button class="${view===v||PARENT[view]===v?'on':''}" onclick="go('${v}')"><span>${i}${v==='homework'&&ph?`<i>${ph}</i>`:''}</span>${t}</button>`).join('')}</nav>`;}
-const APPV='2026.12.06-3';
+const APPV='2026.12.06-4';
 function footer(){return `<footer class="ft">© ${new Date().getFullYear()} <a href="${SITE}" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br><small style="opacity:.6">వెర్షన్ ${APPV}</small></footer>`;}
 const V={};
 
@@ -4202,7 +4202,7 @@ function nextQ(){if(T.i<T.qs.length-1){T.i++;render();}else finishTest();}
 function quitTest(){if(confirm('టెస్ట్ మధ్యలో ఆపేయాలా? జవాబులు సేవ్ కావు.')){if(T&&T.ssc)go('ssc',{s:T.s,tab:'quiz'});else if(T&&T.lt)go('tbl',{s:T.s,id:String(T.lt).replace(/_wb$/,'')});else go('test');}}
 function finishTest(){const sec=Math.round((Date.now()-T.start)/1000);let sc=0;
  const rv=T.qs.map((q,i)=>{const y=q.fr?String(T.ans[i]==null?'':T.ans[i]).trim():q.o[T.ans[i]],ok=q.fr?(qpNorm(y)!==''&&qpNorm(y)===qpNorm(q.a)):y===q.a;if(ok)sc++;return {q:plainT(q.q),y:y||'',a:q.a,ok,...(q.l?{l:q.l}:{})};});
- const r={id:uid(),n:me(),c:S.cur.c,sb:T.s,s:sc,t:T.qs.length,sec,d:new Date().toISOString(),rv};if(T.pid)Object.assign(r,{pid:T.pid,ti:T.ti,kind:'qp'});if(T.lt)Object.assign(r,{lt:T.lt,ti:T.ti});if(T.ssc)Object.assign(r,{ssc:1,ti:T.ti});put('results',r);go('result',{id:r.id});if(sc*100/T.qs.length>=80){setTimeout(confetti,200);beep('win');}else beep('ok');}
+ const r={id:uid(),n:me(),c:S.cur.c,sb:T.s,s:sc,t:T.qs.length,sec,d:new Date().toISOString(),rv};if(T.pid)Object.assign(r,{pid:T.pid,ti:T.ti,kind:'qp'});if(T.lt)Object.assign(r,{lt:T.lt,ti:T.ti});if(T.ssc)Object.assign(r,{ssc:1,ti:T.ti});put('results',r);go('result',{id:r.id});if(T.lt&&soloSelf())setTimeout(()=>toast('🔓 ఈ పాఠం జవాబులు ఇప్పుడు తెరుచుకున్నాయి – వర్క్‌బుక్‌లో 🔑 నొక్కి నీ జవాబులతో పోల్చుకో',4500),900);if(sc*100/T.qs.length>=80){setTimeout(confetti,200);beep('win');}else beep('ok');}
 V.result=()=>{const r=live('results').find(x=>x.id===param.id);if(!r)return '<div class="empty">ఫలితం దొరకలేదు</div>';if(r.kind==='ws'){param={id:r.id};return V.wsres();}const p=Math.round(r.s*100/r.t);
  const msg=p>=80?'🌟 అద్భుతం!':p>=60?'👏 బాగుంది!':p>=40?'🙂 పర్వాలేదు, ఇంకా సాధన చేయి':'💪 మళ్ళీ ప్రయత్నించు!';
  return `<div class="bar"><button class="ib" onclick="go('test',{tab:'done'})">←</button><h2>${r.ti?esc(r.ti):SUBJ[r.sb].n} – ఫలితం</h2></div>
@@ -6358,11 +6358,14 @@ function ansPanel(){let el=document.getElementById('ansp');if(!el||!ansRaw(BV.ur
  if(!a){const ck=ansCls()+'|'+ansFile(BV.url)+'|'+BV.page,w=ANSD[ck]==='…'||ANSD[ck]===undefined;el.innerHTML=`<div class="ansh"><b>🔑 ఈ పేజీ జవాబులు</b><button onclick="INK.showAns=false;ansPanel();akShowBtn()">✕</button></div><p style="padding:10px 4px">${w?'⏳ జవాబులు తెరుస్తోంది…':'⚠️ '+akErrMsg()}</p>`;el.hidden=!INK.showAns;return;}
  el.innerHTML=`<div class="ansh"><b>🔑 ఈ పేజీ జవాబులు</b><button onclick="INK.showAns=false;ansPanel();akShowBtn()">✕</button></div><ol class="ansl">${a.map(x=>/^— /.test(x)?`<li class="ah">${esc(x.replace(/^— | —$/g,''))}</li>`:`<li>${esc(x)}</li>`).join('')}</ol><small>👀 నీ జవాబుతో పోల్చి చూసుకో. తప్పు ఉంటే 🧽 తో తుడిచి సరిచేయి.</small>`;el.hidden=!INK.showAns;}
 /* విద్యార్థి: జవాబుల పొర చూపించడం */
+/* 🙋 పాఠశాల లేకుండా సొంతంగా వాడేవారు (2026.12.06-4): టీచర్ లేరు → ఆ పాఠం టెస్ట్ (లేదా వర్క్‌బుక్ టెస్ట్) ఒక్కసారి రాస్తే ఆ పాఠం జవాబులు తెరుచుకుంటాయి – “ముందు రాయి, తర్వాత పోల్చుకో” */
+function soloSelf(){return !(S.cfg&&S.cfg.type);}
+function soloOpen(lo){return !!(lo&&soloSelf()&&(tbBest(lo.L.id)!==null||tbBest(lo.L.id+'_wb')!==null));}
 function akState(){const k=akGet(BV.url,BV.page),a=ansRaw(BV.url,BV.page),lo=ansLessonOf(BV.url,BV.page),t=!!param.ak||view==='teacher';
- const open=t||!!(k&&k.on)||!!(lo&&(wbaOpen(ansCls(),lo.L.id)||wbaBook(ansCls(),lo.s)));return {k,a,open,has:!!((k&&k.has)||a)};}
+ const open=t||!!(k&&k.on)||!!(lo&&(wbaOpen(ansCls(),lo.L.id)||wbaBook(ansCls(),lo.s)))||soloOpen(lo);return {k,a,open,has:!!((k&&k.has)||a),lo};}
 function akShowBtn(){const b=document.getElementById('akbtn');if(!b)return;const st=akState();if(!st.has){b.hidden=true;ansPanel();return;}b.hidden=false;
  const on=INK.showKey||INK.showAns;b.textContent=st.open?(on?'🔑 దాచు':'🔑 జవాబులు'):'🔒 జవాబులు';b.classList.toggle('on',!!(st.open&&on));ansPanel();}
-function akToggle(){const st=akState();if(!st.has)return;if(!st.open)return toast('🔒 టీచర్ జవాబులు ఇంకా తెరవలేదు – ముందు నువ్వే రాయి!');const on=INK.showKey||INK.showAns;
+function akToggle(){const st=akState();if(!st.has)return;if(!st.open){if(soloSelf()&&st.lo){if(confirm('🔒 ఈ పాఠం జవాబులు చూడాలంటే ముందు “'+st.lo.L.t+'” టెస్ట్ ఒక్కసారి రాయి.\nటెస్ట్ రాసిన వెంటనే జవాబులు తెరుచుకుంటాయి 🔓\n\nఇప్పుడే టెస్ట్ రాయాలా?'))startLesTest(st.lo.s,st.lo.L.id);return;}return toast(soloSelf()?'🔒 ఈ పేజీకి పాఠం టెస్ట్ లేదు – జవాబులు టీచర్ ద్వారానే':'🔒 టీచర్ జవాబులు ఇంకా తెరవలేదు – ముందు నువ్వే రాయి!');}const on=INK.showKey||INK.showAns;
  if(!on&&!param.ak&&INK.d&&!INK.d.s.length&&!INK.d.t.length&&!confirm('నువ్వు ఈ పేజీలో ఇంకా ఏమీ రాయలేదు. ముందు రాసి తర్వాత చూస్తే బాగా నేర్చుకుంటావు. ఇప్పుడే జవాబులు చూడాలా?'))return;
  INK.showKey=!on&&!!(st.k&&st.k.has);INK.showAns=!on&&!!st.a;akShowBtn();inkDraw();if(!on)toast('జవాబులతో నీ జవాబు పోల్చి చూసుకో ✔');}
 async function pdfInit(){try{wbaLoad(ansCls());}catch(e){}INK.showAns=false;INK.on=false;INK.key='';INK.d=null;INK.showKey=false;INK.col=param.ak?'#16a34a':'#1d4ed8';INK.tool='pen';if(!param.ak)INK.akm=null;const u=param.u;BV={url:u,page:(S.bookPos||{})[u]||1,zoom:1,doc:null,tok:0};
