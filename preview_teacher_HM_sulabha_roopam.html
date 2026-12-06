@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>సులభ రూపం – ప్రివ్యూ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f3d2e;--card:#fff;--ink:#1f2937;--mut:#6b7280;--g:#16a34a;--g2:#15803d;--b:#2563eb;--o:#f59e0b;--r:#e11d48;--line:#e5e7eb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:'Noto Sans Telugu',system-ui,sans-serif;color:var(--ink)}
+.wrap{max-width:1240px;margin:0 auto;padding:20px 16px 40px}
+h1{color:#fff;font-size:24px;margin:6px 0 4px}
+.sub{color:#bbf7d0;margin:0 0 18px;font-size:15px;line-height:1.6}
+.note{background:#fef9c3;border-left:6px solid var(--o);border-radius:12px;padding:12px 14px;margin:0 0 20px;font-size:14.5px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.cap{color:#fde68a;font-weight:800;font-size:15px;margin:0 0 8px;text-align:center}
+.ph{background:#f1f5f9;border-radius:30px;border:8px solid #111827;min-height:600px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.top{background:linear-gradient(90deg,#7c3aed,#db2777);color:#fff;padding:14px 14px 12px;display:flex;align-items:center;gap:8px}
+.top b{font-size:16px;flex:1}
+.q{background:rgba(255,255,255,.22);border:0;color:#fff;border-radius:999px;font-size:13px;padding:5px 10px;font-family:inherit}
+.body{padding:14px;flex:1;display:flex;flex-direction:column;gap:12px}
+.hi{font-size:15px;margin:2px 0 0}
+.hi small{display:block;color:var(--mut);font-size:13px}
+.big{display:flex;align-items:center;gap:14px;border:0;border-radius:20px;padding:18px 16px;color:#fff;text-align:left;font-family:inherit;cursor:pointer;width:100%}
+.big .ic{font-size:34px;line-height:1}
+.big b{font-size:19px;display:block}
+.big span{font-size:13px;opacity:.92}
+.b1{background:linear-gradient(135deg,#16a34a,#0d9488)}
+.b2{background:linear-gradient(135deg,#2563eb,#7c3aed)}
+.b3{background:linear-gradient(135deg,#f59e0b,#ea580c)}
+.alert{background:#fff;border:2px solid #fecaca;border-radius:14px;padding:10px 12px;font-size:14px;display:flex;align-items:center;gap:8px}
+.alert i{font-style:normal;background:var(--r);color:#fff;border-radius:999px;padding:1px 9px;font-weight:800}
+.more{margin-top:auto;background:#fff;border:2px dashed #94a3b8;border-radius:16px;padding:12px;font-size:16px;font-weight:800;color:#334155;font-family:inherit;width:100%}
+.li{background:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:10px;align-items:center;border:1px solid var(--line)}
+.li .ic{font-size:24px}
+.li b{font-size:15px;display:block}
+.li span{font-size:12.5px;color:var(--mut)}
+.gh{font-size:13px;font-weight:800;color:#475569;margin:4px 2px -4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:14px}
+.chip.on{background:var(--b);border-color:var(--b);color:#fff;font-weight:700}
+label{font-size:14px;font-weight:700;color:#334155}
+.inp{background:#fff;border:2px solid #cbd5e1;border-radius:12px;padding:12px;font-size:15px;color:#94a3b8;min-height:46px}
+.inp.tall{min-height:90px}
+.go{background:var(--g);color:#fff;border:0;border-radius:16px;padding:16px;font-size:18px;font-weight:800;font-family:inherit;width:100%}
+.ok{background:#dcfce7;border:2px solid #86efac;border-radius:14px;padding:12px;font-size:15px;text-align:center;font-weight:700;color:#166534}
+.steps{display:flex;gap:6px;justify-content:center;margin:2px 0}
+.steps i{width:34px;height:7px;border-radius:9px;background:#cbd5e1}
+.steps i.on{background:var(--g)}
+.stp{font-size:13px;color:var(--mut);text-align:center}
+.qbig{font-size:21px;font-weight:800;text-align:center;margin:10px 0 2px}
+.hint{font-size:13px;color:var(--mut);text-align:center;margin:0}
+.wa{background:#25d366;color:#fff;border:0;border-radius:16px;padding:16px;font-size:18px;font-weight:800;font-family:inherit;width:100%}
+.save{background:#fff;border:2px solid var(--o);border-radius:14px;padding:12px;font-size:14px;line-height:1.7}
+.save b{color:#b45309}
+.ar{font-size:30px;text-align:center;margin:0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:14.5px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#ecfdf5;color:#065f46}
+td.old{color:#b91c1c;text-decoration:line-through}
+td.new{color:#166534;font-weight:700}
+.sec{color:#fff;font-size:19px;margin:30px 0 10px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.box{background:#fff;border-radius:16px;padding:14px;font-size:14.5px;line-height:1.75}
+.box h3{margin:0 0 6px;font-size:16px}
+.box.bad h3{color:#b91c1c}.box.good h3{color:#166534}
+.foot{color:#bbf7d0;text-align:center;margin-top:30px;font-size:14px}
+.foot a{color:#fde68a}
+@media (max-width:420px){.ph{min-height:auto}.big b{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>👩‍🏫 టీచర్ ప్యానెల్ + HM నమోదు – సులభ రూపం (ప్రివ్యూ మాత్రమే)</h1>
+<p class="sub">ఇది కేవలం చూడటానికి. యాప్‌లో ఇంకా ఏమీ మారలేదు. ఏ ఫీచర్ తొలగించం – రోజూ వాడేవి ముందు, మిగిలినవి “మరిన్ని” లోపల.</p>
+<div class="note">🎯 <b>ముఖ్య ఆలోచన:</b> టీచర్ తెరవగానే <b>3 పెద్ద బటన్లు మాత్రమే</b> – హాజరు, హోంవర్క్, మార్కులు. ప్రతి పేజీలో <b>ఒక్కటే పని</b>, ఒక్కటే ఆకుపచ్చ బటన్. కష్టమైన English పదాలు (సింక్, రోస్టర్, ఇంపోర్ట్) తీసేసి సాదా తెలుగు.</div>
+
+<div class="grid">
+ <div>
+  <p class="cap">① టీచర్ తెరవగానే</p>
+  <div class="ph">
+   <div class="top"><b>🏫 ZPHS టి.వి. పల్లి</b><button class="q">❓ వీడియో</button></div>
+   <div class="body">
+    <p class="hi">🙏 నమస్తే రమేష్ గారు<small>ఈరోజు ఏమి చేయాలి?</small></p>
+    <button class="big b1"><span class="ic">✅</span><div><b>ఈరోజు హాజరు</b><span>పిల్లలు వచ్చారా – ఒక్క నొక్కుతో</span></div></button>
+    <button class="big b2"><span class="ic">📒</span><div><b>హోంవర్క్ ఇవ్వు</b><span>రాసి పంపితే పిల్లల ఫోన్‌కు చేరుతుంది</span></div></button>
+    <button class="big b3"><span class="ic">✏️</span><div><b>మార్కులు పెట్టు</b><span>FA / SA మార్కులు</span></div></button>
+    <div class="alert">💬 పిల్లల సందేహాలు <i>3</i> <span style="margin-left:auto;color:#2563eb;font-weight:700">చూడు ›</span></div>
+    <button class="more">➕ మరిన్ని పనులు</button>
+   </div>
+  </div>
+ </div>
+
+ <div>
+  <p class="cap">② “మరిన్ని పనులు” నొక్కితే</p>
+  <div class="ph">
+   <div class="top"><b>← మరిన్ని పనులు</b></div>
+   <div class="body" style="gap:8px">
+    <p class="gh">📘 పాఠాలు</p>
+    <div class="li"><span class="ic">📘</span><div><b>పాఠాలు & జవాబులు</b><span>జవాబులు పిల్లలకు తెరవడం / మూయడం</span></div></div>
+    <div class="li"><span class="ic">📝</span><div><b>టెస్ట్ పేపర్ తయారు</b><span>ప్రింట్ లేదా ఫోన్‌లో టెస్ట్</span></div></div>
+    <div class="li"><span class="ic">🎬</span><div><b>వీడియో పాఠాలు</b><span>YouTube లింక్ పెట్టండి</span></div></div>
+    <p class="gh">🏫 పాఠశాల</p>
+    <div class="li"><span class="ic">📅</span><div><b>సెలవులు / కార్యక్రమాలు</b><span>పిల్లల ఫోన్‌లో కనిపిస్తాయి</span></div></div>
+    <div class="li"><span class="ic">📢</span><div><b>బడి వార్తలు, ఫోటోలు</b><span>హోమ్‌లో స్లైడ్‌గా</span></div></div>
+    <div class="li"><span class="ic">📊</span><div><b>తరగతి రిపోర్ట్</b><span>ఎవరు బాగా, ఎవరు వెనుక</span></div></div>
+    <p class="gh">⚙️ HM కు మాత్రమే</p>
+    <div class="li"><span class="ic">👥</span><div><b>ఉపాధ్యాయులను చేర్చు</b><span>WhatsApp లో లింక్ పంపు</span></div></div>
+   </div>
+  </div>
+ </div>
+
+ <div>
+  <p class="cap">③ హోంవర్క్ – ఒక్క పని, ఒక్క బటన్</p>
+  <div class="ph">
+   <div class="top"><b>← 📒 హోంవర్క్ ఇవ్వు</b><button class="q">❓</button></div>
+   <div class="body">
+    <label>1. తరగతి</label>
+    <div class="chips"><span class="chip">3వ</span><span class="chip on">4వ</span><span class="chip">5వ</span></div>
+    <label>2. సబ్జెక్టు</label>
+    <div class="chips"><span class="chip">తెలుగు</span><span class="chip on">గణితం</span><span class="chip">English</span><span class="chip">EVS</span></div>
+    <label>3. ఏమి చేయాలి?</label>
+    <div class="inp tall">ఉదా: పుట 45 – 1 నుండి 5 లెక్కలు చేయండి</div>
+    <button class="go">📤 పిల్లలకు పంపు</button>
+    <div class="ok">✅ పంపాం! 4వ తరగతి 28 మంది ఫోన్‌కు చేరుతుంది</div>
+   </div>
+  </div>
+ </div>
+
+ <div>
+  <p class="cap">④ HM నమోదు – ఒక పేజీకి ఒక్క ప్రశ్న</p>
+  <div class="ph">
+   <div class="top"><b>🏫 మీ పాఠశాలను చేర్చండి</b></div>
+   <div class="body">
+    <div class="steps"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+    <p class="stp">అడుగు 2 / 4</p>
+    <p class="qbig">మీ ఊరు పేరు?</p>
+    <p class="hint">ఒకే పేరుతో రెండు బడులు ఉంటే తేడా తెలియడానికి</p>
+    <div class="inp">ఉదా: టి.వి. పల్లి, గూడూరు</div>
+    <button class="go">తర్వాత ›</button>
+    <p class="ar">⬇️</p>
+    <p class="stp" style="font-weight:800;color:#166534">చివరి అడుగు (4 / 4)</p>
+    <div class="save">📸 <b>ఈ పేజీ ఫోటో తీసుకోండి</b> – మీ పాఠశాల కోడ్, రహస్య కీ ఇందులో ఉన్నాయి. పోతే తిరిగి రావు.</div>
+    <button class="wa">🟢 ఉపాధ్యాయులకు WhatsApp లో పంపు</button>
+   </div>
+  </div>
+ </div>
+</div>
+
+<h2 class="sec">🔤 పదాల మార్పు</h2>
+<table>
+<tr><th>ఇప్పుడు ఉన్నది</th><th>సులభ రూపంలో</th></tr>
+<tr><td class="old">☁️ ఆన్‌లైన్ సింక్</td><td class="new">పిల్లలకు పంపు (ఆటోగా – బటన్ అవసరం లేదు)</td></tr>
+<tr><td class="old">🧑‍🎓 విద్యార్థులు & మార్కులు</td><td class="new">✏️ మార్కులు పెట్టు + 👦 పిల్లల పేర్లు</td></tr>
+<tr><td class="old">📘 పాఠ్యపుస్తకం నోట్స్ & టెస్ట్</td><td class="new">పాఠాలు & జవాబులు</td></tr>
+<tr><td class="old">📝 ప్రశ్నాపత్రం</td><td class="new">టెస్ట్ పేపర్ తయారు</td></tr>
+<tr><td class="old">📅 ఈవెంట్ / టెస్ట్</td><td class="new">సెలవులు / కార్యక్రమాలు</td></tr>
+<tr><td class="old">📢 ఫ్లాష్ / ఫోటోలు</td><td class="new">బడి వార్తలు, ఫోటోలు</td></tr>
+<tr><td class="old">⚙️ సెట్టింగ్స్ / PIN / సర్వర్</td><td class="new">HM కు మాత్రమే – టీచర్‌కు కనిపించదు</td></tr>
+</table>
+
+<h2 class="sec">⚖️ ఇప్పుడు vs సులభ రూపం</h2>
+<div class="cmp">
+ <div class="box bad"><h3>😟 ఇప్పుడు</h3>తెరవగానే <b>18 విభాగాలు</b>, 4 గుంపులు.<br>ఏది రోజూ, ఏది ఎప్పుడో – తెలియదు.<br>“సింక్”, “రోస్టర్” లాంటి పదాలు.<br>HM నమోదు ఒకే పొడవైన ఫారమ్.</div>
+ <div class="box good"><h3>😊 సులభ రూపం</h3>తెరవగానే <b>3 పెద్ద బటన్లు</b> + సందేహాల గుర్తు.<br>మిగిలిన 14 “మరిన్ని” లో – ఒక్కో దానికి ఒక వరుస వివరణ.<br>సాదా తెలుగు పదాలు.<br>HM నమోదు 4 చిన్న అడుగులు + WhatsApp బటన్.</div>
+</div>
+
+<p class="foot">మీరు “సరే” అంటేనే యాప్‌లో పెడతాం • మార్పులు కావాలంటే చెప్పండి<br><a href="https://raayeducation.in" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a></p>
+</div>
+</body>
+</html>
