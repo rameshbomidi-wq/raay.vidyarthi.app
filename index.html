@@ -3219,7 +3219,7 @@ function render0(){const app=$('#app');app.classList.toggle('v4bg',((view==='hom
 function header(){const p=pendingHw().length;return `<header class="top"><button class="ib" onclick="go('menu')" aria-label="మెనూ">☰</button><div class="who"><b>${esc(S.cur.n)}</b><small>${S.cur.c}వ తరగతి<span class="hd"> • ${fmtD(todayS())}</span></small></div>${view==='home'?`<button class="ib hstar" onclick="toast('టెస్ట్‌లో 80% పైన = 3⭐, హోంవర్క్ = 1⭐, ఆటలో 10+ = 1⭐')">⭐<small>${stars()}</small></button><button class="ib hav" onclick="go('avatar')" aria-label="బొమ్మ మార్చు">${avOf(S.cur.n)}</button>`:''}${S.cfg.type?`<button class="ib" id="syncb" onclick="go('sync')" aria-label="సింక్">${syncIcon()}</button>`:''}<button class="ib cal" onclick="go('schedule')" aria-label="షెడ్యూల్">📅</button><button class="ib bell" onclick="go('homework',{tab:'pend'})" aria-label="పెండింగ్">🔔${p?`<i>${p}</i>`:''}</button></header>`;}
 function nav(){const it=[['home','🏠','హోమ్'],['learn','📖','నేర్చుకో'],['test','📝','టెస్ట్'],['games','🎮','ఆటలు'],['homework','📒','హోంవర్క్']];
  const ph=S.cur?pendingHw().length:0;return `<nav class="bn">${it.map(([v,i,t])=>`<button class="${view===v||PARENT[view]===v?'on':''}" onclick="go('${v}')"><span>${i}${v==='homework'&&ph?`<i>${ph}</i>`:''}</span>${t}</button>`).join('')}</nav>`;}
-const APPV='2026.12.06-6';
+const APPV='2026.12.06-7';
 function footer(){return `<footer class="ft">© ${new Date().getFullYear()} <a href="${SITE}" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br><small style="opacity:.6">వెర్షన్ ${APPV}</small></footer>`;}
 const V={};
 
@@ -3261,8 +3261,12 @@ V.privacy=()=>`<div class="bar"><button class="ib" onclick="history.length>1&&vi
 <p class="mut center">చివరి మార్పు: అక్టోబర్ 2026</p>`;
 V.welcome=()=>{const w=param.w||'';const ps=pubServer();const back=`<button class="link" onclick="go('welcome')">← వెనుకకు</button>`;
  if(w==='t'){if(!ps)return `<div class="wel"><div class="logo">⏳</div><h1>సర్వర్ లోడ్ అవుతోంది...</h1><p>ఇంటర్నెట్ ఆన్‌లో ఉందో చూసి, కాసేపటి తర్వాత మళ్ళీ ప్రయత్నించండి.</p>${back}</div>`;
-  pubCap();if(PUB.full)return `<div class="wel"><div class="logo">🖥️</div><h1>పబ్లిక్ సర్వర్ నిండింది 🙏</h1><p>రాయ్ ఎడ్యుకేషన్ ఉచిత పబ్లిక్ సర్వర్‌లో ${PUB.max||50} పాఠశాలలు ఉన్నాయి. మీ పాఠశాలకు <b>సొంత ఉచిత సర్వర్</b> 3 అడుగుల్లో తయారు చేసుకోండి – మీ పిల్లల డేటా మీ Google ఖాతాలోనే ఉంటుంది, పరిమితి ఉండదు.</p>
-<button class="btn" onclick="go('welcome',{w:'own'})">🖥️ సొంత సర్వర్ తయారు చేయి ▶</button><br><button class="link" onclick="go('welcome',{w:'tl'})">🔑 ఇప్పటికే నమోదు చేశాను – టీచర్ లాగిన్</button><br>${back}</div>`;
+  pubCap();if(PUB.full)return `<div class="wel"><div class="logo">🙏</div><h1>సర్వర్ నిండింది</h1><p>${PUB.max||50} పాఠశాలలు చేరాయి. మీకు 2 దారులు:</p>
+<button class="btn" style="background:#16a34a;font-size:18px;padding:16px;margin-top:6px" onclick="S.offline=true;save();go('home')">🙋 పిల్లలు – పాఠశాల లేకుండా సొంతంగా వాడుకోండి ▶</button>
+<p class="mut" style="margin:6px 0 14px">పాఠాలు, టెస్టులు, జవాబులు, ఆటలు – అన్నీ ఉచితం. సర్వర్ అవసరం లేదు.</p>
+<button class="btn" style="font-size:16px;padding:14px" onclick="go('welcome',{w:'own'})">🖥️ HM – సొంత సర్వర్ తయారు చేయి ▶</button>
+<p class="mut" style="margin:6px 0 14px">హోంవర్క్, హాజరు, మార్కులు కావాలంటే.</p>
+<button class="link" onclick="go('welcome',{w:'tl'})">🔑 ఇప్పటికే నమోదు చేశాను – టీచర్ లాగిన్</button><br>${back}</div>`;
   return `<div class="wel"><div class="logo">🏫</div><h1>పాఠశాల వివరాలు</h1><p>ఒక్కసారి నమోదు చేస్తే చాలు</p><div class="card" style="text-align:left">
 <label>పాఠశాల పేరు *</label><input id="rgn" maxlength="80" placeholder="ఉదా: ZPHS TV పల్లి">
 <label>మండలం, జిల్లా *</label><input id="rgp" maxlength="80" placeholder="ఉదా: గూడూరు, SPSR నెల్లూరు">
@@ -6060,7 +6064,7 @@ async function regSchool(fromWel){const name=$('#rgn').value.trim(),place=$('#rg
    if(!d.same&&confirm(`“${name}” పేరుతో ఇప్పటికే ఒక పాఠశాల నమోదైంది (📍 ${d.place||''}).\n\nమీ పాఠశాల వేరేదా (వేరే ఊరు/మండలం)? అయితే OK.\nఅదే పాఠశాల అయితే Cancel నొక్కి మీ HM ను అడగండి.`)){
     j=await (await fetch(pubServer(),{method:'POST',body:JSON.stringify({a:'reg',name,place,teacher,phone,force:1})})).json();}
    if(!j.ok&&j.err==='dup'){dupBox(name,j.dup||d);if(b){b.disabled=false;b.textContent=fromWel?'💾 సేవ్ చేసి నమోదు చేయి':'🏫 పాఠశాల నమోదు చేయి';}return;}}
-  if(!j.ok&&j.err==='full'){PUB.full=true;toast('🙏 '+gsErr('full'));go('welcome',{w:'own'});return;}
+  if(!j.ok&&j.err==='full'){PUB.full=true;toast('🙏 '+gsErr('full'));go('welcome',{w:'t'});return;}
   if(!j.ok)throw new Error(gsErr(j.err)==='name'?'పాఠశాల పేరు సరిగా లేదు':gsErr(j.err));
   connectFresh({type:'gs',url:pubServer(),sid:j.id,key:j.skey,tkey:j.tkey,sname:j.name,place,tname:teacher,isT:true,pub:true});if(pin)S.pin=pin;S.offline=false;save();
   toast('🎉 '+j.name+' నమోదు అయింది');if(fromWel)go('welcome',{w:'note'});else go('teacher',{t:'sy',newreg:1});}
