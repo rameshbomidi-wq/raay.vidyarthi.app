@@ -1712,9 +1712,25 @@ function rm_(b, a, sid) {
   } catch (x) { return json_({ok: false, err: 'drive'}); }
 }
 
+/* 🏫 ఒకే పాఠశాల రెండుసార్లు నమోదు కాకుండా: పేరు (ఖాళీలు/చుక్కలు తీసి) ఒకటైతే – ఊరు కూడా ఒకటైతే ఆపుతాం; ఊరు వేరైతే client “వేరే పాఠశాల” అని force:1 పంపితేనే */
+function nkey_(t) { return String(t || '').toLowerCase().replace(/[\s.,\-_\/()'"&]+/g, ''); }
+function mask_(t) { t = String(t || '').trim(); return t ? t.slice(0, 2) + '***' : ''; }
+function dupSchool_(name, place) {
+  var sh = schoolsSh_(), n = sh.getLastRow(); if (n < 2) return null;
+  var v = sh.getRange(2, 1, n - 1, 5).getValues(), k = nkey_(name), p = nkey_(place), hit = null;
+  for (var i = 0; i < v.length; i++) {
+    if (!v[i][0] || nkey_(v[i][1]) !== k) continue;
+    var q = nkey_(v[i][2]), same = !p || !q || q === p || q.indexOf(p) >= 0 || p.indexOf(q) >= 0;
+    hit = {place: String(v[i][2] || ''), hm: mask_(v[i][3]), d: (v[i][4] instanceof Date) ? Utilities.formatDate(v[i][4], 'Asia/Kolkata', 'dd-MM-yyyy') : String(v[i][4] || '').slice(0, 10), same: same};
+    if (same) return hit;
+  }
+  return hit;
+}
 function reg_(b) {
   var name = clean_(b.name, 80), place = clean_(b.place, 80), teacher = clean_(b.teacher, 60), phone = clean_(b.phone, 15);
   if (name.length < 3) return json_({ok: false, err: 'name'});
+  var dp = dupSchool_(name, place);
+  if (dp && (dp.same || !b.force)) return json_({ok: false, err: 'dup', dup: dp});
   var c = CacheService.getScriptCache(), cnt = Number(c.get('regcount') || 0);
   if (nSchools_() >= MAX_SCHOOLS) return json_({ok: false, err: 'full'});
   if (cnt >= MAX_REG_PER_HOUR) return json_({ok: false, err: 'busy'});
@@ -3117,7 +3133,7 @@ function render0(){const app=$('#app');app.classList.toggle('v4bg',((view==='hom
 function header(){const p=pendingHw().length;return `<header class="top"><button class="ib" onclick="go('menu')" aria-label="మెనూ">☰</button><div class="who"><b>${esc(S.cur.n)}</b><small>${S.cur.c}వ తరగతి<span class="hd"> • ${fmtD(todayS())}</span></small></div>${view==='home'?`<button class="ib hstar" onclick="toast('టెస్ట్‌లో 80% పైన = 3⭐, హోంవర్క్ = 1⭐, ఆటలో 10+ = 1⭐')">⭐<small>${stars()}</small></button><button class="ib hav" onclick="go('avatar')" aria-label="బొమ్మ మార్చు">${avOf(S.cur.n)}</button>`:''}${S.cfg.type?`<button class="ib" id="syncb" onclick="go('sync')" aria-label="సింక్">${syncIcon()}</button>`:''}<button class="ib cal" onclick="go('schedule')" aria-label="షెడ్యూల్">📅</button><button class="ib bell" onclick="go('homework',{tab:'pend'})" aria-label="పెండింగ్">🔔${p?`<i>${p}</i>`:''}</button></header>`;}
 function nav(){const it=[['home','🏠','హోమ్'],['learn','📖','నేర్చుకో'],['test','📝','టెస్ట్'],['games','🎮','ఆటలు'],['homework','📒','హోంవర్క్']];
  const ph=S.cur?pendingHw().length:0;return `<nav class="bn">${it.map(([v,i,t])=>`<button class="${view===v||PARENT[view]===v?'on':''}" onclick="go('${v}')"><span>${i}${v==='homework'&&ph?`<i>${ph}</i>`:''}</span>${t}</button>`).join('')}</nav>`;}
-const APPV='2026.12.06-1';
+const APPV='2026.12.06-2';
 function footer(){return `<footer class="ft">© ${new Date().getFullYear()} <a href="${SITE}" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br><small style="opacity:.6">వెర్షన్ ${APPV}</small></footer>`;}
 const V={};
 
@@ -5938,10 +5954,23 @@ function pubServer(){return PUB.server||S.pub||'';}
 async function loadPubCfg(){try{const r=await fetch('config.json?_='+Date.now(),{cache:'no-store'});if(!r.ok)return;const j=await r.json();
  const t=String(j.ownTemplate||'').trim(),tm=t.match(/\/d\/([\w-]{20,})/)||t.match(/^([\w-]{25,})$/);PUB.tpl=tm?'https://docs.google.com/spreadsheets/d/'+tm[1]+'/copy':'';
  const u=String(j.publicServer||'').trim();if(/^https:\/\/script\.google\.com\/.+\/exec$/.test(u)){PUB.server=u;if(S.pub!==u){S.pub=u;save();}if(view==='teacher'||view==='welcome'||!S.cfg.type)softRender();}}catch(e){}}
+function dupBox(name,d){const o=document.getElementById('rgdup');if(o)o.remove();const b=$('#rgbtn');if(!b)return alert('ఈ పాఠశాల ఇప్పటికే నమోదైంది – మీ HM ను అడగండి');
+ b.insertAdjacentHTML('afterend',`<div id="rgdup" class="card" style="margin-top:12px;border:2px solid #f59e0b;background:#fffbeb">
+<b style="font-size:17px">🏫 “${esc(name)}” ఇప్పటికే నమోదైంది</b>
+<p class="mut" style="margin:6px 0">📍 ${esc(d.place||'')}${d.hm?' • నమోదు చేసినవారు: '+esc(d.hm):''}${d.d?' • '+esc(d.d):''}</p>
+<p style="margin:6px 0">ఒకే పాఠశాలకు రెండు నమోదులు వద్దు – పిల్లలు, మార్కులు, హోంవర్క్ రెండు చోట్ల విడిపోతాయి.</p>
+<p style="margin:6px 0"><b>👉 మీ HM / నమోదు చేసిన ఉపాధ్యాయుణ్ణి అడగండి:</b></p>
+<p style="margin:4px 0">• <b>ఉపాధ్యాయులు:</b> పాఠశాల కోడ్ + టీచర్ కీ (లేదా టీచర్ లింక్) తీసుకుని కింద ఉన్న “🔑 ఇప్పటికే నమోదు చేశాను – టీచర్ లాగిన్” నొక్కి చేరండి.</p>
+<p style="margin:4px 0">• <b>విద్యార్థులు / తల్లిదండ్రులు:</b> పాఠశాల జాయిన్ లింక్ అడగండి.</p></div>`);
+ document.getElementById('rgdup').scrollIntoView({behavior:'smooth',block:'center'});}
 async function regSchool(fromWel){const name=$('#rgn').value.trim(),place=$('#rgp').value.trim(),teacher=$('#rgt').value.trim(),phone=$('#rgph').value.trim();const pin=fromWel?$('#rgpin').value.trim():'';
  if(name.length<3)return toast('పాఠశాల పేరు రాయండి');if(!place)return toast('మండలం/జిల్లా రాయండి');if(!teacher)return toast('మీ పేరు రాయండి');if(fromWel&&!/^\d{4,8}$/.test(pin))return toast('4 అంకెల PIN పెట్టండి');if(fromWel&&!$('#rgok').checked)return toast('అనుమతి బాక్స్ టిక్ చేయండి');
  const b=$('#rgbtn');if(b){b.disabled=true;b.textContent='నమోదు అవుతోంది...';}
- try{const j=await (await fetch(pubServer(),{method:'POST',body:JSON.stringify({a:'reg',name,place,teacher,phone})})).json();
+ try{const o0=document.getElementById('rgdup');if(o0)o0.remove();let j=await (await fetch(pubServer(),{method:'POST',body:JSON.stringify({a:'reg',name,place,teacher,phone})})).json();
+  if(!j.ok&&j.err==='dup'){const d=j.dup||{};
+   if(!d.same&&confirm(`“${name}” పేరుతో ఇప్పటికే ఒక పాఠశాల నమోదైంది (📍 ${d.place||''}).\n\nమీ పాఠశాల వేరేదా (వేరే ఊరు/మండలం)? అయితే OK.\nఅదే పాఠశాల అయితే Cancel నొక్కి మీ HM ను అడగండి.`)){
+    j=await (await fetch(pubServer(),{method:'POST',body:JSON.stringify({a:'reg',name,place,teacher,phone,force:1})})).json();}
+   if(!j.ok&&j.err==='dup'){dupBox(name,j.dup||d);if(b){b.disabled=false;b.textContent=fromWel?'💾 సేవ్ చేసి నమోదు చేయి':'🏫 పాఠశాల నమోదు చేయి';}return;}}
   if(!j.ok&&j.err==='full'){PUB.full=true;toast('🙏 '+gsErr('full'));go('welcome',{w:'own'});return;}
   if(!j.ok)throw new Error(gsErr(j.err)==='name'?'పాఠశాల పేరు సరిగా లేదు':gsErr(j.err));
   connectFresh({type:'gs',url:pubServer(),sid:j.id,key:j.skey,tkey:j.tkey,sname:j.name,place,tname:teacher,isT:true,pub:true});if(pin)S.pin=pin;S.offline=false;save();
