@@ -416,13 +416,15 @@ const wt=(s,i)=>s==='tel'?TW[i]:EW[i][0];
 const wm=i=>EW[i][1];
 
 /* ---------- voice ---------- */
+let SS=null;try{SS=window.speechSynthesis||null;if(SS&&typeof SpeechSynthesisUtterance==='undefined')SS=null}catch(e){SS=null}
+function ssCancel(){try{SS&&SS.cancel()}catch(e){}}
 let voiceOn=store.get('tw_voice',true), teVoice=null, enVoice=null;
-function loadVoices(){try{const v=speechSynthesis.getVoices();teVoice=v.find(x=>/te[-_]IN/i.test(x.lang))||v.find(x=>/^te/i.test(x.lang))||null;
+function loadVoices(){try{const v=SS.getVoices();teVoice=v.find(x=>/te[-_]IN/i.test(x.lang))||v.find(x=>/^te/i.test(x.lang))||null;
  enVoice=v.find(x=>/en[-_]IN/i.test(x.lang))||v.find(x=>/en[-_](GB|US)/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null;
  $('voiceNote').textContent=!v.length?'':teVoice?'🔊 తెలుగు వాయిస్: '+teVoice.name+(enVoice?' • English: '+enVoice.name:''):'⚠️ ఈ పరికరంలో తెలుగు వాయిస్ దొరకలేదు. Android లో Settings → Text-to-speech → Google → తెలుగు install చేయండి.';}catch(e){}}
-if('speechSynthesis' in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
-function say(t,force,lang){if(!t||!(voiceOn||force)||!('speechSynthesis' in window))return;try{speechSynthesis.cancel();sayQ(t,lang)}catch(e){}}
-function sayQ(t,lang){try{const u=new SpeechSynthesisUtterance(t);if(lang==='en'){u.lang='en-IN';if(enVoice)u.voice=enVoice;u.rate=.85}else{u.lang='te-IN';if(teVoice)u.voice=teVoice;u.rate=.85}speechSynthesis.speak(u)}catch(e){}}
+if(!!SS){loadVoices();SS.onvoiceschanged=loadVoices}else{$('voiceNote').textContent='⚠️ ఇక్కడ వాయిస్ (మాట్లాడే సౌకర్యం) లేదు. Chrome బ్రౌజర్‌లో లేదా రాయ్ విద్యార్థి app లో తెరిస్తే పదాలు వినిపిస్తాయి. మిగతావన్నీ పని చేస్తాయి.'}
+function say(t,force,lang){if(!t||!(voiceOn||force)||!(!!SS))return;try{ssCancel();sayQ(t,lang)}catch(e){}}
+function sayQ(t,lang){try{const u=new SpeechSynthesisUtterance(t);if(lang==='en'){u.lang='en-IN';if(enVoice)u.voice=enVoice;u.rate=.85}else{u.lang='te-IN';if(teVoice)u.voice=teVoice;u.rate=.85}SS.speak(u)}catch(e){}}
 function sayW(s,i,force){if(s==='eng'){say(EW[i][0],force,'en')}else say(TW[i],force)}
 function sayMQ(q,force){if(q.sayEn){say(q.sayEn,force,'en')}else say(q.say,force)}
 function updVoiceBtn(){$('bVoice').classList.toggle('on',voiceOn);$('bVoice').textContent=voiceOn?'🔊':'🔇'}
@@ -481,11 +483,12 @@ function pickDistract(s,i,pool,n){
 function makeQ(s,i,type,pool){
  const w=wt(s,i);
  if(type==='mix'){type=pick(s==='eng'?['listen','mean','meanr','miss','jumble']:['listen','miss','jumble'])}
- if(type==='listen'&&!(s==='eng'?enVoice||teVoice:teVoice)&&'speechSynthesis' in window&&speechSynthesis.getVoices().length)type=s==='eng'?'mean':'miss';
+ if(type==='listen'&&!(s==='eng'?enVoice||teVoice:teVoice)&&!!SS&&SS.getVoices().length)type=s==='eng'?'mean':'miss';
  if(s==='eng'){
   if(type==='jumble'&&!enJumbleOK(w))type='miss';
   if(type==='miss'&&![...w].some(isL))type='mean';
  }else{const A=aks(w).filter(x=>x.trim());if(type==='jumble'&&A.length<2)type='miss'}
+ if(type==='listen'&&!SS)type=s==='eng'?'mean':'miss';
  const q={s,i,type};
  if(type==='listen'){q.opts=shuffle([w].concat(pickDistract(s,i,pool,3).map(j=>wt(s,j))));q.ans=w}
  else if(type==='mean'){q.opts=shuffle([wm(i)].concat(pickDistract(s,i,pool,3).map(j=>wm(j))));q.ans=wm(i)}
@@ -579,7 +582,7 @@ function finishQ(ok){
  if(q.type==='jumble'&&!ok)$('jAns').innerHTML+='<div style="width:100%;text-align:center;font-size:1.6rem;color:var(--g)">'+esc(wt(q.s,q.i))+'</div>';
  $('qScore').textContent='⭐ '+S.score;
  if(q.type==='m'){if(voiceOn)say(ok?pick(['భలే','శభాష్','సరైన జవాబు']):'సరైన జవాబు '+(q.num&&/^\d+$/.test(q.ans)?teNum(+q.ans):q.ans))}
- else if(q.s==='eng'){if(voiceOn){speechSynthesis.cancel();sayQ(EW[q.i][0],'en');sayQ(wm(q.i),'te')}}
+ else if(q.s==='eng'){if(voiceOn){ssCancel();sayQ(EW[q.i][0],'en');sayQ(wm(q.i),'te')}}
  else sayW(q.s,q.i);
  S.pos++;persist();S.pos--;
  $('bNext').classList.remove('hide');$('bNext').focus({preventScroll:true});
@@ -614,7 +617,7 @@ function study(){
   draw();show('study');return}
  const L=idxList();$('stTitle').textContent=curLabel()+' ('+L.length+')';$('stInfo').textContent='పదం మీద నొక్కితే వినిపిస్తుంది.';
  $('stList').innerHTML='<div class="wlist">'+L.map(i=>'<button class="wc'+(sub==='eng'?' en':'')+'" data-i="'+i+'"><span class="n">'+(i+1)+'</span>'+esc(wt(sub,i))+(sub==='eng'?'<span class="m">'+esc(wm(i))+'</span>':'')+'</button>').join('')+'</div>';
- $('stList').querySelectorAll('.wc').forEach(b=>b.onclick=()=>{$('stList').querySelectorAll('.cur').forEach(x=>x.classList.remove('cur'));b.classList.add('cur');const i=+b.dataset.i;if(sub==='eng'){speechSynthesis.cancel();sayQ(EW[i][0],'en');sayQ(wm(i),'te')}else sayW(sub,i,true)});
+ $('stList').querySelectorAll('.wc').forEach(b=>b.onclick=()=>{$('stList').querySelectorAll('.cur').forEach(x=>x.classList.remove('cur'));b.classList.add('cur');const i=+b.dataset.i;if(sub==='eng'){ssCancel();sayQ(EW[i][0],'en');sayQ(wm(i),'te')}else sayW(sub,i,true)});
  show('study');
 }
 let P={list:[],pos:0,timer:null,s:'tel'};
@@ -622,7 +625,7 @@ function pres(){P.s=sub;const base=sub==='mat'?[...Array(100).keys()]:idxList();
 function drawP(){const i=P.list[P.pos];$('pWord').classList.toggle('en',P.s!=='tel');
  if(P.s==='mat'){$('pWord').textContent=i+1;$('pMean').textContent=teNum(i+1)+' • '+enNum(i+1);$('pInfo').textContent=(P.pos+1)+' / '+P.list.length}
  else{$('pWord').textContent=wt(P.s,i);$('pMean').textContent=P.s==='eng'?wm(i):'';$('pInfo').textContent=(P.pos+1)+' / '+P.list.length+' · పదం సం. '+(i+1)}}
-function spP(force){if(!(voiceOn||force))return;const i=P.list[P.pos];try{speechSynthesis.cancel()}catch(e){}
+function spP(force){if(!(voiceOn||force))return;const i=P.list[P.pos];try{ssCancel()}catch(e){}
  if(P.s==='mat'){sayQ(teNum(i+1),'te');sayQ(enNum(i+1),'en')}else if(P.s==='eng'){sayQ(EW[i][0],'en');sayQ(wm(i),'te')}else sayQ(TW[i],'te')}
 function pStep(d){P.pos+=d;if(P.pos>=P.list.length){if($('pLoop').checked)P.pos=0;else{P.pos=P.list.length-1;stopPres();return}}if(P.pos<0)P.pos=P.list.length-1;drawP();spP()}
 function playPres(){if(P.timer){stopPres();return}$('pPlay').textContent='⏸ ఆపు';P.timer=setInterval(()=>pStep(1),(+$('pGap').value)*1000)}
@@ -648,7 +651,7 @@ function printWs(){
 
 /* ---------- events ---------- */
 $('bMenu').onclick=openMenu;$('bClose').onclick=closeMenu;$('shade').onclick=closeMenu;
-$('bVoice').onclick=()=>{voiceOn=!voiceOn;store.set('tw_voice',voiceOn);updVoiceBtn();if(!voiceOn)try{speechSynthesis.cancel()}catch(e){}};
+$('bVoice').onclick=()=>{voiceOn=!voiceOn;store.set('tw_voice',voiceOn);updVoiceBtn();if(!voiceOn)try{ssCancel()}catch(e){}};
 $('bHome').onclick=()=>{if(!$('quiz').classList.contains('hide')&&S)persist();show('home')};
 document.querySelectorAll('.subt').forEach(b=>b.onclick=()=>setSub(b.dataset.s));
 $('sTopic').onchange=()=>setTopic($('sTopic').value);
