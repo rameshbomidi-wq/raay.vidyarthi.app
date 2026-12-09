@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission March 2027 Phase-II – స్లిప్ టెస్ట్ తేదీలు & జవాబులు (TM + EM)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&family=Baloo+Tamma+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#1e3a8a;--p2:#2563eb;--acc:#f59e0b;--ok:#15803d;--bg:#f1f5ff;--card:#fff;--ink:#1f2937;--mut:#64748b}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans Telugu',sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.7}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,var(--p),var(--p2));color:#fff;display:flex;align-items:center;gap:8px;padding:8px 10px;box-shadow:0 2px 8px #0003}
+header h1{font-family:'Baloo Tamma 2',sans-serif;font-size:1.05rem;margin:0;flex:1;line-height:1.3}
+header small{display:block;font-weight:400;opacity:.9;font-size:.8rem}
+.hb{background:#ffffff22;border:1px solid #ffffff55;color:#fff;border-radius:10px;min-width:44px;min-height:44px;font-size:1.1rem;cursor:pointer;padding:0 10px}
+.hb.on{background:var(--acc);border-color:var(--acc);color:#000}
+nav{position:fixed;top:0;left:0;bottom:0;width:270px;background:#fff;z-index:30;transform:translateX(-100%);transition:.25s;box-shadow:4px 0 16px #0003;padding:14px;overflow:auto}
+nav.open{transform:none}
+nav h3{margin:4px 0 10px;color:var(--p);font-family:'Baloo Tamma 2'}
+nav a{display:block;padding:11px 12px;border-radius:10px;color:var(--ink);text-decoration:none;margin-bottom:6px;background:#eef2ff}
+nav a:hover,nav a:focus{background:#dbeafe;outline:2px solid var(--p2)}
+#shade{position:fixed;inset:0;background:#0005;z-index:25;display:none}
+#shade.open{display:block}
+main{max-width:900px;margin:auto;padding:12px}
+.paper{background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:14px;border:2px solid #c7d2fe;text-align:center}
+.paper b{color:var(--p)}
+.card{background:var(--card);border-radius:16px;padding:14px;margin-bottom:18px;box-shadow:0 2px 10px #1e3a8a1a;border-left:6px solid var(--p2)}
+.card:focus-within,.card.cur{outline:3px solid var(--acc)}
+.qh{display:flex;gap:8px;align-items:flex-start}
+.qn{background:var(--p);color:#fff;font-family:'Baloo Tamma 2';border-radius:10px;padding:2px 10px;font-size:1.05rem;white-space:nowrap}
+.qt{flex:1;font-weight:600}
+.mk{background:#fef3c7;color:#92400e;border-radius:8px;padding:0 8px;font-size:.85rem;white-space:nowrap}
+.tw{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}
+th,td{border:1px solid #94a3b8;padding:5px 7px;text-align:center;white-space:nowrap}
+th{background:#e0e7ff}
+tr.hl td{background:#fef9c3;font-weight:700}
+td.hl{background:#fef9c3;font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.b{min-height:44px;border:0;border-radius:10px;padding:0 14px;font:inherit;font-size:.95rem;cursor:pointer;background:var(--p2);color:#fff}
+.b.alt{background:#e2e8f0;color:var(--ink)}
+.b:focus{outline:3px solid var(--acc)}
+.ans{display:none;margin-top:10px;background:#f0fdf4;border:2px dashed #86efac;border-radius:12px;padding:10px 12px}
+.ans.show{display:block}
+.ans h4{margin:12px 0 4px;color:var(--ok);font-family:'Baloo Tamma 2';font-size:1.05rem}
+.ans h4:first-child{margin-top:0}
+.st{margin:4px 0;padding-left:4px}
+.f{font-family:'Cambria Math','Times New Roman',serif;font-size:1.12rem;background:#fff;border:1px solid #bbf7d0;border-radius:8px;padding:6px 10px;margin:6px 0;display:block;overflow-x:auto;white-space:nowrap}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px}
+.fr>span:first-child{border-bottom:1.5px solid #000;padding:0 3px}
+.fin{background:#dcfce7;border:2px solid var(--ok);border-radius:10px;padding:6px 10px;font-weight:700;color:#14532d;margin-top:8px}
+.tip{background:#fff7ed;border-left:4px solid var(--acc);padding:6px 10px;border-radius:8px;margin-top:8px;font-size:.93rem}
+.or{text-align:center;font-family:'Baloo Tamma 2';color:#b91c1c;font-size:1.2rem;margin:-6px 0 12px}
+ul.lt{margin:4px 0;padding-left:20px}
+footer{text-align:center;padding:18px 10px 26px;color:var(--mut);font-size:.9rem}
+footer a{color:var(--p);font-weight:700;font-family:'Baloo Tamma 2';font-size:1.15rem;text-decoration:none}
+@media print{
+ header,nav,#shade,.btns,.hb{display:none!important}
+ body{background:#fff;font-size:13px}
+ .card{box-shadow:none;border:1px solid #999;break-inside:avoid;page-break-inside:avoid}
+ .ans{display:block!important}
+ @page{size:A4;margin:12mm}
+}
+
+.tabs{display:flex;gap:6px;max-width:900px;margin:10px auto 0;padding:0 12px;flex-wrap:wrap}
+.tab{flex:1;min-height:46px;border:0;border-radius:12px;font:inherit;font-weight:700;background:#e0e7ff;color:var(--p);cursor:pointer;padding:0 8px}
+.tab.on{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff}
+.pg{display:none}.pg.on{display:block}
+.nx{background:linear-gradient(135deg,#fef3c7,#fde68a);border:2px solid #f59e0b;border-radius:14px;padding:10px 12px;margin-bottom:12px}
+.nx b{color:#92400e}
+.sc{background:#fff;border-radius:14px;margin-bottom:12px;box-shadow:0 2px 8px #1e3a8a14;overflow:hidden}
+.sh{color:#fff;font-family:'Baloo Tamma 2';padding:6px 12px;font-size:1.05rem;display:flex;justify-content:space-between}
+.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px;padding:10px}
+.dt{border-radius:9px;padding:4px 6px;text-align:center;font-size:.9rem;background:#f1f5f9;border:1.5px solid #e2e8f0}
+.dt small{display:block;font-size:.72rem;color:#64748b}
+.dt.past{opacity:.5;text-decoration:line-through}
+.dt.today{background:#16a34a;color:#fff;border-color:#15803d;font-weight:700}.dt.today small{color:#dcfce7}
+.dt.next{background:#fef9c3;border-color:#f59e0b;font-weight:700}
+.dt.hasp{cursor:pointer;outline:2px solid #2563eb}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.chip{min-height:40px;border-radius:20px;border:1.5px solid #c7d2fe;background:#fff;padding:0 12px;font:inherit;cursor:pointer}
+.chip.on{background:var(--p);color:#fff;border-color:var(--p)}
+table.cal td.d{font-weight:700;text-align:left}
+tr.tod td{background:#dcfce7!important;font-weight:700}
+.pl{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:12px;margin-bottom:10px;border-left:6px solid #15803d;cursor:pointer;box-shadow:0 2px 8px #0001}
+.pl b{display:block}.pl small{color:#64748b}
+.lsw{display:flex;gap:6px;margin-bottom:10px}
+.lsw button{flex:1}
+.lang{display:none}.lang.on{display:block}
+.lg{font-size:.8rem;color:#64748b;margin:6px 0 0}
+@media print{.tabs,.chips,.lsw,.pl{display:none!important}.pg{display:none!important}.pg.on{display:block!important}.lang{display:none!important}.lang.on{display:block!important}}
+</style>
+</head>
+<body>
+<header>
+ <button class="hb" id="mb" aria-label="మెనూ">☰</button>
+ <h1>Mission March 2027 · Phase-II<small>SSC 100 Days · స్లిప్ టెస్ట్ తేదీలు & జవాబులు</small></h1>
+ <button class="hb" id="vb" title="ఆటో వాయిస్">🔊</button>
+ <button class="hb" id="ab" title="అన్ని సమాధానాలు">👁</button>
+ <button class="hb" onclick="window.print()" title="ప్రింట్ / PDF">🖨</button>
+</header>
+<div id="shade"></div>
+<nav id="nav">
+ <h3>విభాగాలు</h3>
+ <a href="#" data-p="dates">📅 స్లిప్ టెస్ట్ తేదీలు – సబ్జెక్టు వారీ</a>
+ <a href="#" data-p="cal">🗓 తేదీ వారీ క్యాలెండర్</a>
+ <a href="#" data-p="pap">📝 పేపర్లు & జవాబులు</a>
+ <h3>గణితం 09-12-2026</h3>
+ <a href="#" data-q="0">1. మధ్యగత సూత్రం (4 మా)</a>
+ <a href="#" data-q="1">2. బాహుళకము (8 మా)</a>
+ <a href="#" data-q="2">3(a). సగటు (8 మా)</a>
+ <a href="#" data-q="3">3(b). x, y (8 మా)</a>
+ <p style="font-size:.85rem;color:#64748b">కీలు: ↑↓ ప్రశ్న · Enter జవాబు · Space చదువు · Esc మెనూ</p>
+</nav>
+<div class="tabs">
+ <button class="tab on" data-p="dates">📅 తేదీలు</button>
+ <button class="tab" data-p="cal">🗓 క్యాలెండర్</button>
+ <button class="tab" data-p="pap">📝 జవాబులు</button>
+</div>
+<main>
+<section class="pg on" id="p-dates">
+ <div class="paper"><b>MISSION MARCH 2027 – PHASE-II • SSC 100 DAYS PROGRAMME</b><br>Dates of Slip Tests to be Conducted (అన్ని సబ్జెక్టులు)</div>
+ <div class="nx" id="nx"></div>
+ <div id="subs"></div>
+ <p class="lg">🟢 ఈరోజు · 🟡 తర్వాతి టెస్ట్ · కొట్టివేసినవి = అయిపోయినవి · నీలి అంచు = జవాబులు ఉన్నాయి (నొక్కండి)</p>
+</section>
+<section class="pg" id="p-cal">
+ <div class="chips" id="mch"></div>
+ <div class="tw"><table class="cal" id="calt"></table></div>
+</section>
+<section class="pg" id="p-pap">
+ <div id="plist"></div>
+ <div id="paper1" style="display:none">
+  <div class="lsw"><button class="b" data-l="tm">తెలుగు మీడియం</button><button class="b alt" data-l="em">English Medium</button></div>
+  <div class="lang on" id="L-tm">
+<div class="paper">
+ <b>The District Common Examination Board, SPS Nellore District 2026-27</b><br>
+ MISSION MARCH 2027 · Sub: Mathematics – 2 · Max: 20 Marks · Time: 40 mts
+</div>
+
+<!-- Q1 -->
+<section class="card" id="tq1" tabindex="-1">
+ <div class="qh"><span class="qn">1</span><div class="qt">వర్గీకృత దత్తాంశమునకు మధ్యగత సూత్రము రాసి అందులోని ప్రతి అక్షరాన్ని వివరించండి?</div><span class="mk">4 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <p class="st">వర్గీకృత దత్తాంశమునకు మధ్యగత సూత్రము:</p>
+  <span class="f">మధ్యగతం = l + <span class="fr"><span>(<span class="fr"><span>n</span><span>2</span></span> − cf)</span><span>f</span></span> × h</span>
+  <p class="st">ఇందులో:</p>
+  <ul class="lt">
+   <li><b>l</b> = మధ్యగత తరగతి దిగువ హద్దు</li>
+   <li><b>n</b> = పరిశీలనల సంఖ్య (పౌనఃపున్యాల మొత్తం, Σfᵢ)</li>
+   <li><b>cf</b> = మధ్యగత తరగతికి ముందున్న తరగతి సంచిత పౌనఃపున్యం</li>
+   <li><b>f</b> = మధ్యగత తరగతి పౌనఃపున్యం</li>
+   <li><b>h</b> = తరగతి పొడవు (తరగతి అంతరం పరిమాణం)</li>
+  </ul>
+  <div class="tip">💡 మధ్యగత తరగతి: సంచిత పౌనఃపున్యం n/2 కంటే మొదటిసారిగా ఎక్కువ అయ్యే తరగతి.</div>
+ </div>
+</section>
+
+<!-- Q2 -->
+<section class="card" id="tq2" tabindex="-1">
+ <div class="qh"><span class="qn">2</span><div class="qt">225 విద్యుత్ బల్బుల జీవిత కాలం (గంటలలో)కి సంబంధించిన సమాచారాన్ని కింది దత్తాంశం తెలుపుతుంది.</div><span class="mk">8 మా</span></div>
+ <div class="tw"><table>
+  <tr><th>జీవిత కాలం</th><td>0–20</td><td>20–40</td><td>40–60</td><td>60–80</td><td>80–100</td><td>100–120</td></tr>
+  <tr><th>పౌనఃపున్యం</th><td>10</td><td>35</td><td>52</td><td>61</td><td>38</td><td>29</td></tr>
+ </table></div>
+ <p class="st">కింది ప్రశ్నలకు సమాధానాలు రాయండి?<br>A. బాహుళకము తరగతిని గుర్తించండి. B. f₀, f₁, f₂ విలువలు కనుగొనండి.<br>C. బాహుళకము సూత్రము రాయండి. D. బాహుళకము విలువ కనుగొనండి.</p>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>A. బాహుళకము తరగతి:</h4>
+  <div class="tw"><table>
+   <tr><th>తరగతి</th><td>0–20</td><td>20–40</td><td>40–60</td><td class="hl">60–80</td><td>80–100</td><td>100–120</td></tr>
+   <tr><th>పౌనఃపున్యం</th><td>10</td><td>35</td><td>52 (f₀)</td><td class="hl">61 (f₁)</td><td>38 (f₂)</td><td>29</td></tr>
+  </table></div>
+  <p class="st">గరిష్ఠ పౌనఃపున్యం = 61. ఇది 60–80 తరగతికి చెందినది.</p>
+  <p class="st">∴ <b>బాహుళకము తరగతి = 60 – 80</b></p>
+
+  <h4>B. f₀, f₁, f₂ విలువలు:</h4>
+  <ul class="lt">
+   <li>f₁ = బాహుళక తరగతి పౌనఃపున్యం = <b>61</b></li>
+   <li>f₀ = బాహుళక తరగతికి ముందు తరగతి పౌనఃపున్యం = <b>52</b></li>
+   <li>f₂ = బాహుళక తరగతికి తరువాతి తరగతి పౌనఃపున్యం = <b>38</b></li>
+  </ul>
+  <p class="st">అలాగే l = 60, h = 20</p>
+
+  <h4>C. బాహుళకము సూత్రము:</h4>
+  <span class="f">బాహుళకం = l + <span class="fr"><span>f₁ − f₀</span><span>2f₁ − f₀ − f₂</span></span> × h</span>
+  <p class="st" style="font-size:.93rem">l = బాహుళక తరగతి దిగువ హద్దు, h = తరగతి పొడవు, f₁ = బాహుళక తరగతి పౌనఃపున్యం, f₀ = ముందు తరగతి పౌనఃపున్యం, f₂ = తరువాతి తరగతి పౌనఃపున్యం.</p>
+
+  <h4>D. బాహుళకము విలువ:</h4>
+  <span class="f">బాహుళకం = 60 + <span class="fr"><span>61 − 52</span><span>2(61) − 52 − 38</span></span> × 20</span>
+  <span class="f">= 60 + <span class="fr"><span>9</span><span>122 − 90</span></span> × 20 = 60 + <span class="fr"><span>9</span><span>32</span></span> × 20</span>
+  <span class="f">= 60 + <span class="fr"><span>180</span><span>32</span></span> = 60 + 5.625</span>
+  <div class="fin">∴ బాహుళకం = 65.625 గంటలు (≈ 65.63 గంటలు)</div>
+ </div>
+</section>
+
+<p class="or">3. కింది వానిలో ఏదేని ఒక ప్రశ్నకు సమాధానం వ్రాయండి. (8 మా)</p>
+
+<!-- Q3a -->
+<section class="card" id="tq3a" tabindex="-1">
+ <div class="qh"><span class="qn">3(a)</span><div class="qt">ఒక కర్మాగారంలో 50 మంది కార్మికులు రోజువారీ వేతనాల పంపిణీని పరిగణించండి.</div><span class="mk">8 మా</span></div>
+ <div class="tw"><table>
+  <tr><th>దినసరి భత్యము (₹)</th><td>500–520</td><td>520–540</td><td>540–560</td><td>560–580</td><td>580–600</td></tr>
+  <tr><th>కార్మికుల సంఖ్య</th><td>12</td><td>14</td><td>8</td><td>6</td><td>10</td></tr>
+ </table></div>
+ <p class="st">కింది ప్రశ్నలకు సమాధానాలు రాయండి?<br>A. ప్రతి తరగతి మధ్య విలువలు (xᵢ) &nbsp;B. ప్రతి తరగతి యొక్క uᵢ మరియు dᵢ విలువలు<br>C. సోపాన విచలన పద్ధతిలో సగటు సూత్రము &nbsp;D. సగటు దినసరి భత్యాలను కనుగొనండి.</p>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <p class="st">ఊహించిన సగటు <b>a = 550</b>, తరగతి పొడవు <b>h = 20</b></p>
+  <p class="st">dᵢ = xᵢ − a, &nbsp; uᵢ = <span class="fr"><span>xᵢ − a</span><span>h</span></span></p>
+  <div class="tw"><table>
+   <tr><th>దినసరి భత్యము</th><th>fᵢ</th><th>xᵢ</th><th>dᵢ = xᵢ − 550</th><th>uᵢ = dᵢ/20</th><th>fᵢuᵢ</th></tr>
+   <tr><td>500–520</td><td>12</td><td>510</td><td>−40</td><td>−2</td><td>−24</td></tr>
+   <tr><td>520–540</td><td>14</td><td>530</td><td>−20</td><td>−1</td><td>−14</td></tr>
+   <tr class="hl"><td>540–560</td><td>8</td><td>550</td><td>0</td><td>0</td><td>0</td></tr>
+   <tr><td>560–580</td><td>6</td><td>570</td><td>20</td><td>1</td><td>6</td></tr>
+   <tr><td>580–600</td><td>10</td><td>590</td><td>40</td><td>2</td><td>20</td></tr>
+   <tr><th>మొత్తం</th><th>Σfᵢ = 50</th><th></th><th></th><th></th><th>Σfᵢuᵢ = −12</th></tr>
+  </table></div>
+
+  <h4>A. తరగతి మధ్య విలువలు (xᵢ):</h4>
+  <p class="st">xᵢ = <span class="fr"><span>దిగువ హద్దు + ఎగువ హద్దు</span><span>2</span></span></p>
+  <p class="st">xᵢ = <b>510, 530, 550, 570, 590</b> &nbsp;(ఉదా: (500+520)/2 = 510)</p>
+
+  <h4>B. dᵢ మరియు uᵢ విలువలు:</h4>
+  <ul class="lt">
+   <li>dᵢ = <b>−40, −20, 0, 20, 40</b></li>
+   <li>uᵢ = <b>−2, −1, 0, 1, 2</b></li>
+  </ul>
+
+  <h4>C. సోపాన విచలన పద్ధతిలో సగటు సూత్రము:</h4>
+  <span class="f">x̄ = a + <span class="fr"><span>Σfᵢuᵢ</span><span>Σfᵢ</span></span> × h</span>
+
+  <h4>D. సగటు దినసరి భత్యం:</h4>
+  <span class="f">x̄ = 550 + <span class="fr"><span>−12</span><span>50</span></span> × 20</span>
+  <span class="f">= 550 − <span class="fr"><span>240</span><span>50</span></span> = 550 − 4.8</span>
+  <div class="fin">∴ సగటు దినసరి భత్యం = ₹ 545.20</div>
+ </div>
+</section>
+
+<p class="or">లేదా</p>
+
+<!-- Q3b -->
+<section class="card" id="tq3b" tabindex="-1">
+ <div class="qh"><span class="qn">3(b)</span><div class="qt">కింద ఇవ్వబడిన విభాజనం యొక్క మధ్యగతం 28.5 అయిన కింది ప్రశ్నలకు సమాధానాలు రాయండి?</div><span class="mk">8 మా</span></div>
+ <div class="tw"><table>
+  <tr><th>తరగతి అంతరం</th><td>0–10</td><td>10–20</td><td>20–30</td><td>30–40</td><td>40–50</td><td>50–60</td><td>మొత్తం</td></tr>
+  <tr><th>పౌనఃపున్యం</th><td>5</td><td>x</td><td>20</td><td>15</td><td>y</td><td>5</td><td>60</td></tr>
+ </table></div>
+ <p class="st">A. మధ్యగత తరగతి ని గుర్తించండి. B. N, cf, f, h మరియు l విలువలను కనుగొనండి. C. x, y విలువలు కనుగొనండి.</p>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <div class="tw"><table>
+   <tr><th>తరగతి అంతరం</th><th>పౌనఃపున్యం</th><th>సంచిత పౌనఃపున్యం</th></tr>
+   <tr><td>0–10</td><td>5</td><td>5</td></tr>
+   <tr><td>10–20</td><td>x</td><td>5 + x</td></tr>
+   <tr class="hl"><td>20–30</td><td>20</td><td>25 + x</td></tr>
+   <tr><td>30–40</td><td>15</td><td>40 + x</td></tr>
+   <tr><td>40–50</td><td>y</td><td>40 + x + y</td></tr>
+   <tr><td>50–60</td><td>5</td><td>45 + x + y</td></tr>
+   <tr><th>మొత్తం</th><th>N = 60</th><th></th></tr>
+  </table></div>
+
+  <h4>A. మధ్యగత తరగతి:</h4>
+  <p class="st">మధ్యగతం = 28.5 ఇవ్వబడింది. 28.5 అనేది <b>20 – 30</b> తరగతిలో ఉంది.</p>
+  <p class="st">∴ <b>మధ్యగత తరగతి = 20 – 30</b></p>
+
+  <h4>B. N, cf, f, h, l విలువలు:</h4>
+  <ul class="lt">
+   <li>N = <b>60</b> &nbsp;⇒ N/2 = 30</li>
+   <li>l (మధ్యగత తరగతి దిగువ హద్దు) = <b>20</b></li>
+   <li>cf (ముందు తరగతి సంచిత పౌనఃపున్యం) = <b>5 + x</b></li>
+   <li>f (మధ్యగత తరగతి పౌనఃపున్యం) = <b>20</b></li>
+   <li>h (తరగతి పొడవు) = <b>10</b></li>
+  </ul>
+
+  <h4>C. x, y విలువలు:</h4>
+  <p class="st"><b>సోపానం 1:</b> పౌనఃపున్యాల మొత్తం = 60</p>
+  <span class="f">5 + x + 20 + 15 + y + 5 = 60 ⇒ 45 + x + y = 60 ⇒ x + y = 15 ……(1)</span>
+  <p class="st"><b>సోపానం 2:</b> మధ్యగత సూత్రం ఉపయోగించగా</p>
+  <span class="f">మధ్యగతం = l + <span class="fr"><span><span class="fr"><span>N</span><span>2</span></span> − cf</span><span>f</span></span> × h</span>
+  <span class="f">28.5 = 20 + <span class="fr"><span>30 − (5 + x)</span><span>20</span></span> × 10</span>
+  <span class="f">28.5 − 20 = <span class="fr"><span>25 − x</span><span>2</span></span></span>
+  <span class="f">8.5 × 2 = 25 − x ⇒ 17 = 25 − x ⇒ x = 25 − 17 = <b>8</b></span>
+  <p class="st"><b>సోపానం 3:</b> (1) లో x = 8 ప్రతిక్షేపించగా</p>
+  <span class="f">8 + y = 15 ⇒ y = 15 − 8 = <b>7</b></span>
+  <div class="fin">∴ x = 8, y = 7</div>
+  <div class="tip">✔ సరిచూడటం: 5+8+20+15+7+5 = 60 ✓; cf = 13, మధ్యగతం = 20 + (30−13)/20 × 10 = 20 + 8.5 = 28.5 ✓</div>
+ </div>
+</section>
+</div>
+  <div class="lang" id="L-em">
+<div class="paper">
+ <b>The District Common Examination Board, SPS Nellore District 2026-27</b><br>
+ MISSION MARCH 2027 · Sub: Mathematics – 2 · Max: 20 Marks · Time: 40 mts
+</div>
+
+<section class="card" id="eq1" tabindex="-1">
+ <div class="qh"><span class="qn">1</span><div class="qt">Write the formula to find the median of grouped data and explain the terms in it.</div><span class="mk">4 M</span></div>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>Answer:</h4>
+  <p class="st">Median of grouped data:</p>
+  <span class="f">Median = l + <span class="fr"><span>(<span class="fr"><span>n</span><span>2</span></span> − cf)</span><span>f</span></span> × h</span>
+  <p class="st">Where,</p>
+  <ul class="lt">
+   <li><b>l</b> = lower limit of the median class</li>
+   <li><b>n</b> = number of observations (Σfᵢ)</li>
+   <li><b>cf</b> = cumulative frequency of the class preceding the median class</li>
+   <li><b>f</b> = frequency of the median class</li>
+   <li><b>h</b> = class size (width of the class interval)</li>
+  </ul>
+  <div class="tip">💡 Median class = the class whose cumulative frequency is just greater than (or equal to) n/2.</div>
+ </div>
+</section>
+
+<section class="card" id="eq2" tabindex="-1">
+ <div class="qh"><span class="qn">2</span><div class="qt">The following data gives the information on the observed lifetimes (in hours) of 225 electrical components.</div><span class="mk">8 M</span></div>
+ <div class="tw"><table>
+  <tr><th>Lifetimes (Hrs)</th><td>0–20</td><td>20–40</td><td>40–60</td><td>60–80</td><td>80–100</td><td>100–120</td></tr>
+  <tr><th>Frequency</th><td>10</td><td>35</td><td>52</td><td>61</td><td>38</td><td>29</td></tr>
+ </table></div>
+ <p class="st">Answer the following questions:<br>A. Find f₁, f₀, f₂ of the modal data. B. Write formula to find mode of the data.<br>C. Substitute the values in the formula. D. Calculate the mode of the data.</p>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>A. f₁, f₀, f₂:</h4>
+  <div class="tw"><table>
+   <tr><th>Class</th><td>0–20</td><td>20–40</td><td>40–60</td><td class="hl">60–80</td><td>80–100</td><td>100–120</td></tr>
+   <tr><th>Frequency</th><td>10</td><td>35</td><td>52 (f₀)</td><td class="hl">61 (f₁)</td><td>38 (f₂)</td><td>29</td></tr>
+  </table></div>
+  <p class="st">Maximum frequency = 61, so the <b>modal class = 60 – 80</b>.</p>
+  <ul class="lt">
+   <li>f₁ = frequency of the modal class = <b>61</b></li>
+   <li>f₀ = frequency of the class preceding the modal class = <b>52</b></li>
+   <li>f₂ = frequency of the class succeeding the modal class = <b>38</b></li>
+  </ul>
+  <h4>B. Formula for mode:</h4>
+  <span class="f">Mode = l + <span class="fr"><span>f₁ − f₀</span><span>2f₁ − f₀ − f₂</span></span> × h</span>
+  <p class="st" style="font-size:.93rem">l = lower limit of modal class, h = class size, f₁, f₀, f₂ as above.</p>
+  <h4>C. Substituting the values:</h4>
+  <p class="st">l = 60, h = 20, f₁ = 61, f₀ = 52, f₂ = 38</p>
+  <span class="f">Mode = 60 + <span class="fr"><span>61 − 52</span><span>2(61) − 52 − 38</span></span> × 20</span>
+  <h4>D. Calculating the mode:</h4>
+  <span class="f">= 60 + <span class="fr"><span>9</span><span>122 − 90</span></span> × 20 = 60 + <span class="fr"><span>9</span><span>32</span></span> × 20</span>
+  <span class="f">= 60 + <span class="fr"><span>180</span><span>32</span></span> = 60 + 5.625</span>
+  <div class="fin">∴ Mode = 65.625 hours (≈ 65.63 hours)</div>
+ </div>
+</section>
+
+<p class="or">3. Answer ANY ONE of the following questions (8 M)</p>
+
+<section class="card" id="eq3a" tabindex="-1">
+ <div class="qh"><span class="qn">3(a)</span><div class="qt">Consider the following distribution of daily wages of 50 workers of a factory.</div><span class="mk">8 M</span></div>
+ <div class="tw"><table>
+  <tr><th>Daily wages (Rs)</th><td>500–520</td><td>520–540</td><td>540–560</td><td>560–580</td><td>580–600</td></tr>
+  <tr><th>No. of workers</th><td>12</td><td>14</td><td>8</td><td>6</td><td>10</td></tr>
+ </table></div>
+ <p class="st">A. Find the mid values of the data (xᵢ). B. Find the values of uᵢ and dᵢ of the data.<br>C. Write the formula to find mean of the data in step deviation method. D. Calculate the mean daily wage of the data.</p>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <p class="st">Assumed mean <b>a = 550</b>, class size <b>h = 20</b></p>
+  <p class="st">dᵢ = xᵢ − a, &nbsp; uᵢ = <span class="fr"><span>xᵢ − a</span><span>h</span></span></p>
+  <div class="tw"><table>
+   <tr><th>Daily wages</th><th>fᵢ</th><th>xᵢ</th><th>dᵢ = xᵢ − 550</th><th>uᵢ = dᵢ/20</th><th>fᵢuᵢ</th></tr>
+   <tr><td>500–520</td><td>12</td><td>510</td><td>−40</td><td>−2</td><td>−24</td></tr>
+   <tr><td>520–540</td><td>14</td><td>530</td><td>−20</td><td>−1</td><td>−14</td></tr>
+   <tr class="hl"><td>540–560</td><td>8</td><td>550</td><td>0</td><td>0</td><td>0</td></tr>
+   <tr><td>560–580</td><td>6</td><td>570</td><td>20</td><td>1</td><td>6</td></tr>
+   <tr><td>580–600</td><td>10</td><td>590</td><td>40</td><td>2</td><td>20</td></tr>
+   <tr><th>Total</th><th>Σfᵢ = 50</th><th></th><th></th><th></th><th>Σfᵢuᵢ = −12</th></tr>
+  </table></div>
+  <h4>A. Mid values (xᵢ):</h4>
+  <p class="st">xᵢ = <span class="fr"><span>lower limit + upper limit</span><span>2</span></span></p>
+  <p class="st">xᵢ = <b>510, 530, 550, 570, 590</b> &nbsp;(e.g. (500+520)/2 = 510)</p>
+  <h4>B. Values of dᵢ and uᵢ:</h4>
+  <ul class="lt">
+   <li>dᵢ = <b>−40, −20, 0, 20, 40</b></li>
+   <li>uᵢ = <b>−2, −1, 0, 1, 2</b></li>
+  </ul>
+  <h4>C. Formula (step deviation method):</h4>
+  <span class="f">x̄ = a + <span class="fr"><span>Σfᵢuᵢ</span><span>Σfᵢ</span></span> × h</span>
+  <h4>D. Mean daily wage:</h4>
+  <span class="f">x̄ = 550 + <span class="fr"><span>−12</span><span>50</span></span> × 20</span>
+  <span class="f">= 550 − <span class="fr"><span>240</span><span>50</span></span> = 550 − 4.8</span>
+  <div class="fin">∴ Mean daily wage = Rs. 545.20</div>
+ </div>
+</section>
+
+<p class="or">OR</p>
+
+<section class="card" id="eq3b" tabindex="-1">
+ <div class="qh"><span class="qn">3(b)</span><div class="qt">If the median of the distribution given below is 28.5, answer the following questions.</div><span class="mk">8 M</span></div>
+ <div class="tw"><table>
+  <tr><th>Class Interval</th><td>0–10</td><td>10–20</td><td>20–30</td><td>30–40</td><td>40–50</td><td>50–60</td><td>Total</td></tr>
+  <tr><th>Frequency</th><td>5</td><td>x</td><td>20</td><td>15</td><td>y</td><td>5</td><td>60</td></tr>
+ </table></div>
+ <p class="st">A. Locate median class. B. Find the values of N, cf, f, h and l. C. Find the values of x and y.</p>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <div class="tw"><table>
+   <tr><th>Class Interval</th><th>Frequency</th><th>Cumulative Frequency</th></tr>
+   <tr><td>0–10</td><td>5</td><td>5</td></tr>
+   <tr><td>10–20</td><td>x</td><td>5 + x</td></tr>
+   <tr class="hl"><td>20–30</td><td>20</td><td>25 + x</td></tr>
+   <tr><td>30–40</td><td>15</td><td>40 + x</td></tr>
+   <tr><td>40–50</td><td>y</td><td>40 + x + y</td></tr>
+   <tr><td>50–60</td><td>5</td><td>45 + x + y</td></tr>
+   <tr><th>Total</th><th>N = 60</th><th></th></tr>
+  </table></div>
+  <h4>A. Median class:</h4>
+  <p class="st">Given median = 28.5, which lies in the class <b>20 – 30</b>.</p>
+  <p class="st">∴ <b>Median class = 20 – 30</b></p>
+  <h4>B. Values of N, cf, f, h, l:</h4>
+  <ul class="lt">
+   <li>N = <b>60</b> &nbsp;⇒ N/2 = 30</li>
+   <li>l (lower limit of median class) = <b>20</b></li>
+   <li>cf (c.f. of the preceding class) = <b>5 + x</b></li>
+   <li>f (frequency of median class) = <b>20</b></li>
+   <li>h (class size) = <b>10</b></li>
+  </ul>
+  <h4>C. Values of x and y:</h4>
+  <p class="st"><b>Step 1:</b> Sum of frequencies = 60</p>
+  <span class="f">5 + x + 20 + 15 + y + 5 = 60 ⇒ 45 + x + y = 60 ⇒ x + y = 15 ……(1)</span>
+  <p class="st"><b>Step 2:</b> Using the median formula</p>
+  <span class="f">Median = l + <span class="fr"><span><span class="fr"><span>N</span><span>2</span></span> − cf</span><span>f</span></span> × h</span>
+  <span class="f">28.5 = 20 + <span class="fr"><span>30 − (5 + x)</span><span>20</span></span> × 10</span>
+  <span class="f">28.5 − 20 = <span class="fr"><span>25 − x</span><span>2</span></span></span>
+  <span class="f">8.5 × 2 = 25 − x ⇒ 17 = 25 − x ⇒ x = 25 − 17 = <b>8</b></span>
+  <p class="st"><b>Step 3:</b> Substituting x = 8 in (1)</p>
+  <span class="f">8 + y = 15 ⇒ y = 15 − 8 = <b>7</b></span>
+  <div class="fin">∴ x = 8, y = 7</div>
+  <div class="tip">✔ Verification: 5+8+20+15+7+5 = 60 ✓; cf = 13, Median = 20 + (30−13)/20 × 10 = 20 + 8.5 = 28.5 ✓</div>
+ </div>
+</section>
+</div>
+ </div>
+</section>
+</main>
+<footer>
+ SPS Nellore District · Mission March 2027 Phase-II · స్లిప్ టెస్టులు<br>
+ <a href="https://raayeducation.in" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a>
+</footer>
+<script>
+const ST={tel:['తెలుగు','Telugu','#1d4ed8','07-12-2026 14-12-2026 21-12-2026 28-12-2026 18-01-2027 25-01-2027 01-02-2027 22-02-2027 23-02-2027 27-02-2027 08-03-2027'.split(' ')],hin:['హిందీ','Hindi','#ea580c','05-12-2026 19-12-2026 26-12-2026 01-01-2027 23-01-2027 29-01-2027 06-02-2027 20-02-2027 24-02-2027'.split(' ')],eng:['ఇంగ్లీష్','English','#9f1239','01-12-2026 08-12-2026 15-12-2026 22-12-2026 29-12-2026 19-01-2027 02-02-2027 25-02-2027 02-03-2027 09-03-2027'.split(' ')],mat:['గణితం','Maths','#15803d','02-12-2026 09-12-2026 16-12-2026 23-12-2026 30-12-2026 07-01-2027 20-01-2027 03-02-2027 26-02-2027 05-03-2027'.split(' ')],phy:['భౌతిక శాస్త్రం','PS','#0369a1','03-12-2026 17-12-2026 31-12-2026 04-01-2027 28-01-2027 01-03-2027 11-03-2027'.split(' ')],bio:['జీవ శాస్త్రం','BS','#be185d','10-12-2026 24-12-2026 06-01-2027 21-01-2027 04-02-2027 03-03-2027'.split(' ')],soc:['సాంఘిక శాస్త్రం','SS','#c2410c','04-12-2026 11-12-2026 18-12-2026 02-01-2027 05-01-2027 22-01-2027 30-01-2027 05-02-2027 19-02-2027 04-03-2027 12-03-2027'.split(' ')]};
+const PAPERS=[{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్యక శాస్త్రం (Statistics)',m:'20 మార్కులు · 40 ని. · TM + EM',id:'paper1'}];
+(function(){
+ const $=s=>document.querySelector(s),$$=s=>[].slice.call(document.querySelectorAll(s));
+ const WD=['ఆది','సోమ','మంగళ','బుధ','గురు','శుక్ర','శని'];
+ const pd=s=>{const[a,b,c]=s.split('-');return new Date(+c,+b-1,+a)};
+ const t0=new Date();t0.setHours(0,0,0,0);
+ const st=s=>{const x=pd(s)-t0;return x<0?'past':x===0?'today':'fut'};
+ const hasP=(k,d)=>PAPERS.find(p=>p.s===k&&p.d===d);
+ let page='dates',lang='tm',cur=0,auto=false,inPaper=false;
+ try{auto=localStorage.getItem('mmst_auto')==='1';lang=localStorage.getItem('mmst_lang')||'tm'}catch(e){}
+ // dates by subject
+ let h='',nxs=[];
+ Object.keys(ST).forEach(k=>{const [te,en,col,ds]=ST[k];let nf=null;
+  const cells=ds.map((d,i)=>{let c=st(d);if(c==='fut'&&!nf){nf=d;c='next'};if(c==='today')nf=nf||d;
+   const p=hasP(k,d);return `<div class="dt ${c}${p?' hasp':''}" ${p?`data-open="${p.id}"`:''}>${d.slice(0,6)}${d.slice(8)}<small>ST-${i+1} · ${WD[pd(d).getDay()]}${p?' · 📝':''}</small></div>`}).join('');
+  if(nf)nxs.push([nf,te,k]);
+  h+=`<div class="sc"><div class="sh" style="background:${col}"><span>${te} · ${en}</span><span>${ds.length} టెస్టులు</span></div><div class="dg">${cells}</div></div>`});
+ $('#subs').innerHTML=h;
+ nxs.sort((a,b)=>pd(a[0])-pd(b[0]));
+ const tod=nxs.filter(x=>st(x[0])==='today');
+ $('#nx').innerHTML=(tod.length?`🟢 <b>ఈరోజు స్లిప్ టెస్ట్:</b> ${tod.map(x=>x[1]).join(', ')}<br>`:'')+
+  (nxs.filter(x=>st(x[0])!=='today').slice(0,3).map((x,i)=>(i?'':'🟡 <b>తర్వాతి టెస్టులు:</b> ')+`${x[1]} – ${x[0]} (${WD[pd(x[0]).getDay()]})`).join(' · ')||'✅ ఫేజ్-II స్లిప్ టెస్టులు అన్నీ పూర్తయ్యాయి.');
+ // calendar
+ const all={};Object.keys(ST).forEach(k=>ST[k][3].forEach((d,i)=>{(all[d]=all[d]||[]).push([k,i+1])}));
+ const dl=Object.keys(all).sort((a,b)=>pd(a)-pd(b));
+ const months=[...new Set(dl.map(d=>d.slice(3)))];let mon=months.find(m=>dl.some(d=>d.slice(3)===m&&st(d)!=='past'))||months[0];
+ const MN={'12-2026':'డిసెంబర్ 2026','01-2027':'జనవరి 2027','02-2027':'ఫిబ్రవరి 2027','03-2027':'మార్చి 2027'};
+ function cal(){$('#mch').innerHTML=months.map(m=>`<button class="chip${m===mon?' on':''}" data-m="${m}">${MN[m]||m}</button>`).join('');
+  $('#calt').innerHTML='<tr><th>తేదీ</th><th>వారం</th><th>స్లిప్ టెస్ట్</th></tr>'+dl.filter(d=>d.slice(3)===mon).map(d=>
+   `<tr class="${st(d)==='today'?'tod':''}"><td class="d">${d}</td><td>${WD[pd(d).getDay()]}</td><td style="text-align:left;white-space:normal">${all[d].map(([k,n])=>{const p=hasP(k,d);return `<span style="color:${ST[k][2]};font-weight:700">${ST[k][0]}</span> ST-${n}${p?` <button class="b" style="min-height:32px;padding:0 8px" data-open="${p.id}">📝 జవాబులు</button>`:''}`}).join(' · ')}</td></tr>`).join('')}
+ cal();
+ $('#mch').onclick=e=>{const m=e.target.dataset.m;if(m){mon=m;cal()}};
+ // papers list
+ $('#plist').innerHTML='<p class="st"><b>జవాబులు సిద్ధంగా ఉన్న స్లిప్ టెస్టులు:</b></p>'+PAPERS.map(p=>`<div class="pl" data-open="${p.id}"><span style="font-size:1.8rem">📝</span><div><b>${ST[p.s][0]} · ${p.d} (${WD[pd(p.d).getDay()]})</b>${p.t}<br><small>${p.m}</small></div><em style="margin-left:auto">▶</em></div>`).join('')+'<p class="lg">ఇతర స్లిప్ టెస్టుల జవాబులు పేపర్ వచ్చినప్పుడు ఇక్కడ చేరుతాయి.</p>';
+ function show(p){page=p;$$('.pg').forEach(x=>x.classList.toggle('on',x.id==='p-'+p));$$('.tab').forEach(x=>x.classList.toggle('on',x.dataset.p===p));
+  if(p==='pap'&&!inPaper){$('#plist').style.display='';$('#paper1').style.display='none'};window.scrollTo(0,0)}
+ function openP(id){show('pap');inPaper=true;$('#plist').style.display='none';$('#'+id).style.display='';setLang(lang)}
+ function closeP(){inPaper=false;$('#plist').style.display='';$('#paper1').style.display='none'}
+ document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();openP(o.dataset.open)}});
+ $$('.tab').forEach(b=>b.onclick=()=>{if(b.dataset.p==='pap')closeP();show(b.dataset.p)});
+ // lang
+ function cards(){return $$('#L-'+lang+' .card')}
+ function setLang(l){lang=l;try{localStorage.setItem('mmst_lang',l)}catch(e){};$$('.lang').forEach(x=>x.classList.toggle('on',x.id==='L-'+l));
+  $$('.lsw button').forEach(b=>b.className='b'+(b.dataset.l===l?'':' alt'));document.documentElement.lang=l==='em'?'en':'te'}
+ $$('.lsw button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+ // answers/voice
+ const vb=$('#vb');vb.classList.toggle('on',auto);
+ function speak(t){try{if(!window.speechSynthesis)return;speechSynthesis.cancel();const L=lang==='em'?'en-IN':'te-IN';
+  const u=new SpeechSynthesisUtterance(t);u.lang=L;u.rate=.9;const v=speechSynthesis.getVoices().filter(x=>x.lang.replace('_','-').indexOf(L.slice(0,2))===0)[0];if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+ const AN={tm:['. సమాధానం. ',' మైనస్ ','సమాధానం దాచు','సమాధానం చూపు'],em:['. Answer. ',' minus ','Hide Answer','Show Answer']};
+ function txt(c){const a=c.querySelector('.ans'),q=c.querySelector('.qt').innerText,w=AN[c.closest('.lang').id.slice(2)];
+  return a.classList.contains('show')?q+w[0]+a.innerText.replace(/−/g,w[1]):q}
+ function lbl(c){const w=AN[c.closest('.lang').id.slice(2)],b=c.querySelector('[data-a]');b.textContent=c.querySelector('.ans').classList.contains('show')?w[2]:w[3]}
+ function toggle(c){c.querySelector('.ans').classList.toggle('show');lbl(c);if(auto&&c.querySelector('.ans').classList.contains('show'))speak(txt(c))}
+ $$('.card').forEach(c=>{c.querySelector('[data-a]').onclick=()=>{cur=cards().indexOf(c);toggle(c)};c.querySelector('[data-s]').onclick=()=>speak(txt(c))});
+ function go(i){const cs=cards();if(!inPaper||i<0||i>=cs.length)return;cs.forEach(c=>c.classList.remove('cur'));cur=i;cs[i].classList.add('cur');cs[i].scrollIntoView({behavior:'smooth',block:'start'});if(auto)speak(txt(cs[i]))}
+ vb.onclick=()=>{auto=!auto;vb.classList.toggle('on',auto);try{localStorage.setItem('mmst_auto',auto?'1':'0')}catch(e){};if(!auto&&window.speechSynthesis)speechSynthesis.cancel()};
+ let allOn=false;$('#ab').onclick=function(){if(!inPaper)openP('paper1');allOn=!allOn;$$('.card').forEach(c=>{c.querySelector('.ans').classList.toggle('show',allOn);lbl(c)});this.classList.toggle('on',allOn)};
+ const nav=$('#nav'),sh=$('#shade');const menu=o=>{nav.classList.toggle('open',o);sh.classList.toggle('open',o)};
+ $('#mb').onclick=()=>menu(!nav.classList.contains('open'));sh.onclick=()=>menu(false);
+ $$('#nav a').forEach(a=>a.onclick=e=>{e.preventDefault();e.stopPropagation();menu(false);if(a.dataset.p){if(a.dataset.p==='pap')closeP();show(a.dataset.p)}else{openP('paper1');setTimeout(()=>go(+a.dataset.q),60)}});
+ document.addEventListener('keydown',e=>{const tg=e.target.tagName;
+  if(e.key==='ArrowDown'&&inPaper){e.preventDefault();go(cur+1)}else if(e.key==='ArrowUp'&&inPaper){e.preventDefault();go(cur-1)}
+  else if(e.key==='Enter'&&inPaper&&tg!=='BUTTON'&&tg!=='A'){e.preventDefault();toggle(cards()[cur])}
+  else if(e.key===' '&&inPaper&&tg!=='BUTTON'){e.preventDefault();speak(txt(cards()[cur]))}
+  else if(e.key==='Escape'){e.preventDefault();menu(!nav.classList.contains('open'))}});
+ // app back button
+ window.rvBack=function(){if(nav.classList.contains('open')){menu(false);return true}
+  if(page==='pap'&&inPaper){closeP();return true}if(page!=='dates'){show('dates');return true}return false};
+ setLang(lang);
+ if(/[?&]p=mat/.test(location.search))openP('paper1');
+})();
+</script>
+</body>
+</html>
