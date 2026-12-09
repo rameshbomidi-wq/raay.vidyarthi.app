@@ -7,5 +7,8 @@
 | Class4_Maths_Textbook_Sem2_Telugu.pdf | గణితంతో గమ్మత్తు సెమ్-2 – తెలుగు పేజీలు మాత్రమే (92) | 2×PDF + 1 (యూనిట్ 5 = PDF 1–14, 6 = 15–37, 7 = 38–47, 8 = 48–66, 9 = 67–92) |
 | Class4_EVS_Textbook_Sem2_Telugu.pdf | మన అద్భుత ప్రపంచం సెమ్-2 – తెలుగు పేజీలు మాత్రమే (56) | 2×PDF + 187 (పాఠం 7 = PDF 1–11, 8 = 12–22, 9 = 23–33, 10 = 34–44, 11 = 45–53; 53–56 చివరి పేజీలు) |
 
-English Blossoms-4 సెమ్-2 PDF ఇంకా రాలేదు; సెమ్-2 వర్క్‌బుక్స్ లేవు (wb = పాఠ్యపుస్తకం).
+| Class4_English_Textbook_Sem2.pdf | Blossoms-4 English Reader సెమ్-2 (64) | PDF + 44 (5 Magic Fish = PDF 3–17, 6 Seed of Truth 18–30, 7 Birbal 31–43, 8 Tree and the River 44–62); text = pdftotext -layout (సాదా, cipher లేదు) |
+| Class4_English_Workbook_Sem2.pdf | Blossoms-4 Workbook సెమ్-2 (64, బొమ్మలు మాత్రమే – text లేదు) | PDF + 40 (5 = PDF 2–14, 6 = 15–30, 7 = 31–43, 8 = 44–59, అపోహల పోస్టర్ 60–61) |
+
+(2026-12-09) English సెమ్-2: జవాబులు `tools/class4/ch/e05–e08.py` (పాఠ్యపుస్తకం) + `tools/class4/wb/e05–e08.py` (వర్క్‌బుక్ – build4 `WBOOK`; wb = వర్క్‌బుక్, wb.tb = పాఠ్యపుస్తకం). తెలుగు/గణితం/EVS సెమ్-2 వర్క్‌బుక్స్ రాలేదు (wb = పాఠ్యపుస్తకం).
 బిల్డ్: `python3 tools/class4/build4.py` (ch/*.py → notes-4.js, answers-4.js; సెమ్-1 పాఠాలు అలాగే). మూలం PDFలు: గణితం (192 పే.) PDF = ముద్రిత + 6, English/తెలుగు పేజీలు జతలు (English సరి, తెలుగు బేసి); EVS (111) PDF = ముద్రిత − 186, English/తెలుగు జతలు. రెండూ text layer లేదు → tesseract OCR 150dpi + పేజీ బొమ్మలు.
