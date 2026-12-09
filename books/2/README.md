@@ -9,3 +9,6 @@
 | Class2_Maths_Textbook_Sem2_Telugu.pdf | గణితంతో గమ్మత్తు-2 సెమ్-2 – తెలుగు పేజీలు మాత్రమే (87) | 2×PDF + 147 (అధ్యా. 4 సంఖ్యలతో ఆడుకుందాం 2–20, 5 ఎన్ని రెట్లు? 21–39, 6 పంచుకుందాం 40–49, 7 మనం కొలుద్దాం 50–62, 8 కాలం 63–77, 9 మన చుట్టూ ఉన్న ఆకారాలు 78–87) |
 OCR: pdftoppm 200dpi gray + tesseract (తెలుగు/గణితం tel+eng psm 4, tessdata_best; English eng). English pdftotext పనిచేయదు (Identity font) → OCR.
 బిల్డ్: `python3 tools/class2/build2.py` (ch/*.py → notes-2.js, answers-2.js; సెమ్-1 పాఠాలు అలాగే).
+
+## సెమ్-2 English వర్క్‌బుక్ (2026-12-09)
+Class2_English_Workbook_Sem2.pdf – Blossoms-2 Workbook సెమ్-2 (66 పుటలు, బొమ్మలు మాత్రమే), ముద్రిత = PDF + 54. 3.1 = PDF 2–8, 3.2 = 9–18 (Let us practise 16–18), 4.1 = 19– … (విషయసూచిక పుట సంఖ్యలు ఒకటి తేడా). జవాబులు `tools/class2/wb/e05–e12.py` (build2 `WBOOK`: wb = వర్క్‌బుక్, wb.tb = పాఠ్యపుస్తకం).
