@@ -11,4 +11,4 @@ OCR: pdftoppm 200dpi gray + tesseract (తెలుగు/గణితం tel+en
 బిల్డ్: `python3 tools/class2/build2.py` (ch/*.py → notes-2.js, answers-2.js; సెమ్-1 పాఠాలు అలాగే).
 
 ## సెమ్-2 English వర్క్‌బుక్ (2026-12-09)
-Class2_English_Workbook_Sem2.pdf – Blossoms-2 Workbook సెమ్-2 (66 పుటలు, బొమ్మలు మాత్రమే), ముద్రిత = PDF + 54. 3.1 = PDF 2–8, 3.2 = 9–18 (Let us practise 16–18), 4.1 = 19– … (విషయసూచిక పుట సంఖ్యలు ఒకటి తేడా). జవాబులు `tools/class2/wb/e05–e12.py` (build2 `WBOOK`: wb = వర్క్‌బుక్, wb.tb = పాఠ్యపుస్తకం).
+Class2_English_Workbook_Sem2.pdf – Blossoms-2 Workbook సెమ్-2 (66 పుటలు, బొమ్మలు మాత్రమే), ముద్రిత = PDF + 54. 3.1 = PDF 2–8, 3.2 = 9–18 (Let us practise 16–18), 4.1 = 19–24, 4.2 = 25–32 (LuP 31–32), 5.1 = 33–39, 5.2 = 40–47 (LuP 46–47), 6.1 = 48–53, 6.2 = 54–62 (LuP 61–62), అపోహల పోస్టర్లు 63–65 (విషయసూచిక పుట సంఖ్యలు ఒకటి తేడా). జవాబులు `tools/class2/wb/e05–e12.py` (build2 `WBOOK`: wb = వర్క్‌బుక్, wb.tb = పాఠ్యపుస్తకం).
