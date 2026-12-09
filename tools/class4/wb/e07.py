@@ -7,7 +7,7 @@ WSEC = [
  ((32,), "Worksheet 7.2", [
   "I. 1. house | 2. stolen | 3. stick | 4. magic | 5. inches",
   "II. 1 – d) to find the thief | 2 – e) denied the theft | 3 – a) were of equal length | 4 – c) would grow longer | 5 – b) must come back tomorrow",
-  "III. 1. servants | 2. stolen | 3. merchant | 4. diamond | 5. stick | 6. tomorrow | 7. shine | 8. theft | 9. moment | 10. denied",
+  "III. 1. servants | 2. stolen | 3. merchant | 4. diamond | 5. stick | 6. tomorrow (ముద్రణలో ఒక ‘o’ తక్కువ) | 7. inches | 8. theft / thief (ముద్రణలో అక్షరాలు సరిగా లేవు – పుస్తకంతో సరిచూడండి) | 9. moment | 10. denied",
   "IV. 1. precious: Diamonds are precious stones. | 2. find: I cannot find my pen. | 3. real: Birbal found the real thief. | 4. previous: The diamonds were stolen the previous night."]),
  ((33,), "Worksheet 7.3", [
   "I. 1. T | 2. F (it was shorter) | 3. T | 4. T | 5. T",
