@@ -13,3 +13,6 @@
 
 బిల్డ్: `python3 tools/class5/build5.py` (ch/*.py → notes-5.js, answers-5.js; సెమ్-1 పాఠాలు అలాగే).
 OCR: తెలుగు పేజీలు legacy font → `pdftoppm -r 200` + `tesseract --tessdata-dir /home/claude/td/tb -l tel+eng --psm 4` (tessdata_best sparse clone); EVS = tesseract eng; English = pdftotext సాదా.
+
+## సెమ్-2 తెలుగు సాధన (వర్క్‌బుక్) (2026-12-09)
+Class5_Telugu_Workbook_Sem2.pdf – తెలుగు వికాసం-5 సాధన సెమ్-2 (58 పుటలు; Languages Sem2 – తెలుగు భాగం మాత్రమే). ముద్రిత = PDF − 4: 6 పెన్నేటి పాట = PDF 6–15, 7 పద్యరత్నాలు 16–25, 8 ఇటిజ్ పండుగ 26–35, 9 తరిగొండ వేంగమాంబ 36–45, 10 మంచి బహుమతి 46–56, అపోహలు 57–58. జవాబులు `tools/class5/wb/t06–t10.py` (build5 `WBOOK`).
