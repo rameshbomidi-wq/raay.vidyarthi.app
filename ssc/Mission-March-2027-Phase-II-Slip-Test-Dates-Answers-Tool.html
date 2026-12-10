@@ -106,11 +106,9 @@ tr.tod td{background:#dcfce7!important;font-weight:700}
  <a href="#" data-p="dates">📅 స్లిప్ టెస్ట్ తేదీలు – సబ్జెక్టు వారీ</a>
  <a href="#" data-p="cal">🗓 తేదీ వారీ క్యాలెండర్</a>
  <a href="#" data-p="pap">📝 పేపర్లు & జవాబులు</a>
- <h3>గణితం 09-12-2026</h3>
- <a href="#" data-q="0">1. మధ్యగత సూత్రం (4 మా)</a>
- <a href="#" data-q="1">2. బాహుళకము (8 మా)</a>
- <a href="#" data-q="2">3(a). సగటు (8 మా)</a>
- <a href="#" data-q="3">3(b). x, y (8 మా)</a>
+ <h3>జవాబులున్న పేపర్లు</h3>
+ <a href="#" data-open="paper1">🧮 గణితం-2 · 09-12-2026 (TM + EM)</a>
+ <a href="#" data-open="paper2">🌿 జీవశాస్త్రం-1 · 10-12-2026 (TM)</a>
  <p style="font-size:.85rem;color:#64748b">కీలు: ↑↓ ప్రశ్న · Enter జవాబు · Space చదువు · Esc మెనూ</p>
 </nav>
 <div class="tabs">
@@ -131,9 +129,9 @@ tr.tod td{background:#dcfce7!important;font-weight:700}
 </section>
 <section class="pg" id="p-pap">
  <div id="plist"></div>
- <div id="paper1" style="display:none">
+ <div id="paper1" class="ppr" style="display:none">
   <div class="lsw"><button class="b" data-l="tm">తెలుగు మీడియం</button><button class="b alt" data-l="em">English Medium</button></div>
-  <div class="lang on" id="L-tm">
+  <div class="lang on" data-l="tm">
 <div class="paper">
  <b>The District Common Examination Board, SPS Nellore District 2026-27</b><br>
  MISSION MARCH 2027 · Sub: Mathematics – 2 · Max: 20 Marks · Time: 40 mts
@@ -292,7 +290,7 @@ tr.tod td{background:#dcfce7!important;font-weight:700}
  </div>
 </section>
 </div>
-  <div class="lang" id="L-em">
+  <div class="lang" data-l="em">
 <div class="paper">
  <b>The District Common Examination Board, SPS Nellore District 2026-27</b><br>
  MISSION MARCH 2027 · Sub: Mathematics – 2 · Max: 20 Marks · Time: 40 mts
@@ -437,15 +435,203 @@ tr.tod td{background:#dcfce7!important;font-weight:700}
 </section>
 </div>
  </div>
+ <div id="paper2" class="ppr" style="display:none">
+  <div class="lang on" data-l="tm"><div class="paper">
+ <b>District Common Examination Board, SPS Nellore 2026-27</b><br>
+ MISSION MARCH 2027 · జీవశాస్త్రము – 1 · తేదీ: 10.12.2026 · గరిష్ఠ మార్కులు: 20 · సమయం: 40 ని.
+</div>
+
+<p class="or">I. ఈ క్రింది ప్రశ్నలకు సమాధానమిమ్ము (4 × 1 = 4 మా)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">1</span><div class="qt">కిరణజన్య సంయోగక్రియ యొక్క సమతుల్య రసాయన సమీకరణాన్ని వ్రాయండి.</div><span class="mk">1 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <span class="f">6CO₂ + 12H₂O &nbsp;<span class="fr"><span>సూర్యకాంతి</span><span>పత్రహరితం</span></span>⟶&nbsp; C₆H₁₂O₆ + 6O₂ + 6H₂O</span>
+  <p class="st">(కార్బన్ డయాక్సైడ్ + నీరు → గ్లూకోజ్ + ఆక్సిజన్ + నీరు)</p>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">2</span><div class="qt">ఇచ్చిన పటాన్ని గుర్తించండి:</div><span class="mk">1 మా</span></div>
+ <img src="data:image/jpeg;base64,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" alt="వాయుకోశాలు పటం" style="display:block;max-width:190px;margin:6px auto;border-radius:10px;border:1px solid #ddd">
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <p class="st">ఇది ఊపిరితిత్తుల్లోని <b>వాయుకోశాలు (Alveoli)</b> పటం.</p>
+  <ul class="lt">
+   <li>వాయునాళికల చివర గుత్తులుగా ఉండే చిన్న సంచుల వంటి నిర్మాణాలే వాయుకోశాలు.</li>
+   <li>వీటి చుట్టూ రక్తకేశనాళికలు ఉంటాయి. ఇక్కడ O₂, CO₂ వాయువుల వినిమయం జరుగుతుంది.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">3</span><div class="qt">వేసవి రోజులలో రవి ఎక్కువ మూత్రాన్ని విసర్జిస్తాడు, కానీ చల్లని రోజున తక్కువ మూత్రాన్ని విసర్జిస్తాడు. దీనిని మీరు ఎలా అనుసంధానిస్తారు? (మూలంలో ఎక్కువ నీరు తాగడం మూత్ర పరిమాణాన్ని ప్రభావితం చేయగలదనే భావన ఉంది.)</div><span class="mk">1 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ul class="lt">
+   <li>వేసవిలో దాహం ఎక్కువ కాబట్టి రవి ఎక్కువ నీరు తాగుతాడు. శరీరంలో అదనపు నీటిని మూత్రపిండాలు తిరిగి శోషించుకోవు, అది మూత్రంగా బయటికి వెళ్తుంది. అందుకే మూత్రం ఎక్కువ.</li>
+   <li>చల్లని రోజున తక్కువ నీరు తాగుతాడు. అప్పుడు మూత్రపిండాలు నీటిని ఎక్కువగా తిరిగి శోషిస్తాయి. అందుకే మూత్రం తక్కువ.</li>
+  </ul>
+  <div class="tip">💡 మూత్ర పరిమాణం శరీరంలోని అదనపు నీటి మీద ఆధారపడుతుంది. (చెమట ఎక్కువగా పోయి నీరు తక్కువ తాగితే వేసవిలో మూత్రం తగ్గుతుంది కూడా.)</div>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">4</span><div class="qt">రాముకు తీవ్రమైన హీమోగ్లోబిన్ లోపం ఉన్నట్లు నిర్ధారించబడింది మరియు అతను ఎల్లప్పుడూ అలసటగా ఉంటున్నాడు. హీమోగ్లోబిన్ లోపాన్ని అతని అలసటతో ఎలా అనుసంధానిస్తారు?</div><span class="mk">1 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ul class="lt">
+   <li>హీమోగ్లోబిన్ ఊపిరితిత్తుల నుండి శరీర కణాలకు ఆక్సిజన్‌ను తీసుకెళ్తుంది.</li>
+   <li>హీమోగ్లోబిన్ తక్కువైతే కణాలకు ఆక్సిజన్ తక్కువగా అందుతుంది. దాంతో వాయు శ్వాసక్రియ తగ్గి శక్తి (ATP) తక్కువగా విడుదలవుతుంది.</li>
+   <li>అందుకే రాము ఎప్పుడూ అలసటగా ఉంటాడు (రక్తహీనత – Anaemia).</li>
+  </ul>
+ </div>
+</section>
+
+<p class="or">II. ఒకటి లేదా రెండు వాక్యాలలో సమాధానమిమ్ము (2 × 2 = 4 మా)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">5</span><div class="qt">మీ మూత్రపిండాలను ఆరోగ్యంగా ఉంచుకోవడానికి మూత్రపిండాల వైద్య నిపుణుడిని ఏ ప్రశ్నలు అడుగుతారు?</div><span class="mk">2 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ol class="lt">
+   <li>రోజుకు ఎంత నీరు తాగాలి?</li>
+   <li>ఆహారంలో ఉప్పు, ప్రోటీన్లు ఎంత వరకు తీసుకోవాలి? ఏ ఆహారాలు తగ్గించాలి?</li>
+   <li>అధిక రక్తపోటు, మధుమేహం మూత్రపిండాలను ఎలా దెబ్బతీస్తాయి?</li>
+   <li>మూత్రపిండాల ఆరోగ్యం తెలుసుకోవడానికి ఏ పరీక్షలు, ఎంత కాలానికి ఒకసారి చేయించుకోవాలి?</li>
+  </ol>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">6</span><div class="qt">కర్ణికలతో పోలిస్తే జఠరికల గోడలు ఎందుకు మందంగా ఉంటాయి?</div><span class="mk">2 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ul class="lt">
+   <li>జఠరికలు రక్తాన్ని ఎక్కువ పీడనంతో శరీర భాగాలన్నింటికీ (కుడి జఠరిక ఊపిరితిత్తులకు) పంపుతాయి. దీనికి బలమైన కండరాలు కావాలి, అందుకే వాటి గోడలు మందంగా ఉంటాయి.</li>
+   <li>కర్ణికలు రక్తాన్ని స్వీకరించి దగ్గరలోని జఠరికలకు మాత్రమే పంపుతాయి. దీనికి తక్కువ బలం సరిపోతుంది, అందుకే వాటి గోడలు పలుచగా ఉంటాయి.</li>
+  </ul>
+ </div>
+</section>
+
+<p class="or">III. ఏదేని ఒకదానికి సమాధానమిమ్ము (1 × 4 = 4 మా)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">7(a)</span><div class="qt">అవయవ దానం దాత మరణించిన వెంటనే మాత్రమే జరుగుతుందని సీమా చెప్పింది. కానీ దాత జీవించి ఉన్నప్పుడే కొన్ని అవయవాలను దానం చేయవచ్చని రామ చెప్పాడు. ఈ అభిప్రాయ భేదాన్ని మీరు ఎలా పరిష్కరిస్తారు?</div><span class="mk">4 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <p class="st">ఇద్దరి మాటల్లోనూ నిజం ఉంది. అవయవ దానం రెండు రకాలు:</p>
+  <ol class="lt">
+   <li><b>జీవించి ఉన్నప్పుడు దానం:</b> ఒక మూత్రపిండం, కాలేయంలో కొంత భాగం, రక్తం, ఎముక మజ్జను దాత జీవించి ఉండగానే ఇవ్వవచ్చు. మిగిలిన ఒక మూత్రపిండంతో దాత ఆరోగ్యంగా జీవించగలడు; కాలేయం తిరిగి పెరుగుతుంది. కాబట్టి రామ మాట సరైనది.</li>
+   <li><b>మరణం తర్వాత దానం:</b> గుండె, ఊపిరితిత్తులు, నేత్రాలు (కార్నియా), రెండు మూత్రపిండాలు వంటివి దాత మరణించిన తర్వాత (మెదడు మరణం) మాత్రమే దానం చేయగలం. కాబట్టి సీమా మాట కొన్ని అవయవాలకే సరైనది.</li>
+   <li><b>ముగింపు:</b> “కొన్ని అవయవాలను జీవించి ఉన్నప్పుడే, మరికొన్నింటిని మరణం తర్వాతే దానం చేయవచ్చు” అని వివరించి ఈ భేదాన్ని పరిష్కరిస్తాను.</li>
+  </ol>
+ </div>
+</section>
+
+<p class="or">లేదా</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">7(b)</span><div class="qt">వాయు శ్వాసక్రియ మరియు అవాయు శ్వాసక్రియ మధ్య భేదాలను వ్రాయండి.</div><span class="mk">4 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <div class="tw"><table>
+   <tr><th>అంశం</th><th>వాయు శ్వాసక్రియ</th><th>అవాయు శ్వాసక్రియ</th></tr>
+   <tr><td>1. ఆక్సిజన్</td><td>అవసరం</td><td>అవసరం లేదు</td></tr>
+   <tr><td>2. జరిగే చోటు</td><td>కణద్రవ్యం + మైటోకాండ్రియా</td><td>కణద్రవ్యంలో మాత్రమే</td></tr>
+   <tr><td>3. గ్లూకోజ్ విచ్ఛిన్నం</td><td>పూర్తిగా</td><td>పాక్షికంగా</td></tr>
+   <tr><td>4. అంత్య పదార్థాలు</td><td>CO₂ + నీరు</td><td>ఇథనాల్ + CO₂ (ఈస్ట్) / లాక్టిక్ ఆమ్లం (కండరాలు)</td></tr>
+   <tr><td>5. విడుదలయ్యే శక్తి</td><td>ఎక్కువ</td><td>తక్కువ</td></tr>
+   <tr><td>6. ఉదాహరణ</td><td>మానవులు, ఎక్కువ మొక్కలు, జంతువులు</td><td>ఈస్ట్, కొన్ని బ్యాక్టీరియాలు, శ్రమించిన కండరాలు</td></tr>
+  </table></div>
+  <span class="f" style="white-space:normal">వాయు: గ్లూకోజ్ → పైరువేట్ <span style="white-space:nowrap">—(O₂, మైటోకాండ్రియా)→ 6CO₂ + 6H₂O + శక్తి</span></span>
+  <span class="f" style="white-space:normal">అవాయు: గ్లూకోజ్ → పైరువేట్ <span style="white-space:nowrap">—(O₂ లేకుండా)→ ఇథనాల్ + CO₂ + శక్తి</span></span>
+ </div>
+</section>
+
+<p class="or">IV. ఈ క్రింది ప్రశ్నలకు సమాధానమిమ్ము (1 × 8 = 8 మా)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">8(a)</span><div class="qt">పీల్చుకునే గాలి కంటే, విడిచే గాలిలో కార్బన్ డయాక్సైడ్ ఎక్కువగా ఉంటుందని నిరూపించడానికి చేసిన ప్రయోగంలో మీరు అనుసరించిన విధానాన్ని వివరించండి.</div><span class="mk">8 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>ఉద్దేశ్యం:</h4>
+  <p class="st">పీల్చే గాలి కంటే విడిచే గాలిలో CO₂ ఎక్కువగా ఉంటుందని నిరూపించడం.</p>
+  <h4>కావలసిన పరికరాలు:</h4>
+  <p class="st">రెండు పరీక్షనాళికలు (A, B), తాజా సున్నపు నీరు, పిచికారి (సిరంజి), డెలివరీ గొట్టాలు, రబ్బరు బిరడాలు.</p>
+  <h4>ప్రయోగ విధానం:</h4>
+  <ol class="lt">
+   <li>A, B రెండు పరీక్షనాళికల్లో సమాన పరిమాణంలో తాజా సున్నపు నీరు తీసుకోవాలి.</li>
+   <li>నాళిక A లోని సున్నపు నీటిలోకి పిచికారితో పరిసరాల గాలిని (పీల్చే గాలి) పంపాలి.</li>
+   <li>నాళిక B లోని సున్నపు నీటిలోకి గొట్టం ద్వారా మనం విడిచే గాలిని నోటితో ఊదాలి.</li>
+   <li>ఏ నాళికలోని సున్నపు నీరు ముందుగా పాలవలె మారుతుందో గమనించి, పట్టే సమయాన్ని నమోదు చేయాలి.</li>
+  </ol>
+  <div class="tw"><table>
+   <tr><th>నాళిక A (పిచికారి)</th><th>నాళిక B (నోటితో ఊదడం)</th></tr>
+   <tr><td>పరిసరాల గాలి → సున్నపు నీరు</td><td>విడిచే గాలి → సున్నపు నీరు</td></tr>
+   <tr><td>చాలా ఆలస్యంగా / కొద్దిగా పాలవలె</td><td><b>త్వరగా పాలవలె మారుతుంది</b></td></tr>
+  </table></div>
+  <h4>పరిశీలన:</h4>
+  <p class="st">విడిచే గాలి పంపిన నాళిక B లోని సున్నపు నీరు త్వరగా పాలవలె మారింది.</p>
+  <h4>కారణం:</h4>
+  <span class="f">Ca(OH)₂ + CO₂ → CaCO₃ (తెల్లని అవక్షేపం) + H₂O</span>
+  <h4>నిర్ధారణ:</h4>
+  <div class="fin">పీల్చే గాలి కంటే విడిచే గాలిలో CO₂ ఎక్కువగా ఉంటుంది.</div>
+  <div class="tip">✍️ పరీక్షలో రెండు పరీక్షనాళికల పటం (A – పిచికారి, B – నోటితో ఊదే గొట్టం) గీసి భాగాలు గుర్తించాలి.</div>
+ </div>
+</section>
+
+<p class="or">లేదా</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">8(b)</span><div class="qt">కిరణజన్య సంయోగక్రియకు కార్బన్ డయాక్సైడ్ అవసరమని నిరూపించడానికి మీరు అనుసరించిన ప్రయోగ విధానాన్ని వ్రాయండి.</div><span class="mk">8 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>ఉద్దేశ్యం:</h4>
+  <p class="st">కిరణజన్య సంయోగక్రియకు CO₂ అవసరమని నిరూపించడం.</p>
+  <h4>కావలసిన పరికరాలు:</h4>
+  <p class="st">ఒకే రకమైన రెండు కుండీ మొక్కలు, రెండు గాజు పలకలు, రెండు బెల్ జార్లు, వాసెలిన్, వాచ్ గ్లాస్, పొటాషియం హైడ్రాక్సైడ్ (KOH), ఆల్కహాల్, అయోడిన్ ద్రావణం, బీకరు.</p>
+  <h4>ప్రయోగ విధానం:</h4>
+  <ol class="lt">
+   <li>రెండు కుండీ మొక్కలను 3 రోజులు చీకటిలో ఉంచాలి. దాంతో ఆకుల్లోని పిండిపదార్థం పోతుంది (డీస్టార్చ్).</li>
+   <li>రెండు మొక్కలను వేర్వేరు గాజు పలకల మీద ఉంచి, బెల్ జార్లతో కప్పాలి. గాలి లోపలికి రాకుండా జార్ అడుగున వాసెలిన్ పూయాలి.</li>
+   <li>మొదటి జార్ (A) లోపల వాచ్ గ్లాస్‌లో KOH ఉంచాలి. KOH లోపలి CO₂ ను శోషిస్తుంది.</li>
+   <li>రెండవ జార్ (B) లో KOH ఉంచకూడదు (నియంత్రణ).</li>
+   <li>రెండింటినీ కొన్ని గంటలు సూర్యకాంతిలో ఉంచాలి.</li>
+   <li>రెండు మొక్కల నుండి ఒక్కో ఆకు తెంపి, నీటిలో మరిగించి, తర్వాత ఆల్కహాల్‌లో (నీటి తొట్టెలో) వేడి చేసి పత్రహరితం తీసేయాలి.</li>
+   <li>ఆకులను నీటిలో కడిగి అయోడిన్ ద్రావణం వేయాలి.</li>
+  </ol>
+  <div class="tw"><table>
+   <tr><th>జార్ A (KOH తో)</th><th>జార్ B (KOH లేకుండా)</th></tr>
+   <tr><td>CO₂ లేదు</td><td>CO₂ ఉంది</td></tr>
+   <tr><td>ఆకు నీలి-నలుపు రంగుకు మారదు</td><td><b>ఆకు నీలి-నలుపు రంగుకు మారుతుంది</b></td></tr>
+   <tr><td>పిండిపదార్థం తయారు కాలేదు</td><td>పిండిపదార్థం తయారైంది</td></tr>
+  </table></div>
+  <h4>నిర్ధారణ:</h4>
+  <div class="fin">CO₂ లేని జార్‌లోని ఆకులో పిండిపదార్థం తయారు కాలేదు. కాబట్టి కిరణజన్య సంయోగక్రియకు CO₂ అవసరం.</div>
+  <div class="tip">✍️ పరీక్షలో రెండు బెల్ జార్ల పటం (KOH ఉన్నది / లేనిది) గీసి భాగాలు గుర్తించాలి.</div>
+ </div>
+</section>
+</div>
+ </div>
 </section>
 </main>
 <footer>
- SPS Nellore District · Mission March 2027 Phase-II · స్లిప్ టెస్టులు<br>
+ SPS Nellore District · Mission March 2027 Phase-II · స్లిప్ టెస్టులు (గణితం-2 · జీవశాస్త్రం-1)<br>
  <a href="https://raayeducation.in" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a>
 </footer>
 <script>
 const ST={tel:['తెలుగు','Telugu','#1d4ed8','07-12-2026 14-12-2026 21-12-2026 28-12-2026 18-01-2027 25-01-2027 01-02-2027 22-02-2027 23-02-2027 27-02-2027 08-03-2027'.split(' ')],hin:['హిందీ','Hindi','#ea580c','05-12-2026 19-12-2026 26-12-2026 01-01-2027 23-01-2027 29-01-2027 06-02-2027 20-02-2027 24-02-2027'.split(' ')],eng:['ఇంగ్లీష్','English','#9f1239','01-12-2026 08-12-2026 15-12-2026 22-12-2026 29-12-2026 19-01-2027 02-02-2027 25-02-2027 02-03-2027 09-03-2027'.split(' ')],mat:['గణితం','Maths','#15803d','02-12-2026 09-12-2026 16-12-2026 23-12-2026 30-12-2026 07-01-2027 20-01-2027 03-02-2027 26-02-2027 05-03-2027'.split(' ')],phy:['భౌతిక శాస్త్రం','PS','#0369a1','03-12-2026 17-12-2026 31-12-2026 04-01-2027 28-01-2027 01-03-2027 11-03-2027'.split(' ')],bio:['జీవ శాస్త్రం','BS','#be185d','10-12-2026 24-12-2026 06-01-2027 21-01-2027 04-02-2027 03-03-2027'.split(' ')],soc:['సాంఘిక శాస్త్రం','SS','#c2410c','04-12-2026 11-12-2026 18-12-2026 02-01-2027 05-01-2027 22-01-2027 30-01-2027 05-02-2027 19-02-2027 04-03-2027 12-03-2027'.split(' ')]};
-const PAPERS=[{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్యక శాస్త్రం (Statistics)',m:'20 మార్కులు · 40 ని. · TM + EM',id:'paper1'}];
+const PAPERS=[{s:'bio',d:'10-12-2026',t:'జీవశాస్త్రం-1 · పోషణ, శ్వాసక్రియ, ప్రసరణ, విసర్జన',m:'20 మార్కులు · 40 ని. · తెలుగు మీడియం',id:'paper2'},{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్యక శాస్త్రం (Statistics)',m:'20 మార్కులు · 40 ని. · TM + EM',id:'paper1'}];
 (function(){
  const $=s=>document.querySelector(s),$$=s=>[].slice.call(document.querySelectorAll(s));
  const WD=['ఆది','సోమ','మంగళ','బుధ','గురు','శుక్ర','శని'];
@@ -453,7 +639,7 @@ const PAPERS=[{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్య
  const t0=new Date();t0.setHours(0,0,0,0);
  const st=s=>{const x=pd(s)-t0;return x<0?'past':x===0?'today':'fut'};
  const hasP=(k,d)=>PAPERS.find(p=>p.s===k&&p.d===d);
- let page='dates',lang='tm',cur=0,auto=false,inPaper=false;
+ let page='dates',lang='tm',cur=0,auto=false,inPaper=false,openId='';
  try{auto=localStorage.getItem('mmst_auto')==='1';lang=localStorage.getItem('mmst_lang')||'tm'}catch(e){}
  // dates by subject
  let h='',nxs=[];
@@ -480,14 +666,14 @@ const PAPERS=[{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్య
  // papers list
  $('#plist').innerHTML='<p class="st"><b>జవాబులు సిద్ధంగా ఉన్న స్లిప్ టెస్టులు:</b></p>'+PAPERS.map(p=>`<div class="pl" data-open="${p.id}"><span style="font-size:1.8rem">📝</span><div><b>${ST[p.s][0]} · ${p.d} (${WD[pd(p.d).getDay()]})</b>${p.t}<br><small>${p.m}</small></div><em style="margin-left:auto">▶</em></div>`).join('')+'<p class="lg">ఇతర స్లిప్ టెస్టుల జవాబులు పేపర్ వచ్చినప్పుడు ఇక్కడ చేరుతాయి.</p>';
  function show(p){page=p;$$('.pg').forEach(x=>x.classList.toggle('on',x.id==='p-'+p));$$('.tab').forEach(x=>x.classList.toggle('on',x.dataset.p===p));
-  if(p==='pap'&&!inPaper){$('#plist').style.display='';$('#paper1').style.display='none'};window.scrollTo(0,0)}
- function openP(id){show('pap');inPaper=true;$('#plist').style.display='none';$('#'+id).style.display='';setLang(lang)}
- function closeP(){inPaper=false;$('#plist').style.display='';$('#paper1').style.display='none'}
+  if(p==='pap'&&!inPaper){$('#plist').style.display='';$$('.ppr').forEach(x=>x.style.display='none')};window.scrollTo(0,0)}
+ function openP(id){show('pap');inPaper=true;openId=id;cur=0;$('#plist').style.display='none';$$('.ppr').forEach(x=>x.style.display=x.id===id?'':'none');setLang(lang)}
+ function closeP(){inPaper=false;$('#plist').style.display='';$$('.ppr').forEach(x=>x.style.display='none')}
  document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();openP(o.dataset.open)}});
  $$('.tab').forEach(b=>b.onclick=()=>{if(b.dataset.p==='pap')closeP();show(b.dataset.p)});
  // lang
- function cards(){return $$('#L-'+lang+' .card')}
- function setLang(l){lang=l;try{localStorage.setItem('mmst_lang',l)}catch(e){};$$('.lang').forEach(x=>x.classList.toggle('on',x.id==='L-'+l));
+ function cards(){return $$('#'+(openId||'paper1')+' .lang.on .card')}
+ function setLang(l){lang=l;try{localStorage.setItem('mmst_lang',l)}catch(e){};$$('.ppr').forEach(pp=>{const ls=[].slice.call(pp.querySelectorAll('.lang'));const has=ls.some(x=>x.dataset.l===l);ls.forEach(x=>x.classList.toggle('on',has?x.dataset.l===l:x.dataset.l==='tm'))});
   $$('.lsw button').forEach(b=>b.className='b'+(b.dataset.l===l?'':' alt'));document.documentElement.lang=l==='em'?'en':'te'}
  $$('.lsw button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
  // answers/voice
@@ -495,17 +681,17 @@ const PAPERS=[{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్య
  function speak(t){try{if(!window.speechSynthesis)return;speechSynthesis.cancel();const L=lang==='em'?'en-IN':'te-IN';
   const u=new SpeechSynthesisUtterance(t);u.lang=L;u.rate=.9;const v=speechSynthesis.getVoices().filter(x=>x.lang.replace('_','-').indexOf(L.slice(0,2))===0)[0];if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
  const AN={tm:['. సమాధానం. ',' మైనస్ ','సమాధానం దాచు','సమాధానం చూపు'],em:['. Answer. ',' minus ','Hide Answer','Show Answer']};
- function txt(c){const a=c.querySelector('.ans'),q=c.querySelector('.qt').innerText,w=AN[c.closest('.lang').id.slice(2)];
+ function txt(c){const a=c.querySelector('.ans'),q=c.querySelector('.qt').innerText,w=AN[c.closest('.lang').dataset.l];
   return a.classList.contains('show')?q+w[0]+a.innerText.replace(/−/g,w[1]):q}
- function lbl(c){const w=AN[c.closest('.lang').id.slice(2)],b=c.querySelector('[data-a]');b.textContent=c.querySelector('.ans').classList.contains('show')?w[2]:w[3]}
+ function lbl(c){const w=AN[c.closest('.lang').dataset.l],b=c.querySelector('[data-a]');b.textContent=c.querySelector('.ans').classList.contains('show')?w[2]:w[3]}
  function toggle(c){c.querySelector('.ans').classList.toggle('show');lbl(c);if(auto&&c.querySelector('.ans').classList.contains('show'))speak(txt(c))}
  $$('.card').forEach(c=>{c.querySelector('[data-a]').onclick=()=>{cur=cards().indexOf(c);toggle(c)};c.querySelector('[data-s]').onclick=()=>speak(txt(c))});
  function go(i){const cs=cards();if(!inPaper||i<0||i>=cs.length)return;cs.forEach(c=>c.classList.remove('cur'));cur=i;cs[i].classList.add('cur');cs[i].scrollIntoView({behavior:'smooth',block:'start'});if(auto)speak(txt(cs[i]))}
  vb.onclick=()=>{auto=!auto;vb.classList.toggle('on',auto);try{localStorage.setItem('mmst_auto',auto?'1':'0')}catch(e){};if(!auto&&window.speechSynthesis)speechSynthesis.cancel()};
- let allOn=false;$('#ab').onclick=function(){if(!inPaper)openP('paper1');allOn=!allOn;$$('.card').forEach(c=>{c.querySelector('.ans').classList.toggle('show',allOn);lbl(c)});this.classList.toggle('on',allOn)};
+ let allOn=false;$('#ab').onclick=function(){if(!inPaper)openP(PAPERS[0].id);allOn=!allOn;$$('.card').forEach(c=>{c.querySelector('.ans').classList.toggle('show',allOn);lbl(c)});this.classList.toggle('on',allOn)};
  const nav=$('#nav'),sh=$('#shade');const menu=o=>{nav.classList.toggle('open',o);sh.classList.toggle('open',o)};
  $('#mb').onclick=()=>menu(!nav.classList.contains('open'));sh.onclick=()=>menu(false);
- $$('#nav a').forEach(a=>a.onclick=e=>{e.preventDefault();e.stopPropagation();menu(false);if(a.dataset.p){if(a.dataset.p==='pap')closeP();show(a.dataset.p)}else{openP('paper1');setTimeout(()=>go(+a.dataset.q),60)}});
+ $$('#nav a').forEach(a=>a.onclick=e=>{e.preventDefault();e.stopPropagation();menu(false);if(a.dataset.p){if(a.dataset.p==='pap')closeP();show(a.dataset.p)}else openP(a.dataset.open)});
  document.addEventListener('keydown',e=>{const tg=e.target.tagName;
   if(e.key==='ArrowDown'&&inPaper){e.preventDefault();go(cur+1)}else if(e.key==='ArrowUp'&&inPaper){e.preventDefault();go(cur-1)}
   else if(e.key==='Enter'&&inPaper&&tg!=='BUTTON'&&tg!=='A'){e.preventDefault();toggle(cards()[cur])}
@@ -515,7 +701,7 @@ const PAPERS=[{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్య
  window.rvBack=function(){if(nav.classList.contains('open')){menu(false);return true}
   if(page==='pap'&&inPaper){closeP();return true}if(page!=='dates'){show('dates');return true}return false};
  setLang(lang);
- if(/[?&]p=mat/.test(location.search))openP('paper1');
+ {const m=location.search.match(/[?&]p=(\w+)/);const pp=m&&PAPERS.find(x=>x.s===m[1]);if(pp)openP(pp.id)}
 })();
 </script>
 </body>
