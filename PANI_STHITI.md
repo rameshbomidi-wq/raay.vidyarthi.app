@@ -125,4 +125,5 @@
 
 ## 2026-12-11 – 1వ తరగతి సెమ్-2 వర్క్‌బుక్ (యూజర్ PDF)
 - ✅ English (e05–e12, wb PDF 2–68) – books/1/Class1_English_Workbook_Sem2.pdf
-- ⏳ తెలుగు (t09–t18, books/1/Class1_Telugu_Workbook_Sem2.pdf, ముద్రిత = PDF), గణితం (m05–m10, Class1_Maths_Workbook_Sem2.pdf, ముద్రిత = PDF + 134) – build1 WBOOK సిద్ధం.
+- ✅ గణితం (m05–m10, wb PDF 2–62, ముద్రిత = PDF + 134)
+- ⏳ తెలుగు (t09–t18, books/1/Class1_Telugu_Workbook_Sem2.pdf, ముద్రిత = PDF; పేజీలు బొమ్మలుగా చదవాలి)
