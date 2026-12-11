@@ -19,3 +19,7 @@ Class3_Maths_Workbook_Sem2.pdf – 88 పుటలు, PDF = ముద్రి�
 
 ## సెమ్-2 తెలుగు సాధన (వర్క్‌బుక్) (2026-12-09)
 Class3_Telugu_Workbook_Sem2.pdf – తెలుగు వికాసం-3 సాధన సెమ్-2 (44 పుటలు; యూజర్ Languages Sem2 PDF – తెలుగు భాగం మాత్రమే). ముద్రిత = PDF − 4: 6 మేమే మేకపిల్ల = PDF 6–14, 7 పద్యరత్నాలు 15–23, 8 మావూరి ఏరు 24–32, 9 తొలి పండుగ 33–41, అపోహలు 42–44. జవాబులు `tools/class3/wb/t06–t09.py` (build3: wb = సాధన, wb.tb = పాఠ్యపుస్తకం).
+
+## సెమ్-2 English + EVS వర్క్‌బుక్స్ (2026-12-11, యూజర్ PDFలు → 110dpi JPEG)
+- Class3_English_Workbook_Sem2.pdf – Blossoms-3 వర్క్‌బుక్ సెమ్-2 (63 పుటలు, అసలు Languages PDF 47–109), ముద్రిత = PDF + 40: 5 Good Samaritan = PDF 2–15, 6 Do Good = 16–29 + Check Point-3 30–32, 7 Hardwork = 33–46, 8 King Sibi = 47–60 + Check Point-4 61–62, అపోహల పోస్టర్ 63. Text pdftotext తో సాదాగా చదవగలం (అసలు PDF లో). జవాబులు `tools/class3/wb/e05–e08.py` (build3 `WBOOK`).
+- Class3_EVS_Workbook_Sem2.pdf – Our Wonderful World వర్క్‌బుక్ సెమ్-2, English medium (105 పుటలు, అసలు Non-Languages PDF 91–195), ముద్రిత = PDF + 84. జవాబులు `tools/class3/wb/v07–v11.py`. (ఆ PDF లోని గణితం భాగం = ముందే ఉన్న Class3_Maths_Workbook_Sem2.pdf.)

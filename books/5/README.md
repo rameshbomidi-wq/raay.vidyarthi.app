@@ -16,3 +16,9 @@ OCR: తెలుగు పేజీలు legacy font → `pdftoppm -r 200` + `
 
 ## సెమ్-2 తెలుగు సాధన (వర్క్‌బుక్) (2026-12-09)
 Class5_Telugu_Workbook_Sem2.pdf – తెలుగు వికాసం-5 సాధన సెమ్-2 (58 పుటలు; Languages Sem2 – తెలుగు భాగం మాత్రమే). ముద్రిత = PDF − 4: 6 పెన్నేటి పాట = PDF 6–15, 7 పద్యరత్నాలు 16–25, 8 ఇటిజ్ పండుగ 26–35, 9 తరిగొండ వేంగమాంబ 36–45, 10 మంచి బహుమతి 46–56, అపోహలు 57–58. జవాబులు `tools/class5/wb/t06–t10.py` (build5 `WBOOK`).
+
+## సెమ్-2 English + హిందీ + గణితం + EVS వర్క్‌బుక్స్ (2026-12-11, 110dpi JPEG)
+- Class5_English_Workbook_Sem2.pdf – Blossoms-5 వర్క్‌బుక్ సెమ్-2 (59 పుటలు = Languages PDF 61–119), ముద్రిత = PDF + 54. జవాబులు `tools/class5/wb/e05–e08.py`.
+- Class5_Hindi_Workbook_Sem2.pdf – హిందీ వర్ణమాల సెమ్-2 (15 పుటలు = PDF 120–134), ముద్రిత = PDF + 113.
+- Class5_Maths_Workbook_Sem2.pdf – Maths Magic-5 వర్క్‌బుక్ సెమ్-2 (66 పుటలు = Non-Languages PDF 7–72), ముద్రిత = PDF. జవాబులు `tools/class5/wb/m05–m09.py`.
+- Class5_EVS_Workbook_Sem2.pdf – EVS వర్క్‌బుక్ సెమ్-2 (121 పుటలు = PDF 73–193), ముద్రిత = PDF + 66. జవాబులు `tools/class5/wb/v07–v11.py`.

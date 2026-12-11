@@ -12,3 +12,8 @@
 
 (2026-12-09) English సెమ్-2: జవాబులు `tools/class4/ch/e05–e08.py` (పాఠ్యపుస్తకం) + `tools/class4/wb/e05–e08.py` (వర్క్‌బుక్ – build4 `WBOOK`; wb = వర్క్‌బుక్, wb.tb = పాఠ్యపుస్తకం). తెలుగు/గణితం/EVS సెమ్-2 వర్క్‌బుక్స్ రాలేదు (wb = పాఠ్యపుస్తకం).
 బిల్డ్: `python3 tools/class4/build4.py` (ch/*.py → notes-4.js, answers-4.js; సెమ్-1 పాఠాలు అలాగే). మూలం PDFలు: గణితం (192 పే.) PDF = ముద్రిత + 6, English/తెలుగు పేజీలు జతలు (English సరి, తెలుగు బేసి); EVS (111) PDF = ముద్రిత − 186, English/తెలుగు జతలు. రెండూ text layer లేదు → tesseract OCR 150dpi + పేజీ బొమ్మలు.
+
+## సెమ్-2 తెలుగు + గణితం + EVS వర్క్‌బుక్స్ (2026-12-11, 110dpi JPEG)
+- Class4_Telugu_Workbook_Sem2.pdf – తెలుగు సాధన సెమ్-2 (40 పుటలు = అసలు Languages PDF 7–46), ముద్రిత = PDF. జవాబులు `tools/class4/wb/t06–t09.py`.
+- Class4_Maths_Workbook_Sem2.pdf – Maths Magic-4 వర్క్‌బుక్ సెమ్-2 (68 పుటలు = Non-Languages PDF 7–74), ముద్రిత = PDF. జవాబులు `tools/class4/wb/m05–m09.py`.
+- Class4_EVS_Workbook_Sem2.pdf – EVS వర్క్‌బుక్ సెమ్-2 (100 పుటలు = PDF 75–174), ముద్రిత = PDF + 68. జవాబులు `tools/class4/wb/v07–v11.py`.

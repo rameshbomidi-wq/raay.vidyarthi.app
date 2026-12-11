@@ -8,6 +8,8 @@ H = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(f'{H}/../
 BOOK = {'tel': 'Class3_Telugu_Textbook_Sem2.pdf', 'eng': 'Class3_English_Textbook_Sem2.pdf',
         'mat': 'Class3_Maths_Textbook_Sem2_Telugu.pdf', 'evs': 'Class3_EVS_Textbook_Sem2_Telugu.pdf'}
 PR = {'tel': lambda p: p - 8, 'eng': lambda p: p + 48, 'mat': lambda p: 2 * p - 1, 'evs': lambda p: 2 * p + 151}
+WBOOK = {'tel': ('Class3_Telugu_Workbook_Sem2.pdf', -4), 'eng': ('Class3_English_Workbook_Sem2.pdf', 40),
+         'evs': ('Class3_EVS_Workbook_Sem2.pdf', 84)}
 M = '⁂'  # జవాబుల దాపరికం (యాప్ unz: chr−7)
 def Z(x):
     if not isinstance(x, str) or x.startswith(M) or any(ord(c) >= 0xCFF0 for c in x): return x
@@ -39,8 +41,8 @@ for f in sorted(glob.glob(f'{H}/ch/*.py')):
             for pg in pgs: WA.setdefault(str(pg), []).extend([f'— {title} —'] + lines)
         W['ws'] = wws; W['tb'] = {'f': f'books/3/{bk}', 'p': a, 'pg': f'{pr(a)}–{pr(b)}', 'ws': ws}
     tf = f'{H}/wb/{os.path.basename(f)}'
-    if s == 'tel' and os.path.exists(tf):  # సెమ్-2 తెలుగు సాధన (వర్క్‌బుక్) – PDF = ముద్రిత + 4
-        wm = load(tf); WBK = 'Class3_Telugu_Workbook_Sem2.pdf'; off = -4; WA = ANS.setdefault(WBK, {}); wa, wb_ = wm.WB
+    if k in WBOOK and os.path.exists(tf):  # సెమ్-2 వర్క్‌బుక్స్ (తెలుగు సాధన, English, EVS) – ముద్రిత = PDF + off
+        wm = load(tf); WBK, off = WBOOK[k]; WA = ANS.setdefault(WBK, {}); wa, wb_ = wm.WB
         W = {x: v for x, v in W.items() if x != 'lb'}; W.update(pg=f'{wa + off}–{wb_ + off}', f=f'books/3/{WBK}', p=wa)
         wws = []
         for pgs, title, items in wm.WSEC:
