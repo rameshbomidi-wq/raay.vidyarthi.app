@@ -7,6 +7,8 @@ import json, glob, importlib.util, os
 H = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(f'{H}/../..')
 BOOK = {'tel': 'Class1_Telugu_Textbook_Sem2.pdf', 'eng': 'Class1_English_Textbook_Sem2.pdf', 'mat': 'Class1_Maths_Textbook_Sem2_Telugu.pdf'}
 PR = {'tel': lambda p: p - 10, 'eng': lambda p: p + 58, 'mat': lambda p: p + 128 if p <= 5 else 2 * p + 123}
+WBOOK = {'tel': ('Class1_Telugu_Workbook_Sem2.pdf', 0), 'eng': ('Class1_English_Workbook_Sem2.pdf', 66),
+         'mat': ('Class1_Maths_Workbook_Sem2.pdf', 134)}  # వర్క్‌బుక్ సెమ్-2: ముద్రిత = PDF + ఆఫ్‌సెట్
 M = '⁂'  # జవాబుల దాపరికం (యాప్ unz: chr−7)
 def Z(x):
     if not isinstance(x, str) or x.startswith(M) or any(ord(c) >= 0xCFF0 for c in x): return x
@@ -26,7 +28,18 @@ for f in sorted(glob.glob(f'{H}/ch/*.py')):
         lines = [p.strip() for it in items for p in it.split(' | ')]
         t = f'{title} (పుట {pr(pg)})'; tg.append([t, lines]); ws.append(t)
         A.setdefault(str(pg), []).extend([f'— {title} —'] + lines)
-    W['ws'] = ws; L['wb'] = W; L['tg'] = tg + list(L.get('tg', []))
+    W['ws'] = ws
+    wf = f'{H}/wb/{os.path.basename(f)}'
+    if os.path.exists(wf) and k in WBOOK:
+        wm = load(wf); WBK, off = WBOOK[k]; WA = ANS.setdefault(WBK, {}); wa, wb_ = wm.WB
+        W = {x: v for x, v in W.items() if x != 'lb'}; W.update(pg=f'{wa + off}–{wb_ + off}', f=f'books/1/{WBK}', p=wa)
+        wws = []
+        for pgs, title, items in wm.WSEC:
+            lines = [q.strip() for it in items for q in it.split(' | ')]
+            t = f'📒 {title} (వర్క్‌బుక్ పుట {"/".join(str(x + off) for x in pgs)})'; tg.append([t, lines]); wws.append(t)
+            for pg in pgs: WA.setdefault(str(pg), []).extend([f'— {title} —'] + lines)
+        W['ws'] = wws; W['tb'] = {'f': f'books/1/{bk}', 'p': a, 'pg': f'{pr(a)}–{pr(b)}', 'ws': ws}
+    L['wb'] = W; L['tg'] = tg + list(L.get('tg', []))
     assert len(L['qz']) >= 10, L['id']
     for z in L['qz'] + W.get('qz', []): assert len(z) == 5 and len(set(z[1:])) == 4, (L['id'], z)
     out.setdefault(s, []).append(L)
