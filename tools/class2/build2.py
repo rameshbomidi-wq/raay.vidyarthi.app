@@ -8,7 +8,8 @@ H = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(f'{H}/../
 BOOK = {'tel': 'Class2_Telugu_Textbook_Sem2.pdf', 'eng': 'Class2_English_Textbook_Sem2.pdf', 'mat': 'Class2_Maths_Textbook_Sem2_Telugu.pdf'}
 PR = {'tel': lambda p: p, 'eng': lambda p: p + 64, 'mat': lambda p: 2 * p + 147}
 # సెమ్-2 వర్క్‌బుక్స్: wb/<ch పేరు>.py (WB, WSEC=[((PDF పేజీలు), శీర్షిక, జవాబులు)]) → wb = వర్క్‌బుక్, wb.tb = పాఠ్యపుస్తకం
-WBOOK = {'eng': ('Class2_English_Workbook_Sem2.pdf', 54)}
+WBOOK = {'eng': ('Class2_English_Workbook_Sem2.pdf', 54), 'mat': ('Class2_Maths_Workbook_Sem2.pdf', 120),
+         'tel': ('Class2_Telugu_Workbook_Sem2.pdf', 0)}
 M = '⁂'  # జవాబుల దాపరికం (యాప్ unz: chr−7)
 def Z(x):
     if not isinstance(x, str) or x.startswith(M) or any(ord(c) >= 0xCFF0 for c in x): return x
