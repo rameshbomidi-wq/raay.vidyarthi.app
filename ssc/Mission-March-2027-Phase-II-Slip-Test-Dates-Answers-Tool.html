@@ -89,6 +89,19 @@ tr.tod td{background:#dcfce7!important;font-weight:700}
 .lsw button{flex:1}
 .lang{display:none}.lang.on{display:block}
 .lg{font-size:.8rem;color:#64748b;margin:6px 0 0}
+.qp{background:#fff;border:2px solid #1e3a8a;border-radius:10px;padding:14px 14px 10px;margin-bottom:12px;color:#000;font-size:1rem;line-height:1.6}
+.qph{text-align:center;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:8px}.qph>b{font-size:1.08rem;display:block;margin-bottom:4px}
+.qpr{display:flex;justify-content:space-between;gap:6px;font-size:.88rem;flex-wrap:wrap}
+.qps{display:flex;justify-content:space-between;gap:8px;margin:10px 0 2px;font-size:.95rem;flex-wrap:wrap}
+.qpl{margin:2px 0;padding-left:26px}.qpl li{margin:4px 0}.qpor{text-align:center;font-weight:700;margin:4px 0}.qpn{font-size:.8rem;color:#64748b;margin:6px 0 0}
+.qpbar{display:flex;gap:6px;margin:0 0 10px}.qpbar button{flex:1}
+body.qponly .ppr .card,body.qponly .ppr .or,body.qponly .ppr .lg{display:none!important}
+#qp3{display:none}
+@media print{.qpbar{display:none!important}body.qp3m>*:not(#qp3){display:none!important}body.qp3m #qp3{display:block!important}
+ #qp3 .qp{border:none;border-bottom:1.5px dashed #555;border-radius:0;margin:0;padding:3mm 4mm;height:92mm;overflow:hidden;font-size:10pt;line-height:1.35;box-sizing:border-box}
+ #qp3 .qp:last-child{border-bottom:none}#qp3 .qph>b{font-size:10.5pt;margin-bottom:1mm}#qp3 .qpr{font-size:8.5pt}#qp3 .qps{margin:1.5mm 0 0;font-size:9pt}
+ #qp3 .qpl{padding-left:6mm}#qp3 .qpl li{margin:.4mm 0}#qp3 .qpor{margin:.3mm 0}#qp3 .qpn{display:none}#qp3 .qph{padding-bottom:1mm;margin-bottom:1mm}
+ @page{size:A4;margin:6mm}}
 @media print{.tabs,.chips,.lsw,.pl{display:none!important}.pg{display:none!important}.pg.on{display:block!important}.lang{display:none!important}.lang.on{display:block!important}}
 </style>
 </head>
@@ -108,6 +121,7 @@ tr.tod td{background:#dcfce7!important;font-weight:700}
  <a href="#" data-p="pap">📝 పేపర్లు & జవాబులు</a>
  <h3>జవాబులున్న పేపర్లు</h3>
  <a href="#" data-open="paper1">🧮 గణితం-2 · 09-12-2026 (TM + EM)</a>
+ <a href="#" data-open="paper3">🌍 సాంఘిక శాస్త్రం-2 · 11-12-2026 (TM + EM)</a>
  <a href="#" data-open="paper2">🌿 జీవశాస్త్రం-1 · 10-12-2026 (TM)</a>
  <p style="font-size:.85rem;color:#64748b">కీలు: ↑↓ ప్రశ్న · Enter జవాబు · Space చదువు · Esc మెనూ</p>
 </nav>
@@ -435,6 +449,291 @@ tr.tod td{background:#dcfce7!important;font-weight:700}
 </section>
 </div>
  </div>
+ <div id="paper3" class="ppr" style="display:none">
+  <div class="lsw"><button class="b" data-l="tm">తెలుగు మీడియం</button><button class="b alt" data-l="em">English Medium</button></div>
+  <div class="qpbar"><button class="b alt" data-qpo>📄 ప్రశ్నాపత్రం మాత్రమే చూపు</button><button class="b alt" data-qp3>🖨 ప్రశ్నాపత్రం ప్రింట్ (A4 లో 3)</button></div>
+  <div class="lang on" data-l="tm"><div class="qp">
+ <div class="qph"><b>District Common Examination Board SPS నెల్లూరు జిల్లా 2026-27</b>
+ <div class="qpr"><span>తేదీ : 08-12-2026</span><b>MISSION MARCH 2027 Phase-II</b><span>సమయం : 40 ని.</span></div>
+ <div class="qpr"><span>సాంఘిక శాస్త్రం - 2</span><span></span><span>గరిష్ఠ మార్కులు : 20</span></div></div>
+ <div class="qps"><b>విభాగం – I : ఈ క్రింది అన్ని ప్రశ్నలకు సమాధానాలు రాయండి</b><b>4 × 2 = 8 మా</b></div>
+ <ol class="qpl">
+  <li>మహిళా సాధికారతను ప్రోత్సహించే ఏవైనా రెండు నినాదాలు రాయండి.</li>
+  <li>నారీ శక్తి వందన్ అధినియమ్ బిల్లు 2023 ను వివరించండి.</li>
+  <li>19వ శతాబ్దంలో భారతదేశంలో ముద్రణ సంస్కృతి వ్యాప్తి స్త్రీలకు ఏమి అర్థాన్నిచ్చింది?</li>
+  <li>మార్టిన్ లూథర్ ముద్రణకు అనుకూలంగా ఉన్నాడని ఎలా చెప్పగలవు?</li>
+ </ol>
+ <div class="qps"><b>విభాగం – II : ఈ క్రింది ప్రశ్నకు సమాధానం రాయండి</b><b>1 × 4 = 4 మా</b></div>
+ <ol class="qpl" start="5"><li>భారతదేశంలో కుల అసమానతలు ఇంకా ఎలా కొనసాగుతున్నాయో తెలపండి. ఈ వాక్యాన్ని సమర్థించండి.</li></ol>
+ <div class="qps"><b>విభాగం – III : ఈ క్రింది వానిలో ఏదేని ఒక ప్రశ్నకు సమాధానం రాయండి</b><b>1 × 8 = 8 మా</b></div>
+ <ol class="qpl" start="6"><li>“ముద్రిత పుస్తకాన్ని అందరూ ఆహ్వానించలేదు.” ఈ వాక్యంతో మీరు ఏకీభవిస్తారా? తగిన ఉదాహరణలతో మీ జవాబును సమర్థించండి.
+  <div class="qpor">(లేదా)</div>
+  “స్వరాజ్యం కోసం పోరాటం అంటే వాక్ స్వాతంత్ర్యం, పత్రికా స్వాతంత్ర్యం, సంఘాలుగా ఏర్పడే స్వేచ్ఛ కోసం పోరాటం” అని గాంధీజీ అన్నారు. దీనిపై వ్యాఖ్యానించండి.</li></ol>
+ <p class="qpn">* ఇంగ్లీష్ ప్రశ్నాపత్రానికి తెలుగు అనువాదం.</p>
+</div>
+
+<p class="or">విభాగం – I : అన్ని ప్రశ్నలకు సమాధానాలు రాయండి (4 × 2 = 8 మా)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">1</span><div class="qt">మహిళా సాధికారతను ప్రోత్సహించే ఏవైనా రెండు నినాదాలు రాయండి.</div><span class="mk">2 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ol class="lt">
+   <li>“ఆడపిల్లను చదివిస్తే దేశాన్ని చదివించినట్లే.”</li>
+   <li>“మహిళా సాధికారత – దేశ ప్రగతికి పునాది.”</li>
+  </ol>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">2</span><div class="qt">నారీ శక్తి వందన్ అధినియమ్ బిల్లు 2023 ను వివరించండి.</div><span class="mk">2 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ol class="lt">
+   <li>లోక్‌సభ, రాష్ట్ర శాసనసభల్లో మహిళలకు కనీసం మూడింట ఒక వంతు స్థానాలు కేటాయించాలని మహిళా సంఘాలు, కార్యకర్తలు డిమాండ్ చేశారు.</li>
+   <li>ఈ ప్రతిపాదనతో ఉన్న బిల్లు పదేళ్లకు పైగా పార్లమెంట్ వద్ద పెండింగ్‌లో ఉంది.</li>
+   <li>2023 లో <b>నారీ శక్తి వందన్ అధినియమ్</b> (మహిళా రిజర్వేషన్ చట్టం, 2023) ఆమోదించబడింది.</li>
+   <li>దీని ద్వారా లోక్‌సభ, రాష్ట్ర శాసనసభలు, ఢిల్లీ శాసనసభలో మహిళలకు <b>33 శాతం స్థానాలు</b> రిజర్వు అవుతాయి.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">3</span><div class="qt">19వ శతాబ్దంలో భారతదేశంలో ముద్రణ సంస్కృతి వ్యాప్తి స్త్రీలకు ఏమి అర్థాన్నిచ్చింది?</div><span class="mk">2 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ol class="lt">
+   <li>స్త్రీలు పాఠకులుగానే కాక రచయితలుగా కూడా మారారు. ఉదార కుటుంబాలు స్త్రీలకు ఇంట్లో, పాఠశాలల్లో విద్య నేర్పాయి.</li>
+   <li>స్త్రీ విద్య, వైధవ్యం, వితంతు పునర్వివాహం గురించి స్త్రీల కోసం పత్రికలు వచ్చాయి.</li>
+   <li>రాస్‌సుందరీ దేవి వంటగదిలో రహస్యంగా చదవడం నేర్చుకుని, తర్వాత తన ఆత్మకథ <i>అమర్ జీబన్</i> (1876) రాశారు. తారాబాయి షిండే, పండిత రమాబాయి అగ్రవర్ణ స్త్రీల దుర్భర జీవితాల గురించి రాశారు.</li>
+   <li>చదువుకున్న స్త్రీ విధవ అవుతుందని సంప్రదాయవాదులు భయపడ్డా, కొందరు స్త్రీలు రహస్యంగా చదవడం నేర్చుకున్నారు.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">4</span><div class="qt">మార్టిన్ లూథర్ ముద్రణకు అనుకూలంగా ఉన్నాడని ఎలా చెప్పగలవు?</div><span class="mk">2 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ol class="lt">
+   <li>1517 లో మార్టిన్ లూథర్ రోమన్ కాథలిక్ చర్చిని విమర్శిస్తూ <b>95 సిద్ధాంతాలు</b> (Ninety-five Theses) రాశాడు. దాని ముద్రిత ప్రతిని విట్టెన్‌బర్గ్ చర్చి తలుపుపై అంటించాడు. అతని రచనలు భారీగా ముద్రించబడి విస్తృతంగా చదవబడ్డాయి. ఇది ప్రొటెస్టెంట్ సంస్కరణకు దారితీసింది.</li>
+   <li>అతని కొత్త నిబంధన అనువాదం కొన్ని వారాల్లోనే 5,000 ప్రతులు అమ్ముడైంది; మూడు నెలల్లో రెండో ముద్రణ వచ్చింది.</li>
+   <li>అందుకే లూథర్ <b>“ముద్రణ దేవుడిచ్చిన అంతిమ, అతి గొప్ప కానుక”</b> అన్నాడు.</li>
+  </ol>
+ </div>
+</section>
+
+<p class="or">విభాగం – II : ఈ ప్రశ్నకు సమాధానం రాయండి (1 × 4 = 4 మా)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">5</span><div class="qt">భారతదేశంలో కుల అసమానతలు ఇంకా ఎలా కొనసాగుతున్నాయో తెలపండి. ఈ వాక్యాన్ని సమర్థించండి.</div><span class="mk">4 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <p class="st">రాజ్యాంగం కుల వివక్షను నిషేధించినా, భారతదేశంలో కుల అసమానతలు ఇంకా కొనసాగుతున్నాయి:</p>
+  <ol class="lt">
+   <li><b>వివాహం:</b> ఇప్పటికీ ఎక్కువ మంది తమ కులంలో లేదా తెగలోనే వివాహం చేసుకుంటున్నారు.</li>
+   <li><b>అంటరానితనం:</b> రాజ్యాంగం నిషేధించినా చాలా ప్రాంతాల్లో పూర్తిగా పోలేదు.</li>
+   <li><b>విద్య, ఉద్యోగాలు:</b> శతాబ్దాలుగా విద్య పొందిన కులాలు ఇప్పటికీ ముందంజలో ఉన్నాయి; విద్యకు దూరమైన కులాలు వెనుకబడే ఉన్నాయి.</li>
+   <li><b>ఆర్థిక స్థితి:</b> కులం ఆర్థిక స్థితితో ముడిపడి ఉంది. అగ్రవర్ణాలు ఎక్కువగా సంపన్నులు; దళితులు, ఆదివాసీలు ఎక్కువగా పేదలు. SC, ST లలో పేదరికం శాతం ఎక్కువ (జాతీయ నమూనా సర్వే).</li>
+  </ol>
+  <div class="fin">కాబట్టి ఆధునిక భారతదేశంలో కులం అంతరించలేదు; కుల ఆధారిత అసమానత ఇంకా ఉంది.</div>
+ </div>
+</section>
+
+<p class="or">విభాగం – III : ఏదేని ఒక ప్రశ్నకు సమాధానం రాయండి (1 × 8 = 8 మా)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">6(a)</span><div class="qt">“ముద్రిత పుస్తకాన్ని అందరూ ఆహ్వానించలేదు.” ఈ వాక్యంతో మీరు ఏకీభవిస్తారా? తగిన ఉదాహరణలతో సమర్థించండి.</div><span class="mk">8 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <p class="st"><b>అవును, ఏకీభవిస్తాను.</b> చాలామంది ముద్రణను ఆహ్వానించినా, మరికొందరు భయపడ్డారు.</p>
+  <h4>భయానికి కారణాలు:</h4>
+  <ol class="lt">
+   <li>ముద్రించే వాటిపై నియంత్రణ లేకపోతే <b>తిరుగుబాటు, మత వ్యతిరేక ఆలోచనలు</b> వ్యాపిస్తాయని మత పెద్దలు, రాజులు భయపడ్డారు.</li>
+   <li>లాటిన్ పండితుడు <b>ఎరాస్మస్</b> పుస్తకాలు అర్థంలేని, అపవాదు, మత వ్యతిరేక విషయాలతో నిండిపోతాయని భయపడ్డాడు.</li>
+  </ol>
+  <h4>ఐరోపా ఉదాహరణలు:</h4>
+  <ol class="lt" start="3">
+   <li>విస్తృతంగా ముద్రించిన లూథర్ 95 సిద్ధాంతాలు రోమన్ కాథలిక్ చర్చి ఐక్యతను చీల్చాయి (సంస్కరణ ఉద్యమం).</li>
+   <li>ఇటలీలోని మిల్లరు <b>మెనోకియో</b> ముద్రిత పుస్తకాలు చదివి బైబిల్‌కు కొత్త అర్థాలు చెప్పాడు. చర్చి అతనిని మతద్రోహిగా ప్రకటించి మరణశిక్ష విధించింది.</li>
+   <li>రోమన్ చర్చి 1558 లో <b>నిషేధిత పుస్తకాల జాబితా</b> (Index of Prohibited Books) మొదలుపెట్టింది.</li>
+  </ol>
+  <h4>భారతదేశ ఉదాహరణలు:</h4>
+  <ol class="lt" start="6">
+   <li>చదువుకున్న ఆడపిల్ల విధవ అవుతుందని సంప్రదాయ హిందువులు, ఉర్దూ ప్రేమకథలు చదివి స్త్రీలు చెడిపోతారని ముస్లింలు భయపడ్డారు.</li>
+   <li>జాతీయవాద పత్రికలకు బ్రిటిష్ వారు భయపడి <b>దేశభాషా పత్రికల చట్టం (1878)</b> చేశారు; <i>కేసరి</i> లో రాసినందుకు బాలగంగాధర తిలక్‌ను 1908 లో జైలుకు పంపారు.</li>
+  </ol>
+  <h4>ముగింపు:</h4>
+  <div class="fin">ముద్రణ జ్ఞానాన్ని, కొత్త ఆలోచనలను వ్యాపింపజేసింది. అందుకే అధికారంలో ఉన్నవారు దానికి భయపడి నియంత్రించాలని చూశారు. కాబట్టి ముద్రిత పుస్తకాన్ని అందరూ ఆహ్వానించలేదు.</div>
+ </div>
+</section>
+
+<p class="or">లేదా</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">6(b)</span><div class="qt">“స్వరాజ్యం కోసం పోరాటం అంటే వాక్ స్వాతంత్ర్యం, పత్రికా స్వాతంత్ర్యం, సంఘాలుగా ఏర్పడే స్వేచ్ఛ కోసం పోరాటం” అని గాంధీజీ అన్నారు. దీనిపై వ్యాఖ్యానించండి.</div><span class="mk">8 మా</span></div>
+ <div class="btns"><button class="b" data-a>సమాధానం చూపు</button><button class="b alt" data-s>🔊 చదువు</button></div>
+ <div class="ans">
+  <h4>సమాధానం:</h4>
+  <ol class="lt">
+   <li><b>1922</b> లో మహాత్మా గాంధీ ఈ మాటలు అన్నారు. ప్రజాభిప్రాయాన్ని వ్యక్తపరిచే, పెంపొందించే ఈ మూడు శక్తివంతమైన సాధనాలను భారత ప్రభుత్వం అణచివేయాలని చూస్తోందని కూడా అన్నారు.</li>
+   <li><b>అర్థం:</b> స్వరాజ్యం అంటే బ్రిటిష్ పాలన నుండి విముక్తి మాత్రమే కాదు. ప్రజలు స్వేచ్ఛగా మాట్లాడటానికి, రాసి ప్రచురించడానికి, సంఘాలుగా కలవడానికి స్వేచ్ఛ ఉండాలి.</li>
+   <li><b>వలస పాలకుల అణచివేత:</b> 1857 తర్వాత బ్రిటిష్ వారు భారతీయ పత్రికలను నియంత్రించారు. ఐరిష్ పత్రికా చట్టాల నమూనాలో చేసిన <b>దేశభాషా పత్రికల చట్టం (1878)</b> వార్తలు, సంపాదకీయాలను సెన్సార్ చేసే విస్తృత అధికారాలు ప్రభుత్వానికి ఇచ్చింది. రాజద్రోహ వార్త ప్రచురించి హెచ్చరికను పట్టించుకోకపోతే ముద్రణాలయాన్ని స్వాధీనం చేసుకుని యంత్రాలను జప్తు చేయవచ్చు.</li>
+   <li>అయినా జాతీయవాద పత్రికలు వలస పాలన దుర్మార్గాలను బయటపెట్టి జాతీయ భావాలను వ్యాపింపజేశాయి. పంజాబ్ విప్లవకారుల గురించి <i>కేసరి</i> లో రాసినందుకు <b>తిలక్</b>‌ను 1908 లో జైలులో పెట్టారు.</li>
+   <li>వాక్, పత్రికా స్వాతంత్ర్యం లేకుండా ప్రజలు తమ బాధలు చెప్పలేరు, స్వేచ్ఛ భావాన్ని వ్యాపింపజేయలేరు. సంఘాలుగా ఏర్పడే స్వేచ్ఛ లేకుండా ఉద్యమాలు నిర్వహించలేరు.</li>
+  </ol>
+  <h4>ముగింపు:</h4>
+  <div class="fin">కాబట్టి స్వరాజ్య పోరాటం ఈ మూడు స్వేచ్ఛల కోసం పోరాటమే అని గాంధీజీ చెప్పింది సరైనది; ఇవి లేకుండా నిజమైన స్వాతంత్ర్యం సాధ్యం కాదు.</div>
+ </div>
+</section>
+<p class="lg">📘 సమాధానాలు AP 10వ తరగతి సాంఘిక శాస్త్రం పాఠ్యపుస్తకం (చరిత్ర: ముద్రణ సంస్కృతి – ఆధునిక ప్రపంచం; పౌరశాస్త్రం: లింగం, మతం, కులం) ఆధారంగా.</p></div>
+  <div class="lang" data-l="em"><div class="qp">
+ <div class="qph"><b>The District Common Examination Board SPS Nellore Dt 2026-27</b>
+ <div class="qpr"><span>Date : 08-12-2026</span><b>MISSION MARCH 2027 Phase-II</b><span>Time : 40 mts</span></div>
+ <div class="qpr"><span>Sub : Social Studies - 2</span><span></span><span>Max : 20 M</span></div></div>
+ <div class="qps"><b>SECTION – I : Answer all the following questions</b><b>4 × 2 = 8 Marks</b></div>
+ <ol class="qpl">
+  <li>Write any two slogans to promote women empowerment.</li>
+  <li>Explain the Nari Shakti Vandan Adhiniyam Bill 2023.</li>
+  <li>What did the spread of print culture in nineteenth century India mean to women?</li>
+  <li>How can you say that Martin Luther was in favour of print?</li>
+ </ol>
+ <div class="qps"><b>SECTION – II : Answer the following question</b><b>1 × 4 = 4 Marks</b></div>
+ <ol class="qpl" start="5"><li>State how caste inequalities are still continuing in India. Justify the statement.</li></ol>
+ <div class="qps"><b>SECTION – III : Answer ANY ONE of the following questions</b><b>1 × 8 = 8 Marks</b></div>
+ <ol class="qpl" start="6"><li>“Not everyone welcomed the printed book.” Do you agree with this statement? Justify your answer with suitable examples.
+  <div class="qpor">(OR)</div>
+  Gandhi said, “The fight for Swaraj is a fight for liberty of speech, liberty of the press, and freedom of association.” Comment on it.</li></ol>
+</div>
+
+<p class="or">SECTION – I : Answer all the following questions (4 × 2 = 8 M)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">1</span><div class="qt">Write any two slogans to promote women empowerment.</div><span class="mk">2 M</span></div>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>Answer:</h4>
+  <ol class="lt">
+   <li>“Educate a girl, empower a nation.”</li>
+   <li>“Empowered women make an empowered India.”</li>
+  </ol>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">2</span><div class="qt">Explain the Nari Shakti Vandan Adhiniyam Bill 2023.</div><span class="mk">2 M</span></div>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>Answer:</h4>
+  <ol class="lt">
+   <li>Women's organisations and activists demanded reservation of at least one-third of seats in the Lok Sabha and State Assemblies for women.</li>
+   <li>A bill with this proposal was pending before Parliament for more than a decade.</li>
+   <li>In 2023 the <b>Nari Shakti Vandan Adhiniyam</b> (Women's Reservation Act, 2023) was passed.</li>
+   <li>It gives <b>33 percent reservation of seats</b> to women in the Lok Sabha, State Legislative Assemblies and the Delhi Assembly.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">3</span><div class="qt">What did the spread of print culture in nineteenth century India mean to women?</div><span class="mk">2 M</span></div>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>Answer:</h4>
+  <ol class="lt">
+   <li>Women became readers as well as writers. Liberal families educated their women at home and in schools.</li>
+   <li>Many journals were written for women, about women's education, widowhood and widow remarriage.</li>
+   <li>Rashsundari Debi learnt to read in the secrecy of her kitchen and later wrote her autobiography <i>Amar Jiban</i> (1876). Tarabai Shinde and Pandita Ramabai wrote about the miserable lives of upper-caste women.</li>
+   <li>Conservatives feared that educated women would become widows; still, some women learnt to read secretly.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">4</span><div class="qt">How can you say that Martin Luther was in favour of print?</div><span class="mk">2 M</span></div>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>Answer:</h4>
+  <ol class="lt">
+   <li>In 1517 Martin Luther wrote <b>Ninety-five Theses</b> criticising the Roman Catholic Church. A printed copy was posted on a church door in Wittenberg. His writings were reproduced in vast numbers and read widely. This led to the Protestant Reformation.</li>
+   <li>His translation of the New Testament sold 5,000 copies within a few weeks and a second edition appeared within three months.</li>
+   <li>Deeply grateful to print, Luther said, <b>“Printing is the ultimate gift of God and the greatest one.”</b></li>
+  </ol>
+ </div>
+</section>
+
+<p class="or">SECTION – II : Answer the following question (1 × 4 = 4 M)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">5</span><div class="qt">State how caste inequalities are still continuing in India. Justify the statement.</div><span class="mk">4 M</span></div>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>Answer:</h4>
+  <p class="st">Though the Constitution prohibits caste discrimination, caste inequalities still continue in India:</p>
+  <ol class="lt">
+   <li><b>Marriage:</b> Even now most people marry within their own caste or tribe.</li>
+   <li><b>Untouchability:</b> It is banned by the Constitution, but it has not ended completely in many places.</li>
+   <li><b>Education and jobs:</b> Castes that had access to education for centuries still do better. Castes denied education are still behind.</li>
+   <li><b>Economic status:</b> Caste is closely linked to economic status. Upper castes are mostly better off; Dalits and Adivasis are mostly poorer. The proportion of people living in poverty is higher among SCs and STs (National Sample Survey data).</li>
+  </ol>
+  <div class="fin">So, caste has not disappeared from contemporary India; inequality based on caste still exists.</div>
+ </div>
+</section>
+
+<p class="or">SECTION – III : Answer ANY ONE of the following questions (1 × 8 = 8 M)</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">6(a)</span><div class="qt">“Not everyone welcomed the printed book.” Do you agree with this statement? Justify your answer with suitable examples.</div><span class="mk">8 M</span></div>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>Answer:</h4>
+  <p class="st"><b>Yes, I agree.</b> Many people welcomed print, but many others feared it.</p>
+  <h4>Reasons for fear:</h4>
+  <ol class="lt">
+   <li>Religious authorities and monarchs feared that if there was no control over what was printed, <b>rebellious and irreligious ideas</b> would spread.</li>
+   <li>Writers like <b>Erasmus</b> (Latin scholar) feared that books would be full of stupid, scandalous and irreligious things.</li>
+  </ol>
+  <h4>Examples from Europe:</h4>
+  <ol class="lt" start="3">
+   <li>Luther's Ninety-five Theses, printed widely, broke the unity of the Roman Catholic Church (Reformation).</li>
+   <li><b>Menocchio</b>, a miller in Italy, read printed books and gave new meanings to the Bible. The Church called him a heretic and executed him.</li>
+   <li>The Roman Church began the <b>Index of Prohibited Books</b> in 1558.</li>
+  </ol>
+  <h4>Examples from India:</h4>
+  <ol class="lt" start="6">
+   <li>Conservative Hindus believed a literate girl would be widowed; Muslims feared that women would be corrupted by reading Urdu romances.</li>
+   <li>The British feared the nationalist press. They passed the <b>Vernacular Press Act (1878)</b>; Bal Gangadhar Tilak was imprisoned in 1908 for his writings in <i>Kesari</i>.</li>
+  </ol>
+  <h4>Conclusion:</h4>
+  <div class="fin">Print spread knowledge and new ideas, so those in power feared it and tried to control it. Hence not everyone welcomed the printed book.</div>
+ </div>
+</section>
+
+<p class="or">OR</p>
+
+<section class="card" tabindex="-1">
+ <div class="qh"><span class="qn">6(b)</span><div class="qt">Gandhi said, “The fight for Swaraj is a fight for liberty of speech, liberty of the press, and freedom of association.” Comment on it.</div><span class="mk">8 M</span></div>
+ <div class="btns"><button class="b" data-a>Show Answer</button><button class="b alt" data-s>🔊 Read</button></div>
+ <div class="ans">
+  <h4>Answer:</h4>
+  <ol class="lt">
+   <li>Mahatma Gandhi said these words in <b>1922</b>. He also said that the Government of India was seeking to crush these three powerful vehicles of expressing and cultivating public opinion.</li>
+   <li><b>Meaning:</b> Swaraj does not mean only freedom from British rule. People must also be free to speak, to write and publish, and to come together in groups.</li>
+   <li><b>Colonial repression:</b> After 1857 the British controlled the Indian press. The <b>Vernacular Press Act, 1878</b>, modelled on the Irish Press Laws, gave the government extensive rights to censor reports and editorials. If a seditious report was published and the paper ignored a warning, the press could be seized and the printing machinery confiscated.</li>
+   <li>Nationalist newspapers still exposed colonial misrule and spread nationalist ideas. When <b>Tilak</b> wrote about Punjab revolutionaries in <i>Kesari</i> (1908), he was imprisoned.</li>
+   <li>Without freedom of speech and press, people could not express grievances or spread the idea of freedom. Without freedom of association, they could not organise movements.</li>
+  </ol>
+  <h4>Conclusion:</h4>
+  <div class="fin">So Gandhi rightly said that the fight for Swaraj was also a fight for these three liberties; real freedom is impossible without them.</div>
+ </div>
+</section>
+<p class="lg">📘 Answers based on the AP Class 10 Social Studies textbook (History: Print Culture and the Modern World; Civics: Gender, Religion and Caste).</p></div>
+ </div>
  <div id="paper2" class="ppr" style="display:none">
   <div class="lang on" data-l="tm"><div class="paper">
  <b>District Common Examination Board, SPS Nellore 2026-27</b><br>
@@ -625,13 +924,14 @@ tr.tod td{background:#dcfce7!important;font-weight:700}
  </div>
 </section>
 </main>
+<div id="qp3"></div>
 <footer>
- SPS Nellore District · Mission March 2027 Phase-II · స్లిప్ టెస్టులు (గణితం-2 · జీవశాస్త్రం-1)<br>
+ SPS Nellore District · Mission March 2027 Phase-II · స్లిప్ టెస్టులు (గణితం-2 · జీవశాస్త్రం-1 · సాంఘిక శాస్త్రం-2)<br>
  <a href="https://raayeducation.in" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a>
 </footer>
 <script>
 const ST={tel:['తెలుగు','Telugu','#1d4ed8','07-12-2026 14-12-2026 21-12-2026 28-12-2026 18-01-2027 25-01-2027 01-02-2027 22-02-2027 23-02-2027 27-02-2027 08-03-2027'.split(' ')],hin:['హిందీ','Hindi','#ea580c','05-12-2026 19-12-2026 26-12-2026 01-01-2027 23-01-2027 29-01-2027 06-02-2027 20-02-2027 24-02-2027'.split(' ')],eng:['ఇంగ్లీష్','English','#9f1239','01-12-2026 08-12-2026 15-12-2026 22-12-2026 29-12-2026 19-01-2027 02-02-2027 25-02-2027 02-03-2027 09-03-2027'.split(' ')],mat:['గణితం','Maths','#15803d','02-12-2026 09-12-2026 16-12-2026 23-12-2026 30-12-2026 07-01-2027 20-01-2027 03-02-2027 26-02-2027 05-03-2027'.split(' ')],phy:['భౌతిక శాస్త్రం','PS','#0369a1','03-12-2026 17-12-2026 31-12-2026 04-01-2027 28-01-2027 01-03-2027 11-03-2027'.split(' ')],bio:['జీవ శాస్త్రం','BS','#be185d','10-12-2026 24-12-2026 06-01-2027 21-01-2027 04-02-2027 03-03-2027'.split(' ')],soc:['సాంఘిక శాస్త్రం','SS','#c2410c','04-12-2026 11-12-2026 18-12-2026 02-01-2027 05-01-2027 22-01-2027 30-01-2027 05-02-2027 19-02-2027 04-03-2027 12-03-2027'.split(' ')]};
-const PAPERS=[{s:'bio',d:'10-12-2026',t:'జీవశాస్త్రం-1 · పోషణ, శ్వాసక్రియ, ప్రసరణ, విసర్జన',m:'20 మార్కులు · 40 ని. · తెలుగు మీడియం',id:'paper2'},{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్యక శాస్త్రం (Statistics)',m:'20 మార్కులు · 40 ని. · TM + EM',id:'paper1'}];
+const PAPERS=[{s:'soc',d:'11-12-2026',t:'సాంఘిక శాస్త్రం-2 · ముద్రణ సంస్కృతి, మహిళా రిజర్వేషన్, కులం (పేపర్‌పై తేదీ 08-12-2026)',m:'20 మార్కులు · 40 ని. · TM + EM · ప్రశ్నాపత్రం A4 లో 3',id:'paper3'},{s:'bio',d:'10-12-2026',t:'జీవశాస్త్రం-1 · పోషణ, శ్వాసక్రియ, ప్రసరణ, విసర్జన',m:'20 మార్కులు · 40 ని. · తెలుగు మీడియం',id:'paper2'},{s:'mat',d:'09-12-2026',t:'గణితం-2 · సాంఖ్యక శాస్త్రం (Statistics)',m:'20 మార్కులు · 40 ని. · TM + EM',id:'paper1'}];
 (function(){
  const $=s=>document.querySelector(s),$$=s=>[].slice.call(document.querySelectorAll(s));
  const WD=['ఆది','సోమ','మంగళ','బుధ','గురు','శుక్ర','శని'];
@@ -698,8 +998,11 @@ const PAPERS=[{s:'bio',d:'10-12-2026',t:'జీవశాస్త్రం-1 · 
   else if(e.key===' '&&inPaper&&tg!=='BUTTON'){e.preventDefault();speak(txt(cards()[cur]))}
   else if(e.key==='Escape'){e.preventDefault();menu(!nav.classList.contains('open'))}});
  // app back button
- window.rvBack=function(){if(nav.classList.contains('open')){menu(false);return true}
-  if(page==='pap'&&inPaper){closeP();return true}if(page!=='dates'){show('dates');return true}return false};
+ $$('[data-qpo]').forEach(b=>b.onclick=()=>{const on=document.body.classList.toggle('qponly');$$('[data-qpo]').forEach(x=>x.textContent=on?'📝 జవాబులతో చూపు':'📄 ప్రశ్నాపత్రం మాత్రమే చూపు');window.scrollTo(0,0)});
+ $$('[data-qp3]').forEach(b=>b.onclick=()=>{const q=b.closest('.ppr').querySelector('.lang.on .qp'),box=$('#qp3');box.innerHTML='';for(let i=0;i<3;i++)box.appendChild(q.cloneNode(true));
+  document.body.classList.add('qp3m');window.print();setTimeout(()=>document.body.classList.remove('qp3m'),800)});
+ window.rvBack=function(){if(document.body.classList.contains('qponly')){$$('[data-qpo]')[0].click();return true};if(nav.classList.contains('open')){menu(false);return true}
+  if(page==='pap'&&inPaper){document.body.classList.remove('qponly');closeP();return true}if(page!=='dates'){show('dates');return true}return false};
  setLang(lang);
  {const m=location.search.match(/[?&]p=(\w+)/);const pp=m&&PAPERS.find(x=>x.s===m[1]);if(pp)openP(pp.id)}
 })();
