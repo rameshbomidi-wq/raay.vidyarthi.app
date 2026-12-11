@@ -8,7 +8,7 @@ H = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(f'{H}/../
 BOOK = {'tel': 'Class5_Telugu_Textbook_Sem2.pdf', 'eng': 'Class5_English_Textbook_Sem2.pdf',
         'mat': 'Class5_Maths_Textbook_Sem2_Telugu.pdf', 'evs': 'Class5_EVS_Textbook_Sem2_English.pdf'}
 # సెమ్-2 వర్క్‌బుక్స్: wb/<ch పేరు>.py (WB, WSEC=[((PDF పేజీలు), శీర్షిక, జవాబులు)]) → wb = వర్క్‌బుక్, wb.tb = పాఠ్యపుస్తకం
-WBOOK = {'tel': ('Class5_Telugu_Workbook_Sem2.pdf', -4)}
+WBOOK = {'tel': ('Class5_Telugu_Workbook_Sem2.pdf', -4), 'eng': ('Class5_English_Workbook_Sem2.pdf', 54)}
 PR = {'tel': lambda p: p - 10, 'eng': lambda p: p + 60, 'mat': lambda p: 2 * p - 13, 'evs': lambda p: 2 * p + 182}
 M = '⁂'  # జవాబుల దాపరికం (యాప్ unz: chr−7)
 def Z(x):
