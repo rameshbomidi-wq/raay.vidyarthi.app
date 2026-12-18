@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>తెలుగు ↔ English అక్షరాలు – చదవడం & క్విజ్ | రాయ్ ఎడ్యుకేషన్</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;800&family=Baloo+Tamma+2:wght@600;800&family=Tiro+Telugu&display=swap" rel="stylesheet">
+<style>
+:root{--pu:#6a2fb5;--pu2:#8e4fe0;--or:#ff7a00;--gr:#1aa260;--rd:#e53935;--bg:#f6f1ff;--card:#fff;--tx:#2a1f3d}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans Telugu',sans-serif;background:var(--bg);color:var(--tx)}
+header{background:linear-gradient(90deg,var(--pu),var(--pu2));color:#fff;display:flex;align-items:center;gap:8px;padding:10px 12px;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px #0003}
+header h1{flex:1;font-size:1.05rem;margin:0;font-family:'Baloo Tamma 2','Noto Sans Telugu';line-height:1.2}
+.hb{background:#ffffff26;border:0;color:#fff;font-size:1.3rem;min-width:44px;height:44px;border-radius:12px;cursor:pointer}
+.hb.off{opacity:.45}
+main{max-width:860px;margin:auto;padding:12px}
+.card{background:var(--card);border-radius:18px;padding:14px;margin:12px 0;box-shadow:0 3px 12px #6a2fb51a}
+.card h2{margin:0 0 10px;font-size:1.05rem;color:var(--pu)}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.cat{border:3px solid transparent;background:#fff;border-radius:16px;padding:12px 8px;text-align:center;cursor:pointer;box-shadow:0 3px 10px #6a2fb51f;min-height:44px}
+.cat b{display:block;font-size:1.6rem;font-family:'Tiro Telugu',serif;color:var(--pu)}
+.cat span{font-size:.9rem}
+.cat small{display:block;color:#777}
+.cat.on{border-color:var(--or);background:#fff4e8}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.row label{font-weight:600;font-size:.95rem}
+select{font-family:inherit;font-size:1rem;padding:8px;border-radius:10px;border:2px solid #d9c9f5;min-height:44px;background:#fff}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mode{border:3px solid #eee;border-radius:16px;padding:12px;cursor:pointer;background:#fff;text-align:left;font-family:inherit}
+.mode .i{font-size:1.7rem}
+.mode b{display:block;font-size:1rem}
+.mode small{color:#666;font-size:.82rem}
+.mode.on{border-color:var(--or);background:#fff4e8}
+.start{display:block;width:100%;margin:14px 0;padding:16px;font-size:1.25rem;font-weight:800;border:0;border-radius:16px;background:var(--or);color:#fff;cursor:pointer;font-family:inherit;box-shadow:0 4px 0 #c55e00}
+.hidden{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:600;flex-wrap:wrap;gap:6px}
+.bar{height:10px;background:#e8defa;border-radius:10px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--or);width:0;transition:.3s}
+.big{font-family:'Tiro Telugu','Noto Sans Telugu',serif;font-size:min(30vw,9rem);text-align:center;line-height:1.25;color:var(--pu);margin:6px 0;cursor:pointer;user-select:none}
+.big.en{font-family:'Baloo Tamma 2',sans-serif;font-size:min(20vw,6rem);color:#0b6e4f}
+.qtext{text-align:center;font-size:1.05rem;font-weight:600}
+.reveal{text-align:center;font-size:2.4rem;font-family:'Baloo Tamma 2';color:#0b6e4f;min-height:60px}
+.reveal small{display:block;font-size:1rem;color:#666;font-family:'Noto Sans Telugu'}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.opt{font-size:1.8rem;padding:14px 6px;border-radius:14px;border:3px solid #d9c9f5;background:#fff;cursor:pointer;font-family:'Tiro Telugu','Baloo Tamma 2',sans-serif;min-height:64px;position:relative}
+.opt .n{position:absolute;left:8px;top:4px;font-size:.75rem;color:#aaa;font-family:sans-serif}
+.opt.ok{background:#d8f5e5;border-color:var(--gr)}
+.opt.no{background:#fde2e2;border-color:var(--rd)}
+.opt:disabled{cursor:default;color:var(--tx);opacity:1}
+.opt{color:var(--tx)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.b{border:0;border-radius:12px;padding:10px 16px;font-size:1rem;font-family:inherit;cursor:pointer;min-height:48px;background:#ece3fb;color:var(--pu);font-weight:700}
+.b.g{background:var(--gr);color:#fff}.b.r{background:var(--rd);color:#fff}.b.o{background:var(--or);color:#fff}
+.fb{text-align:center;font-weight:700;min-height:28px;margin-top:8px;font-size:1.05rem}
+.res{text-align:center}
+.res .sc{font-size:3rem;font-family:'Baloo Tamma 2';color:var(--pu)}
+.wl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.wl div{background:#fde2e2;border-radius:10px;padding:6px 10px;font-size:1.1rem}
+table{width:100%;border-collapse:collapse}
+td,th{border:1px solid #d9c9f5;padding:6px;text-align:center}
+.chart{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.chart div{background:#faf7ff;border:2px solid #e3d6fa;border-radius:12px;padding:8px;text-align:center;cursor:pointer}
+.chart b{display:block;font-family:'Tiro Telugu';font-size:2rem;color:var(--pu)}
+.chart span{font-family:'Baloo Tamma 2';color:#0b6e4f;font-size:1.1rem}
+.gt{overflow-x:auto}.gt td{font-family:'Tiro Telugu';font-size:1.2rem;cursor:pointer}.gt td small{display:block;font-family:'Baloo Tamma 2';color:#0b6e4f;font-size:.8rem}
+#side{position:fixed;top:0;left:0;bottom:0;width:270px;background:#fff;z-index:40;transform:translateX(-105%);transition:.25s;box-shadow:2px 0 14px #0003;padding:12px;overflow:auto}
+#side.open{transform:none}
+#side button{display:block;width:100%;text-align:left;margin:6px 0}
+#shade{position:fixed;inset:0;background:#0005;z-index:30}
+footer{text-align:center;padding:18px 10px 26px;font-size:.95rem}
+footer a.brand{color:var(--pu);font-weight:800;font-size:1.2rem;text-decoration:none;font-family:'Baloo Tamma 2','Noto Sans Telugu'}
+footer a.app{display:inline-block;margin-top:8px;background:var(--or);color:#fff;padding:7px 14px;border-radius:20px;text-decoration:none;font-size:.9rem}
+.note{font-size:.85rem;color:#666}
+@media(max-width:420px){.opt{font-size:1.5rem}}
+@media print{header,#side,#shade,footer a.app,.btns,.start,#setup,#play,#result,.noprint{display:none!important}#chartBox{display:block!important}body{background:#fff}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+<header>
+  <button class="hb" id="menuBtn" title="మెనూ">☰</button>
+  <h1>తెలుగు ↔ English అక్షరాలు<br><small style="font-weight:400;font-size:.8rem">చదవడం • క్విజ్ (Random)</small></h1>
+  <button class="hb" id="voiceBtn" title="వాయిస్">🔊</button>
+  <button class="hb" id="homeBtn" title="హోమ్">🏠</button>
+</header>
+<div id="shade" class="hidden"></div>
+<nav id="side">
+  <h3 style="color:var(--pu);margin:4px 0 10px">📚 విభాగాలు</h3>
+  <div id="sideList"></div>
+  <hr>
+  <button class="b" id="chartBtn2">📋 అక్షర పట్టిక చూడు</button>
+  <button class="b" id="printBtn">🖨️ పట్టిక ప్రింట్ / PDF</button>
+  <p class="note">కీబోర్డ్ / TV రిమోట్: 1–4 = జవాబు, ← → = ముందు/వెనుక, Enter = చూపించు/తర్వాత, Esc = మెనూ</p>
+</nav>
+
+<main>
+<section id="setup">
+  <div class="cats" id="cats"></div>
+
+  <div class="card">
+    <h2>1. అక్షరాలు ఎంచుకోండి</h2>
+    <div class="row">
+      <label>నుండి</label><select id="from"></select>
+      <label>వరకు</label><select id="to"></select>
+      <label>ప్రశ్నలు</label>
+      <select id="count"><option>5</option><option selected>10</option><option>15</option><option>20</option><option>30</option><option value="0">అన్నీ</option></select>
+    </div>
+    <p class="note" id="rangeNote"></p>
+  </div>
+
+  <div class="card">
+    <h2>2. చదవడం / క్విజ్ రకం</h2>
+    <div class="modes" id="modes"></div>
+  </div>
+  <button class="start" id="startBtn">▶ ప్రారంభించు</button>
+  <div class="card noprint" id="lastRes"></div>
+</section>
+
+<section id="play" class="hidden">
+  <div class="card">
+    <div class="top"><span id="pTitle"></span><span id="pCount"></span></div>
+    <div class="bar"><i id="pBar"></i></div>
+    <div class="qtext" id="qText"></div>
+    <div class="big" id="qBig"></div>
+    <div id="readBox">
+      <div class="reveal" id="reveal"></div>
+      <div class="btns">
+        <button class="b" id="rPrev">◀ వెనుక</button>
+        <button class="b o" id="rShow">👁️ చూపించు</button>
+        <button class="b" id="rSpeak">🔊</button>
+        <button class="b" id="rNext">తర్వాత ▶</button>
+      </div>
+      <div class="btns">
+        <button class="b g" id="rOk">✓ సరిగా చదివాడు</button>
+        <button class="b r" id="rNo">✗ మళ్లీ చదవాలి</button>
+        <button class="b" id="rAuto">⏯️ ఆటో</button>
+      </div>
+    </div>
+    <div id="quizBox">
+      <div class="btns" id="replayWrap"><button class="b" id="qSpeak">🔊 మళ్లీ వినండి</button></div>
+      <div class="opts" id="opts"></div>
+      <div class="fb" id="fb"></div>
+      <div class="btns"><button class="b o hidden" id="qNext">తర్వాత ▶</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="result" class="hidden">
+  <div class="card res">
+    <h2 id="resTitle">ఫలితం</h2>
+    <div class="sc" id="resScore"></div>
+    <div id="resMsg"></div>
+    <div id="resWrongH" style="margin-top:12px;font-weight:700"></div>
+    <div class="wl" id="resWrong"></div>
+    <div class="btns">
+      <button class="b o" id="againBtn">🎲 మళ్లీ (కొత్త random)</button>
+      <button class="b r" id="wrongBtn">❗ తప్పినవి మళ్లీ</button>
+      <button class="b" id="homeBtn2">🏠 హోమ్</button>
+    </div>
+  </div>
+</section>
+
+<section id="chartBox" class="hidden">
+  <div class="card">
+    <h2 id="chartTitle">అక్షర పట్టిక</h2>
+    <div id="chartBody"></div>
+    <div class="btns noprint"><button class="b" id="chartClose">🏠 వెనుకకు</button><button class="b o" id="chartPrint">🖨️ ప్రింట్</button></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand" href="https://raayeducation.in" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br>
+  <a class="app" href="https://www.raayeducation.in/app" target="_blank" rel="noopener">📱 రాయ్ ఎడ్యుకేషన్ App: www.raayeducation.in/app</a>
+</footer>
+
+<script>
+// ---------- DATA (from teacher's chart) ----------
+const VOW=[['అ','a',''],['ఆ','aa','ా'],['ఇ','i','ి'],['ఈ','ee','ీ'],['ఉ','u','ు'],['ఊ','oo','ూ'],['ఋ','ru','ృ'],['ఎ','e','ె'],['ఏ','e','ే'],['ఐ','ai','ై'],['ఒ','o','ొ'],['ఓ','o','ో'],['ఔ','ou','ౌ'],['అం','am, an','ం'],['అః','aha','ః']];
+const HAL=[['క','ka, ca','k, c'],['గ','ga','g'],['చ','cha','ch'],['జ','ja','j'],['ట','ta','T'],['డ','da','d'],['త','tha','th'],['ద','da','d'],['న','na','n'],['ప','pa','p'],['ఫ','fa','f'],['బ','ba','b'],['మ','ma','m'],['య','ya','y'],['ర','ra','r'],['ల','la','l'],['వ','va','v, w'],['శ','sha','sh'],['ష','sha','sh'],['స','sa','s'],['హ','ha','h'],['క్ష','ksha','ksh'],['ళ','La','L']];
+const GBASE=['k','g','ch','j','t','d','th','d','n','p','f','b','m','y','r','l','v','sh','sh','s','h','ksh','L'];
+const GV=VOW.map(v=>[v[2],v[0]==='అం'?'am':v[1]]);
+
+const CATS={
+ V:{n:'అచ్చులు',sh:'అ ఆ ఇ',list:VOW.map((v,i)=>({t:v[0],e:v[1],s:v[2],c:'V',i}))},
+ HP:{n:'హల్లులు (పొల్లు)',sh:'క్ గ్',list:HAL.map((h,i)=>({t:h[0]+'్',e:h[2],c:'HP',i}))},
+ HA:{n:'హల్లులు (అ తో)',sh:'క గ చ',list:HAL.map((h,i)=>({t:h[0],e:h[1],c:'HA',i}))},
+ G:{n:'గుణింతాలు',sh:'కా కి కీ',list:[]},
+ ALL:{n:'అన్నీ కలిపి',sh:'🎲',list:[]}
+};
+HAL.forEach((h,ci)=>GV.forEach((g,vi)=>CATS.G.list.push({t:h[0]+g[0],e:GBASE[ci]+g[1],c:'G',i:ci,v:vi})));
+CATS.ALL.list=[...CATS.V.list,...CATS.HP.list,...CATS.HA.list];
+
+const MODES=[
+ {k:'read',i:'📖',n:'చదివించు',h:'Random గా అక్షరం – టీచర్ ✓/✗'},
+ {k:'t2e',i:'🔤',n:'తెలుగు → English',h:'తెలుగు అక్షరానికి English ఎంచు'},
+ {k:'e2t',i:'🔁',n:'English → తెలుగు',h:'English కి తెలుగు అక్షరం ఎంచు'},
+ {k:'listen',i:'👂',n:'విని గుర్తించు',h:'శబ్దం విని అక్షరం ఎంచు'},
+ {k:'sign',i:'✍️',n:'గుణింతపు గుర్తు',h:'గుర్తు ( ా ి ీ ) చూసి అచ్చు ఎంచు'},
+ {k:'mix',i:'🎲',n:'కలగలుపు',h:'అన్ని రకాల ప్రశ్నలు random గా'}
+];
+
+// ---------- STATE ----------
+const LS='raay_te_en_akshara_v1';
+let S={cat:'V',mode:'read',from:0,to:14,count:'10'};
+try{Object.assign(S,JSON.parse(localStorage.getItem(LS)||'{}').set||{})}catch(e){}
+let markT=null,voiceOn=true,items=[],idx=0,score=0,wrong=[],answered=false,marks=[],autoT=null,qType=[];
+const $=id=>document.getElementById(id);
+
+function save(extra){try{const o=JSON.parse(localStorage.getItem(LS)||'{}');o.set=S;if(extra)o.last=extra;localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+// ---------- VOICE ----------
+let voices=[];function loadV(){try{voices=speechSynthesis.getVoices()}catch(e){}}
+try{loadV();speechSynthesis.onvoiceschanged=loadV}catch(e){}
+function say(txt,lang){if(!voiceOn)return;try{const u=new SpeechSynthesisUtterance(txt);u.lang=lang;u.rate=.8;const v=voices.find(x=>x.lang&&x.lang.replace('_','-').toLowerCase().startsWith(lang.toLowerCase()));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function stopSay(){try{speechSynthesis.cancel()}catch(e){}}
+function spellEn(e){return e.split(',')[0].trim().split('').join(' ')}
+function sayItem(it,withEn){stopSay();say(it.t.replace('్',' పొల్లు'),'te-IN');if(withEn)say(spellEn(it.e),'en-IN')}
+function sayTe(it){stopSay();say(it.t,'te-IN')}
+
+// ---------- SETUP UI ----------
+function buildCats(){
+ $('cats').innerHTML=Object.entries(CATS).map(([k,c])=>`<div class="cat ${S.cat===k?'on':''}" data-k="${k}" tabindex="0"><b>${c.sh}</b><span>${c.n}</span><small>${k==='G'?HAL.length+' × '+GV.length:c.list.length} అక్షరాలు</small></div>`).join('');
+ document.querySelectorAll('.cat').forEach(d=>d.onclick=()=>{S.cat=d.dataset.k;S.from=0;S.to=rangeList().length-1;buildCats();buildRange();save()});
+ $('sideList').innerHTML=Object.entries(CATS).map(([k,c],n)=>`<button class="b" data-k="${k}">${n+1}. ${c.n}</button>`).join('');
+ document.querySelectorAll('#sideList button').forEach(b=>b.onclick=()=>{S.cat=b.dataset.k;S.from=0;S.to=rangeList().length-1;goHome();buildCats();buildRange();closeSide()});
+}
+function rangeList(){return S.cat==='G'?HAL.map(h=>({t:h[0]})):CATS[S.cat].list}
+function buildRange(){
+ const L=rangeList();const o=L.map((x,i)=>`<option value="${i}">${i+1}. ${x.t}</option>`).join('');
+ $('from').innerHTML=o;$('to').innerHTML=o;
+ if(S.to>=L.length||S.to<0)S.to=L.length-1;if(S.from>S.to)S.from=0;
+ $('from').value=S.from;$('to').value=S.to;$('count').value=S.count;
+ $('rangeNote').textContent=S.cat==='G'?'గుణింతాలు: ఎంచుకున్న హల్లులకు అన్ని గుర్తులు ( ా ి ీ ు ూ ృ ె ే ై ొ ో ౌ ం ః ) random గా వస్తాయి.':S.cat==='ALL'?'అచ్చులు + హల్లులు (పొల్లు) + హల్లులు (అ తో) అన్నీ కలిపి.':'';
+}
+function buildModes(){
+ $('modes').innerHTML=MODES.map(m=>`<button class="mode ${S.mode===m.k?'on':''}" data-k="${m.k}"><span class="i">${m.i}</span><b>${m.n}</b><small>${m.h}</small></button>`).join('');
+ document.querySelectorAll('.mode').forEach(b=>b.onclick=()=>{S.mode=b.dataset.k;buildModes();save()});
+ $('startBtn').textContent=S.mode==='read'?'▶ చదవడం ప్రారంభించు':'▶ క్విజ్ ప్రారంభించు';
+}
+$('from').onchange=e=>{S.from=+e.target.value;if(S.from>S.to){S.to=S.from;$('to').value=S.to}save()};
+$('to').onchange=e=>{S.to=+e.target.value;if(S.to<S.from){S.from=S.to;$('from').value=S.from}save()};
+$('count').onchange=e=>{S.count=e.target.value;save()};
+
+function showLast(){let o={};try{o=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
+ $('lastRes').innerHTML=o.last?`🏅 చివరి ఫలితం: <b>${o.last.t}</b> – ${o.last.s} <small class="note">(${o.last.d})</small>`:'💡 విభాగం ఎంచుకుని, రకం ఎంచుకుని ▶ నొక్కండి. ప్రతిసారీ అక్షరాలు random గా వస్తాయి.';}
+
+// ---------- POOL ----------
+function pool(){
+ const c=CATS[S.cat];
+ if(S.cat==='ALL')return c.list.slice();
+ if(S.cat==='G')return c.list.filter(x=>x.i>=S.from&&x.i<=S.to);
+ return c.list.slice(S.from,S.to+1);
+}
+function pick(p,n){if(!n||n<=0)return shuffle(p);let out=[];while(out.length<n){out=out.concat(shuffle(p))}return out.slice(0,n)}
+
+// ---------- START ----------
+function start(list){
+ stopSay();clearInterval(autoT);autoT=null;clearTimeout(markT);
+ let p=pool();
+ if(S.mode==='sign'){const sp=CATS.V.list.filter(x=>x.s);p=S.cat==='V'?p.filter(x=>x.s):sp;if(!p.length)p=sp}
+ items=list||pick(p,+S.count);
+ qType=items.map(it=>{if(S.mode!=='mix')return S.mode;const t=['t2e','e2t','listen'];if(it.s)t.push('sign');return t[Math.floor(Math.random()*t.length)]});
+ idx=0;score=0;wrong=[];marks=new Array(items.length).fill(null);
+ hideAll();$('play').classList.remove('hidden');
+ const isRead=S.mode==='read';
+ $('readBox').classList.toggle('hidden',!isRead);$('quizBox').classList.toggle('hidden',isRead);
+ $('pTitle').textContent=CATS[S.cat].n+' • '+MODES.find(m=>m.k===S.mode).n;
+ isRead?showRead():showQ();
+}
+function hideAll(){['setup','play','result','chartBox'].forEach(i=>$(i).classList.add('hidden'))}
+function prog(){$('pCount').textContent=(idx+1)+' / '+items.length+(S.mode==='read'?'':'  •  ✓ '+score);$('pBar').style.width=((idx)/items.length*100)+'%'}
+
+// ---------- READING ----------
+function showRead(){
+ const it=items[idx];prog();
+ $('qText').textContent='ఈ అక్షరాన్ని చదవండి 👇';
+ $('qBig').className='big';$('qBig').textContent=it.t;$('reveal').innerHTML='';
+ if(voiceOn&&autoT)sayItem(it,false);
+}
+function reveal(){const it=items[idx];$('reveal').innerHTML=`${it.e}<small>${it.s?'గుర్తు: ◌'+it.s+' &nbsp; ':''}${it.c==='HP'?'(పొల్లు హల్లు)':''}</small>`;sayItem(it,true)}
+function rMove(d){idx+=d;if(idx<0)idx=0;if(idx>=items.length){finishRead();return}showRead()}
+function mark(ok){marks[idx]=ok;reveal();clearTimeout(markT);markT=setTimeout(()=>rMove(1),ok?500:1100)}
+$('rShow').onclick=reveal;$('qBig').onclick=()=>{S.mode==='read'?reveal():(qType[idx]==='listen'&&sayTe(items[idx]))};
+$('rSpeak').onclick=()=>sayItem(items[idx],true);
+$('rPrev').onclick=()=>rMove(-1);$('rNext').onclick=()=>rMove(1);
+$('rOk').onclick=()=>mark(true);$('rNo').onclick=()=>mark(false);
+$('rAuto').onclick=()=>{if(autoT){clearInterval(autoT);autoT=null;$('rAuto').textContent='⏯️ ఆటో';return}
+ $('rAuto').textContent='⏸️ ఆపు';let ph=0;sayItem(items[idx],false);
+ autoT=setInterval(()=>{if(ph===0){reveal();ph=1}else{ph=0;if(idx>=items.length-1){clearInterval(autoT);autoT=null;$('rAuto').textContent='⏯️ ఆటో';finishRead();return}idx++;showRead();if(voiceOn)sayItem(items[idx],false)}},2500)};
+function finishRead(){
+ const ok=marks.filter(m=>m===true).length,no=marks.filter(m=>m===false).length;
+ wrong=items.filter((_,i)=>marks[i]===false);
+ result(`✓ ${ok}  ✗ ${no}`,`${items.length} అక్షరాలు చదివారు. ${no?'✗ గుర్తించినవి మళ్లీ సాధన చేయండి.':'శభాష్! 👏'}`,'చదవడం');
+}
+
+// ---------- QUIZ ----------
+function distractors(it,type){
+ const key=type==='t2e'?'e':'t';
+ let src=it.c==='G'?CATS.G.list:CATS[it.c].list;
+ if(type==='sign')src=CATS.V.list.filter(x=>x.s);
+ let cand=src.filter(x=>x[key]!==it[key]&&x.e!==it.e);
+ if(it.c==='G'){const same=shuffle(cand.filter(x=>x.i===it.i)),other=shuffle(cand.filter(x=>x.v===it.v));cand=same.slice(0,2).concat(other).concat(shuffle(cand))}
+ else cand=shuffle(cand);
+ const out=[],seen=new Set([it[key]]);
+ for(const c of cand){if(!seen.has(c[key])){seen.add(c[key]);out.push(c)}if(out.length===3)break}
+ return out;
+}
+function showQ(){
+ answered=false;const it=items[idx],type=qType[idx];prog();
+ $('fb').textContent='';$('qNext').classList.add('hidden');$('replayWrap').classList.toggle('hidden',type!=='listen');
+ const big=$('qBig');big.className='big';
+ if(type==='t2e'){$('qText').textContent='ఈ అక్షరానికి English అక్షరం ఏది?';big.textContent=it.t}
+ else if(type==='e2t'){$('qText').textContent='ఈ English కి తెలుగు అక్షరం ఏది?';big.className='big en';big.textContent=it.e}
+ else if(type==='listen'){$('qText').textContent='విని సరైన అక్షరం ఎంచుకోండి 👂';big.textContent='🔊';setTimeout(()=>sayTe(it),250)}
+ else if(type==='sign'){$('qText').textContent='ఈ గుణింతపు గుర్తు ఏ అచ్చుది?';big.textContent='◌'+it.s}
+ const key=type==='t2e'?'e':'t';
+ const opts=shuffle([it,...distractors(it,type)]);
+ $('opts').innerHTML=opts.map((o,n)=>`<button class="opt" data-ok="${o===it?1:0}" style="${key==='e'?"font-family:'Baloo Tamma 2'":''}"><span class="n">${n+1}</span>${o[key]}</button>`).join('');
+ document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(b));
+ if(type==='t2e'&&voiceOn)sayTe(it);
+}
+function answer(b){
+ if(answered)return;answered=true;const it=items[idx];
+ document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.ok==='1')x.classList.add('ok')});
+ if(b.dataset.ok==='1'){score++;$('fb').innerHTML='✅ శభాష్! సరైన జవాబు';$('fb').style.color='var(--gr)'}
+ else{b.classList.add('no');wrong.push(it);$('fb').innerHTML=`❌ సరైనది: <b>${it.t}</b> = <b>${it.e}</b>${it.s?' (◌'+it.s+')':''}`;$('fb').style.color='var(--rd)'}
+ sayItem(it,true);prog();
+ $('qNext').classList.remove('hidden');$('qNext').textContent=idx<items.length-1?'తర్వాత ▶':'ఫలితం చూడు 🏁';$('qNext').focus();
+}
+$('qNext').onclick=()=>{idx++;if(idx>=items.length)finishQuiz();else showQ()};
+$('qSpeak').onclick=()=>sayTe(items[idx]);
+function finishQuiz(){
+ const pc=Math.round(score/items.length*100);
+ result(`${score} / ${items.length}`,pc>=90?'🌟 అద్భుతం!':pc>=70?'👍 బాగుంది! ఇంకా సాధన చేయండి.':pc>=40?'🙂 పర్వాలేదు, మళ్లీ ప్రయత్నించండి.':'💪 మళ్లీ చదవడం మోడ్‌లో సాధన చేయండి.','క్విజ్');
+}
+function result(sc,msg,kind){
+ stopSay();hideAll();$('result').classList.remove('hidden');$('pBar').style.width='100%';
+ $('resTitle').textContent=CATS[S.cat].n+' – '+kind+' ఫలితం';$('resScore').textContent=sc;$('resMsg').textContent=msg;
+ $('resWrongH').textContent=wrong.length?'❗ మళ్లీ సాధన చేయాల్సినవి:':'';
+ $('resWrong').innerHTML=wrong.map(w=>`<div>${w.t} = <b>${w.e}</b></div>`).join('');
+ $('wrongBtn').classList.toggle('hidden',!wrong.length);
+ save({t:CATS[S.cat].n+' • '+MODES.find(m=>m.k===S.mode).n,s:sc,d:new Date().toLocaleString('te-IN')});
+}
+$('againBtn').onclick=()=>start();
+$('wrongBtn').onclick=()=>start(shuffle(wrong));
+
+// ---------- CHART ----------
+function showChart(){
+ hideAll();$('chartBox').classList.remove('hidden');closeSide();
+ let h='';
+ if(S.cat==='G'){
+  $('chartTitle').textContent='గుణింతాల పట్టిక';
+  h='<div class="gt"><table><tr><th></th>'+GV.map(g=>`<th>◌${g[0]}</th>`).join('')+'</tr>'+HAL.map((hh,ci)=>'<tr><th>'+hh[0]+'</th>'+GV.map((g,vi)=>{const it=CATS.G.list[ci*GV.length+vi];return `<td data-t="${it.t}" data-e="${it.e}">${it.t}<small>${it.e}</small></td>`}).join('')+'</tr>').join('')+'</table></div>';
+ }else{
+  const secs=S.cat==='ALL'?['V','HP','HA']:[S.cat];
+  $('chartTitle').textContent='అక్షర పట్టిక – '+CATS[S.cat].n;
+  h=secs.map(k=>`<h3 style="color:var(--pu)">${CATS[k].n}</h3><div class="chart">`+CATS[k].list.map(it=>`<div data-t="${it.t}" data-e="${it.e}"><b>${it.t}</b><span>${it.e}</span>${it.s?'<small class="note"> ◌'+it.s+'</small>':''}</div>`).join('')+'</div>').join('');
+ }
+ $('chartBody').innerHTML=h;
+ $('chartBody').querySelectorAll('[data-t]').forEach(d=>d.onclick=()=>sayItem({t:d.dataset.t,e:d.dataset.e},true));
+}
+$('chartBtn2').onclick=showChart;$('chartClose').onclick=goHome;
+$('printBtn').onclick=()=>{showChart();setTimeout(()=>window.print(),300)};$('chartPrint').onclick=()=>window.print();
+
+// ---------- NAV ----------
+function goHome(){stopSay();clearTimeout(markT);clearInterval(autoT);autoT=null;$('rAuto').textContent='⏯️ ఆటో';hideAll();$('setup').classList.remove('hidden');showLast()}
+function openSide(){$('side').classList.add('open');$('shade').classList.remove('hidden')}
+function closeSide(){$('side').classList.remove('open');$('shade').classList.add('hidden')}
+$('menuBtn').onclick=()=>$('side').classList.contains('open')?closeSide():openSide();
+$('shade').onclick=closeSide;$('homeBtn').onclick=goHome;$('homeBtn2').onclick=goHome;
+$('voiceBtn').onclick=()=>{voiceOn=!voiceOn;$('voiceBtn').classList.toggle('off',!voiceOn);$('voiceBtn').textContent=voiceOn?'🔊':'🔇';if(!voiceOn)stopSay()};
+$('startBtn').onclick=()=>start();
+
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&window.parent===window){$('side').classList.contains('open')?closeSide():openSide();return}
+ if($('play').classList.contains('hidden'))return;
+ if(S.mode==='read'){
+  if(e.key==='ArrowRight')rMove(1);else if(e.key==='ArrowLeft')rMove(-1);
+  else if(e.key==='Enter'){e.preventDefault();reveal()}
+ }else{
+  const n=parseInt(e.key);if(n>=1&&n<=4&&!answered){const b=document.querySelectorAll('.opt')[n-1];if(b)answer(b)}
+  else if((e.key==='Enter'||e.key==='ArrowRight')&&answered){e.preventDefault();$('qNext').click()}
+ }
+});
+
+// యాప్ బ్యాక్ బటన్: మెనూ → లోపలి పేజీ → హోమ్ → false (యాప్‌కు వెనక్కి)
+window.rvBack=function(){if($('side').classList.contains('open')){closeSide();return true}
+ if($('setup').classList.contains('hidden')){goHome();return true}return false};
+buildCats();buildRange();buildModes();showLast();
+</script>
+</body>
+</html>
