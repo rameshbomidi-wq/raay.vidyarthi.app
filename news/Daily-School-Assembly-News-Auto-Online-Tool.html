@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>నేటి ముఖ్య వార్తలు – ప్రార్థనా సమావేశం | రాయ్ ఎడ్యుకేషన్</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6ZG763KFGF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-6ZG763KFGF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&family=Baloo+Tamma+2:wght@600;800&family=Tiro+Telugu&display=swap" rel="stylesheet">
+<style>
+:root{--pur:#5b2a86;--org:#ff7a00;--yel:#f6c31b;--grn:#1f9d55;--bg:#fff8e6;--ink:#1d1b2e}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans Telugu',sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--pur);color:#fff;padding:10px 12px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px #0003}
+header h1{font-family:'Baloo Tamma 2',sans-serif;font-size:1.15rem;margin:0;flex:1;line-height:1.2}
+header small{display:block;font-family:'Noto Sans Telugu';font-size:.72rem;opacity:.85;font-weight:400}
+.hb{background:#ffffff22;border:0;color:#fff;font-size:1.2rem;min-width:44px;height:44px;border-radius:12px;cursor:pointer}
+.hb.on{background:var(--org)}
+#side{position:fixed;top:0;left:0;bottom:0;width:280px;max-width:85%;background:#fff;z-index:30;transform:translateX(-105%);transition:.25s;box-shadow:4px 0 16px #0003;overflow:auto;padding:12px}
+#side.open{transform:none}
+#side h3{font-family:'Baloo Tamma 2';color:var(--pur);margin:6px 0 10px}
+.dl{display:block;width:100%;text-align:left;border:0;background:#f4eefa;margin:4px 0;padding:10px;border-radius:10px;font:inherit;cursor:pointer;min-height:44px}
+.dl.cur{background:var(--pur);color:#fff}
+#shade{position:fixed;inset:0;background:#0006;z-index:25;display:none}
+#shade.on{display:block}
+main{max-width:900px;margin:auto;padding:12px}
+.title{background:linear-gradient(135deg,var(--yel),#ffd95a);border-radius:18px;padding:14px;text-align:center;margin-bottom:12px;box-shadow:0 2px 10px #0002}
+.title h2{font-family:'Baloo Tamma 2';margin:0;font-size:1.6rem;color:var(--pur)}
+.title .dt{font-size:1rem;font-weight:600}
+.title .sc{font-size:.85rem;margin-top:2px}
+.tabs{display:flex;gap:8px;margin-bottom:10px}
+.tab{flex:1;border:2px solid var(--pur);background:#fff;color:var(--pur);border-radius:14px;padding:10px;font:inherit;font-weight:700;cursor:pointer;min-height:48px}
+.tab.on{background:var(--pur);color:#fff}
+.item{display:flex;gap:10px;background:#fff;border-radius:14px;padding:12px;margin-bottom:8px;box-shadow:0 1px 6px #0001;border-left:6px solid var(--org);cursor:pointer;align-items:flex-start;transition:.15s}
+.item.act{outline:3px solid var(--org);background:#fff3e0;transform:scale(1.01)}
+.item .n{font-family:'Baloo Tamma 2';background:var(--pur);color:#fff;min-width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.05rem}
+.item .t{flex:1;font-size:1.08rem;line-height:1.7}
+.item.en .t{font-family:system-ui,sans-serif}
+.item .sp{border:0;background:#eee;border-radius:10px;min-width:44px;height:44px;font-size:1.2rem;cursor:pointer}
+.empty{text-align:center;padding:30px;color:#777}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:14px;padding:10px;margin-bottom:10px;box-shadow:0 1px 6px #0001}
+.btn{border:0;border-radius:12px;padding:10px 14px;font:inherit;font-size:.92rem;cursor:pointer;min-height:44px;font-weight:600}
+.b1{background:var(--pur);color:#fff}.b2{background:#eee}.b3{background:var(--org);color:#fff}.b4{background:var(--grn);color:#fff}
+select{font:inherit;padding:8px;border-radius:10px;border:2px solid #ddd;min-height:44px}
+#ed{display:none}
+#ed.on{display:block}
+.card{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 2px 10px #0001}
+.card h3{font-family:'Baloo Tamma 2';color:var(--pur);margin:0 0 8px}
+.card label{font-size:.88rem;font-weight:600;display:block;margin:8px 0 4px}
+textarea,input[type=date]{width:100%;font:inherit;font-size:1rem;padding:10px;border:2px solid #ddd;border-radius:12px}
+textarea{min-height:200px;line-height:1.6}
+.hint{font-size:.78rem;color:#666;margin-top:4px}
+/* presentation */
+#pres{position:fixed;inset:0;background:linear-gradient(135deg,#2a1146,#5b2a86);color:#fff;z-index:40;display:none;flex-direction:column;align-items:center;justify-content:center;padding:30px;text-align:center}
+#pres.on{display:flex}
+#pres .pk{font-family:'Baloo Tamma 2';color:var(--yel);font-size:clamp(1rem,3vw,1.8rem)}
+#pres .pn{font-family:'Baloo Tamma 2';font-size:clamp(3rem,10vw,7rem);color:var(--yel);line-height:1}
+#pres .pt{font-size:clamp(1.4rem,4.5vw,3.2rem);line-height:1.6;max-width:1100px;margin:16px 0 26px}
+#pres .pc{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+#pres .pc button{background:#ffffff22;color:#fff;border:0;border-radius:14px;min-width:56px;height:56px;font-size:1.4rem;cursor:pointer;padding:0 16px}
+#prog{position:absolute;top:0;left:0;height:6px;background:var(--org);transition:width .3s}
+footer{text-align:center;padding:20px 10px 30px}
+footer a.brand{font-family:'Baloo Tamma 2';font-size:1.3rem;color:var(--pur);text-decoration:none;font-weight:800}
+footer a.app{display:inline-block;margin-top:8px;background:var(--org);color:#fff;padding:8px 16px;border-radius:30px;text-decoration:none;font-size:.9rem}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 18px;border-radius:30px;display:none;z-index:50}
+.print-only{display:none}
+.src{display:block;font-size:.72rem;color:#888;margin-top:2px;font-family:system-ui}
+#net{font-size:.8rem;padding:8px 12px;border-radius:12px;margin-bottom:10px;background:#e8f6ee;color:#14532d;display:none}
+#net.err{background:#fdecec;color:#7f1d1d}
+#net.on{display:block}
+.spin{display:inline-block;animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+@media print{
+ header,#side,#shade,.bar,.tabs,#ed,#pres,.item .sp,footer a.app,#toast{display:none!important}
+ body{background:#fff}.print-only{display:block}
+ #list{display:none}
+ .title{box-shadow:none;border:2px solid #333;background:#fff}
+ .item{box-shadow:none;border:1px solid #999;border-left:5px solid #333;break-inside:avoid;padding:8px}
+ h4{font-family:'Baloo Tamma 2';margin:14px 0 6px}
+ @page{size:A4;margin:14mm}
+}
+</style>
+</head>
+<body>
+<header>
+  <button class="hb" id="mb" title="తేదీలు (Esc)">☰</button>
+  <h1>📰 నేటి ముఖ్య వార్తలు<small>ప్రార్థనా సమావేశం కోసం • పిల్లల వార్తలు</small></h1>
+  <button class="hb" id="av" title="ఆటో వాయిస్">🔊</button>
+  <button class="hb" id="pb" title="ప్రెజెంటేషన్ / TV">📺</button>
+</header>
+<div id="shade"></div>
+<aside id="side">
+  <h3>📅 వార్తల తేదీలు</h3>
+  <div id="dates"></div>
+  <button class="btn b3" style="width:100%;margin-top:10px" id="newDay">➕ కొత్త రోజు వార్తలు</button>
+  <button class="btn b2" style="width:100%;margin-top:8px" id="exp">⬇ బ్యాకప్ (JSON)</button>
+  <label class="btn b2" style="width:100%;margin-top:8px;display:block;text-align:center">⬆ బ్యాకప్ తెరువు<input type="file" id="imp" accept=".json" hidden></label>
+</aside>
+
+<main>
+  <div class="title">
+    <h2>📰 నేటి ముఖ్య వార్తలు</h2>
+    <div class="dt" id="dt"></div>
+    <div class="sc" id="sch"></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab on" data-l="te">తెలుగు వార్తలు <span id="cte"></span></button>
+    <button class="tab" data-l="en">English News <span id="cen"></span></button>
+  </div>
+
+  <div id="net"></div>
+  <div class="bar">
+    <button class="btn b3" id="fetchBtn">🔄 ఆన్‌లైన్ తాజా వార్తలు</button>
+    <button class="btn b4" id="playAll">▶ అన్నీ చదువు</button>
+    <button class="btn b2" id="stop">⏹ ఆపు</button>
+    <select id="gap" title="వార్తల మధ్య విరామం"><option value="1">విరామం 1 సె</option><option value="2" selected>విరామం 2 సె</option><option value="4">విరామం 4 సె</option></select>
+    <button class="btn b1" id="editBtn">✏️ సవరించు</button>
+    <button class="btn b2" id="copy">📋 కాపీ (WhatsApp)</button>
+    <button class="btn b2" onclick="window.print()">🖨️ ప్రింట్</button>
+  </div>
+
+  <div id="list"></div>
+  <div class="print-only" id="plist"></div>
+
+  <section id="ed" class="card">
+    <h3>✏️ వార్తలు చేర్చండి / మార్చండి</h3>
+    <label>తేదీ</label><input type="date" id="eDate">
+    <label>తెలుగు వార్తలు (ఒక్కో లైన్‌కి ఒక వార్త – 10 వార్తలు)</label>
+    <textarea id="eTe" placeholder="1. మొదటి వార్త&#10;2. రెండో వార్త"></textarea>
+    <label>English News (one news per line – 5 points)</label>
+    <textarea id="eEn" style="min-height:130px;font-family:system-ui" placeholder="1. First news&#10;2. Second news"></textarea>
+    <div class="hint">వరుస సంఖ్యలు (1. 2.) పెట్టినా పెట్టకపోయినా సరే – టూల్ తానే నంబర్లు వేస్తుంది. Claude ఇచ్చిన వార్తలను నేరుగా కాపీ చేసి ఇక్కడ పేస్ట్ చేయండి.</div>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+      <button class="btn b4" id="saveBtn">💾 సేవ్ చేయి</button>
+      <button class="btn b2" id="cancelBtn">రద్దు</button>
+      <button class="btn b2" id="delBtn" style="margin-left:auto;color:#c00">🗑 ఈ రోజు తొలగించు</button>
+    </div>
+  </section>
+</main>
+
+<div id="pres">
+  <div id="prog"></div>
+  <div class="pk" id="pk"></div>
+  <div class="pn" id="pn"></div>
+  <div class="pt" id="pt"></div>
+  <div class="pc">
+    <button id="pPrev" title="వెనుకకు">◀</button>
+    <button id="pSpk" title="చదువు">🔊</button>
+    <button id="pAuto" title="ఆటో ప్లే">▶</button>
+    <button id="pNext" title="ముందుకు">▶▶</button>
+    <button id="pClose" title="మూసివేయి">✖</button>
+  </div>
+</div>
+
+<footer>
+  <a class="brand" href="https://raayeducation.in" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br>
+  <a class="app" href="https://www.raayeducation.in/app" target="_blank" rel="noopener">📱 రాయ్ ఎడ్యుకేషన్ App: www.raayeducation.in/app</a>
+</footer>
+<div id="toast"></div>
+
+<script>
+const SEED={"2026-12-22":{te:[
+"ఆర్థిక మంత్రి నిర్మలా సీతారామన్ పార్లమెంట్‌లో కేంద్ర GST సవరణ బిల్లు–2026ను ప్రవేశపెట్టారు.",
+"మన దేశం దాదాపు 8% వేగంతో అభివృద్ధి చెందుతోందని ప్రధాని మోదీ చెప్పారు.",
+"అండర్–19 మహిళల T20 ఆసియా కప్ ఫైనల్‌లో భారత జట్టు శ్రీలంకను 65 పరుగుల తేడాతో ఓడించి కప్ గెలుచుకుంది.",
+"రెండో వన్డేలో భారత్ దక్షిణాఫ్రికాపై గెలిచి, మూడు మ్యాచ్‌ల సిరీస్‌ను 2–0తో సొంతం చేసుకుంది.",
+"ఆసియా యూత్ ఆర్చరీ (విలువిద్య) పోటీల్లో మన క్రీడాకారులు మరో 5 బంగారు పతకాలు గెలిచారు. మొత్తం పతకాలు 14.",
+"భారత తీర రక్షక దళం (కోస్ట్ గార్డ్) \"ICGS అపరాజిత్\" అనే వేగవంతమైన గస్తీ నౌకను సేవలోకి తీసుకుంది.",
+"కేంద్ర ఆయుష్ శాఖ ప్రతి సంవత్సరం డిసెంబర్ 21ని \"సిద్ధ దినోత్సవం\"గా ప్రకటించింది.",
+"తిరుమలలో వైకుంఠ ద్వాదశి చక్రస్నానం ఘనంగా జరిగింది. డిసెంబర్ 20న 79,070 మంది భక్తులు దర్శనం చేసుకున్నారు.",
+"2047 నాటికి \"స్వర్ణాంధ్రప్రదేశ్\" లక్ష్యానికి యువత, టెక్నాలజీ కీలకమని ముఖ్యమంత్రి చంద్రబాబు నాయుడు చెప్పారు.",
+"సోమాలియా దేశానికి భారత్ 12,000 ఆరోగ్య పరీక్షా కిట్లను అందజేసింది."],
+en:[
+"India won the Under-19 Women's T20 Asia Cup, beating Sri Lanka by 65 runs in the final.",
+"India beat South Africa in the second ODI and won the three-match series 2–0.",
+"Young Indian archers won five more gold medals at the Asian Youth Archery Championships. India now has 14 medals.",
+"The Indian Coast Guard has started using a new fast patrol ship, ICGS Aparajit.",
+"The Ministry of Ayush has declared 21 December as Siddha Day, to be observed every year."],manual:true}};
+
+const QS=new URLSearchParams(location.search);
+const SCH=QS.has("s")?QS.get("s"):"జి.ప.ఉ.పా. టి.వి. పల్లి, గూడూరు మండలం, SPSR నెల్లూరు జిల్లా";
+const KEY="raayAssemblyNews";const $=id=>document.getElementById(id);
+let db={};try{db=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+for(const k in SEED)if(!db[k])db[k]=SEED[k];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){toast("సేవ్ కాలేదు")}};
+save();
+let cur=today(),lang="te",act=-1,auto=false,playing=false,presOn=false,pAuto=false;
+if(!db[cur]){const ks=Object.keys(db).sort();cur=ks[ks.length-1]||cur}
+try{auto=localStorage.getItem(KEY+"_av")==="1"}catch(e){}
+$("av").classList.toggle("on",auto);
+
+function today(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+const DAYS=["ఆదివారం","సోమవారం","మంగళవారం","బుధవారం","గురువారం","శుక్రవారం","శనివారం"];
+const MON=["జనవరి","ఫిబ్రవరి","మార్చి","ఏప్రిల్","మే","జూన్","జూలై","ఆగస్టు","సెప్టెంబర్","అక్టోబర్","నవంబర్","డిసెంబర్"];
+function fmt(k){const [y,m,d]=k.split("-").map(Number);const dt=new Date(y,m-1,d);return `${d} ${MON[m-1]} ${y} (${DAYS[dt.getDay()]})`}
+function items(){return (db[cur]&&db[cur][lang])||[]}
+function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display="none",1800)}
+
+function render(){
+  $("dt").textContent=fmt(cur);$("sch").textContent=SCH;$("sch").style.display=SCH?"":"none";
+  const d=db[cur]||{te:[],en:[]};
+  $("cte").textContent=`(${(d.te||[]).length})`;$("cen").textContent=`(${(d.en||[]).length})`;
+  document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.dataset.l===lang));
+  const L=$("list");L.innerHTML="";
+  const it=items();
+  if(!it.length)L.innerHTML=`<div class="empty">ఈ రోజుకి వార్తలు లేవు.<br>✏️ "సవరించు" నొక్కి చేర్చండి.</div>`;
+  it.forEach((t,i)=>{const e=document.createElement("div");e.className="item"+(lang==="en"?" en":"")+(i===act?" act":"");
+    e.innerHTML=`<div class="n">${i+1}</div><div class="t"></div><button class="sp" title="వినండి">🔊</button>`;
+    e.querySelector(".t").textContent=t;
+    const sr=(db[cur].src||{})[lang];if(sr&&sr[i]){const s=document.createElement("span");s.className="src";s.textContent="ఆధారం: "+sr[i];e.querySelector(".t").appendChild(s)}
+    e.onclick=ev=>{act=i;render();if(ev.target.classList.contains("sp")||auto)speak(t,lang)};
+    L.appendChild(e)});
+  // print view: both languages
+  const P=$("plist");P.innerHTML="";
+  [["te","తెలుగు వార్తలు"],["en","English News"]].forEach(([l,h])=>{
+    const arr=d[l]||[];if(!arr.length)return;const hh=document.createElement("h4");hh.textContent=h;P.appendChild(hh);
+    arr.forEach((t,i)=>{const e=document.createElement("div");e.className="item";e.innerHTML=`<div class="n">${i+1}</div><div class="t"></div>`;e.querySelector(".t").textContent=t;P.appendChild(e)})});
+  // dates
+  const D=$("dates");D.innerHTML="";
+  Object.keys(db).sort().reverse().forEach(k=>{const b=document.createElement("button");b.className="dl"+(k===cur?" cur":"");b.textContent="📰 "+fmt(k);b.onclick=()=>{cur=k;act=-1;closeSide();render()};D.appendChild(b)});
+}
+
+/* voice */
+let voices=[];function loadV(){try{voices=speechSynthesis.getVoices()}catch(e){}}
+if("speechSynthesis" in window){loadV();speechSynthesis.onvoiceschanged=loadV}
+function speak(t,l,done){
+  if(!("speechSynthesis" in window)){toast("ఈ బ్రౌజర్‌లో వాయిస్ లేదు");done&&done();return}
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=l==="en"?"en-IN":"te-IN";u.rate=l==="en"?0.9:0.95;
+  const v=voices.find(v=>v.lang&&v.lang.replace("_","-").startsWith(l==="en"?"en-IN":"te"))||(l==="en"&&voices.find(v=>v.lang&&v.lang.startsWith("en")));
+  if(v)u.voice=v;else if(l==="te"&&voices.length)toast("తెలుగు వాయిస్ లేకపోవచ్చు – Google TTS ఇన్‌స్టాల్ చేయండి");
+  let fin=false;const f=()=>{if(!fin){fin=true;done&&done()}};u.onend=f;u.onerror=f;
+  speechSynthesis.speak(u);
+}
+function stopAll(){playing=false;pAuto=false;$("pAuto").textContent="▶";try{speechSynthesis.cancel()}catch(e){}}
+function playFrom(i){
+  const it=items();if(i>=it.length){playing=false;toast("అన్ని వార్తలు పూర్తయ్యాయి ✔");return}
+  act=i;render();const el=$("list").children[i];el&&el.scrollIntoView({behavior:"smooth",block:"center"});
+  speak(it[i],lang,()=>{if(playing)setTimeout(()=>playing&&playFrom(i+1),$("gap").value*1000)});
+}
+$("playAll").onclick=()=>{stopAll();playing=true;playFrom(0)};
+$("stop").onclick=stopAll;
+$("av").onclick=()=>{auto=!auto;$("av").classList.toggle("on",auto);try{localStorage.setItem(KEY+"_av",auto?"1":"0")}catch(e){};toast(auto?"ఆటో వాయిస్ ఆన్":"ఆటో వాయిస్ ఆఫ్")};
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{stopAll();lang=t.dataset.l;act=-1;render()});
+
+/* side menu */
+const openSide=()=>{$("side").classList.add("open");$("shade").classList.add("on")};
+const closeSide=()=>{$("side").classList.remove("open");$("shade").classList.remove("on")};
+$("mb").onclick=()=>$("side").classList.contains("open")?closeSide():openSide();$("shade").onclick=closeSide;
+
+/* editor */
+const clean=s=>s.split("\n").map(l=>l.replace(/^\s*(\d+|[౦-౯]+)\s*[\.\)\-:]\s*/,"").replace(/^\s*[•\-\*]\s*/,"").trim()).filter(Boolean);
+function openEd(k){const d=db[k]||{te:[],en:[]};$("eDate").value=k;$("eTe").value=(d.te||[]).map((t,i)=>`${i+1}. ${t}`).join("\n");$("eEn").value=(d.en||[]).map((t,i)=>`${i+1}. ${t}`).join("\n");$("ed").classList.add("on");$("ed").scrollIntoView({behavior:"smooth"})}
+$("editBtn").onclick=()=>openEd(cur);
+$("newDay").onclick=()=>{closeSide();const k=today();if(db[k]){cur=k;render();openEd(k)}else{$("eDate").value=k;$("eTe").value="";$("eEn").value="";$("ed").classList.add("on");$("ed").scrollIntoView({behavior:"smooth"})}};
+$("cancelBtn").onclick=()=>$("ed").classList.remove("on");
+$("saveBtn").onclick=()=>{const k=$("eDate").value;if(!k)return toast("తేదీ ఎంచుకోండి");
+  const te=clean($("eTe").value),en=clean($("eEn").value);if(!te.length&&!en.length)return toast("కనీసం ఒక వార్త రాయండి");
+  db[k]={te,en,manual:true};save();cur=k;act=-1;$("ed").classList.remove("on");render();toast(`సేవ్ అయింది ✔ (తెలుగు ${te.length}, English ${en.length})`)};
+$("delBtn").onclick=()=>{const k=$("eDate").value;if(!db[k])return;if(!confirm(fmt(k)+" వార్తలు తొలగించాలా?"))return;delete db[k];save();const ks=Object.keys(db).sort();cur=ks[ks.length-1]||today();$("ed").classList.remove("on");render();toast("తొలగించబడింది")};
+
+/* copy for WhatsApp */
+$("copy").onclick=()=>{const d=db[cur]||{};let s=`*📰 నేటి ముఖ్య వార్తలు*\n${fmt(cur)}\n${SCH?SCH+"\n":""}\n*తెలుగు వార్తలు*\n`+(d.te||[]).map((t,i)=>`${i+1}. ${t}`).join("\n")+`\n\n*English News*\n`+(d.en||[]).map((t,i)=>`${i+1}. ${t}`).join("\n")+`\n\n– రాయ్ ఎడ్యుకేషన్\nwww.raayeducation.in/app`;
+  (navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(()=>toast("కాపీ అయింది – WhatsApp లో పేస్ట్ చేయండి"),()=>{const ta=document.createElement("textarea");ta.value=s;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("కాపీ అయింది")}catch(e){toast("కాపీ కాలేదు")}ta.remove()})};
+
+/* backup */
+$("exp").onclick=()=>{const b=new Blob([JSON.stringify(db,null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="Assembly-News-Backup-"+today()+".json";a.click()};
+$("imp").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);Object.assign(db,o);save();render();toast("బ్యాకప్ చేర్చబడింది ✔")}catch(err){toast("ఫైల్ సరిగా లేదు")}};r.readAsText(f)};
+
+/* presentation / TV */
+function presShow(){const it=items();if(!it.length)return;if(act<0)act=0;if(act>=it.length)act=it.length-1;
+  $("pk").textContent=(lang==="te"?"📰 నేటి ముఖ్య వార్తలు":"📰 Today's News")+" • "+fmt(cur);
+  $("pn").textContent=act+1;$("pt").textContent=it[act];$("pt").style.fontFamily=lang==="en"?"system-ui,sans-serif":"'Noto Sans Telugu'";
+  $("prog").style.width=((act+1)/it.length*100)+"%";render();
+  if(auto||pAuto)speak(it[act],lang,()=>{if(pAuto&&presOn){if(act<items().length-1)setTimeout(()=>{if(pAuto&&presOn){act++;presShow()}},$("gap").value*1000);else{pAuto=false;$("pAuto").textContent="▶"}}})}
+function presOpen(){presOn=true;$("pres").classList.add("on");try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}presShow()}
+function presClose(){presOn=false;stopAll();$("pres").classList.remove("on");try{document.fullscreenElement&&document.exitFullscreen()}catch(e){}}
+const pNext=()=>{if(act<items().length-1){act++;presShow()}else if(lang==="te"&&(db[cur].en||[]).length){lang="en";act=0;presShow()}};
+const pPrev=()=>{if(act>0){act--;presShow()}else if(lang==="en"&&(db[cur].te||[]).length){lang="te";act=db[cur].te.length-1;presShow()}};
+$("pb").onclick=presOpen;$("pClose").onclick=presClose;$("pNext").onclick=()=>{stopAll();pNext()};$("pPrev").onclick=()=>{stopAll();pPrev()};
+$("pSpk").onclick=()=>speak(items()[act],lang);
+$("pAuto").onclick=()=>{if(pAuto){stopAll()}else{pAuto=true;$("pAuto").textContent="⏸";presShow()}};
+
+/* keyboard / TV remote */
+document.addEventListener("keydown",e=>{
+  if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;
+  const it=items();
+  if(presOn){if(e.key==="ArrowRight"||e.key==="ArrowDown"){stopAll();pNext();e.preventDefault()}
+    else if(e.key==="ArrowLeft"||e.key==="ArrowUp"){stopAll();pPrev();e.preventDefault()}
+    else if(e.key==="Enter"||e.key===" "){speak(it[act],lang);e.preventDefault()}
+    else if(e.key==="Escape"||e.key==="Backspace"){presClose();e.preventDefault()}return}
+  if(e.key==="ArrowDown"||e.key==="ArrowRight"){act=Math.min(act+1,it.length-1);render();scrollAct();e.preventDefault()}
+  else if(e.key==="ArrowUp"||e.key==="ArrowLeft"){act=Math.max(act-1,0);render();scrollAct();e.preventDefault()}
+  else if(e.key==="Enter"&&act>=0){speak(it[act],lang);e.preventDefault()}
+  else if(e.key==="Escape"||e.key==="Backspace"){$("side").classList.contains("open")?closeSide():openSide();e.preventDefault()}
+  else if(e.key==="p"||e.key==="P"){presOpen()}
+  else if(/^[0-9]$/.test(e.key)){const n=e.key==="0"?9:+e.key-1;if(n<it.length){act=n;render();scrollAct();speak(it[n],lang)}}
+});
+function scrollAct(){const el=$("list").children[act];el&&el.scrollIntoView({behavior:"smooth",block:"center"})}
+
+/* ---------- ONLINE AUTO NEWS ---------- */
+const FEEDS={
+ te:[["https://news.google.com/rss?hl=te&gl=IN&ceid=IN:te",6],
+     ["https://news.google.com/rss/headlines/section/topic/SPORTS?hl=te&gl=IN&ceid=IN:te",2],
+     ["https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=te&gl=IN&ceid=IN:te",2]],
+ en:[["https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",2],
+     ["https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en",2],
+     ["https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en",1]]};
+const NEED={te:10,en:5};
+// పిల్లలకు తగని వార్తలు తీసివేయడానికి
+const BAD_TE=["మృత","హత్య","ప్రమాద","అత్యాచార","ఆత్మహత్య","దాడి","అరెస్ట","చంప","మరణ","గాయ","దారుణ","కేసు","పోలీస","కాల్పు","ఉగ్ర","బాంబు","నేర","చోరీ","దొంగ","మోసం","విషాద","లైంగిక","వేధింప","శవ","మృతదేహ","యుద్ధ","కిడ్నాప","రేప్","హతం","బలి","డ్రగ్స","మద్యం","విడాకు","అశ్లీల","తిట్ట","బూతు","ఎన్‌కౌంటర","జైలు","హీరోయిన్","గ్లామర","హాట్"];
+const BAD_EN=["kill","dead","death","dies","died","murder","rape","suicide","attack","arrest","accident","crash","shot","shoot","bomb","terror","police","crime","assault","fraud","scam","injur","war ","missile","drug","sex","abuse","victim","body found","stab","jail","lynch","blast","molest","gang","porn","liquor","divorce","hot ","bikini"];
+const isBad=(t,l)=>{const s=t.toLowerCase();return (l==="te"?BAD_TE:BAD_EN).some(w=>s.includes(w.toLowerCase()))||(l==="te"&&BAD_EN.some(w=>s.includes(w)))};
+const PROX=[
+ u=>"https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent(u),
+ u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u),
+ u=>"https://corsproxy.io/?url="+encodeURIComponent(u),
+ u=>"https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(u)];
+function tmo(ms){const c=new AbortController();setTimeout(()=>c.abort(),ms);return c.signal}
+async function getFeed(u){
+  for(const px of PROX){
+    try{const r=await fetch(px(u),{signal:tmo(12000)});if(!r.ok)continue;const txt=await r.text();
+      if(txt.trim().startsWith("{")){const j=JSON.parse(txt);if(j.status!=="ok"||!j.items)continue;
+        return j.items.map(x=>({t:x.title||"",d:x.pubDate||""}))}
+      const x=new DOMParser().parseFromString(txt,"text/xml");const its=[...x.querySelectorAll("item")];if(!its.length)continue;
+      return its.map(i=>({t:(i.querySelector("title")||{}).textContent||"",d:(i.querySelector("pubDate")||{}).textContent||""}))
+    }catch(e){}
+  }
+  throw new Error("feed");
+}
+function splitTitle(t){t=t.replace(/\s+/g," ").trim();const m=t.match(/^(.*)\s[-–|]\s([^-–|]{2,40})$/);return m?{t:m[1].trim(),s:m[2].trim()}:{t,s:""}}
+const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"").slice(0,40);
+async function fetchLang(l){
+  const out=[],src=[],seen=new Set();let ok=0;
+  const lists=await Promise.all(FEEDS[l].map(([u])=>getFeed(u).then(r=>(ok++,r)).catch(()=>[])));
+  const take=(arr,n)=>{let c=0;for(const it of arr){if(c>=n||out.length>=NEED[l])break;const {t,s}=splitTitle(it.t);
+    const k=norm(t);if(!t||t.length<12||seen.has(k)||isBad(t,l))continue;
+    const age=it.d?(Date.now()-new Date(it.d))/36e5:0;if(age>36)continue;
+    seen.add(k);out.push(t.replace(/[.।]*$/,"")+(l==="te"?".":"."));src.push(s);c++}};
+  FEEDS[l].forEach(([u,n],i)=>take(lists[i],n));
+  lists.forEach(a=>take(a,NEED[l]));            // తక్కువైతే మిగతావి నింపు
+  return {items:out,src,ok};
+}
+function net(m,err){const n=$("net");n.innerHTML=m;n.className="on"+(err?" err":"")}
+async function fetchOnline(force){
+  const k=today();
+  if(!navigator.onLine){net("📴 ఇంటర్నెట్ లేదు – సేవ్ చేసిన వార్తలు చూపిస్తున్నాను.",1);return}
+  if(db[k]&&db[k].manual&&!force){return}
+  if(db[k]&&db[k].auto&&!force){const age=(Date.now()-db[k].at)/36e5;if(age<3)return}
+  net('<span class="spin">🔄</span> ఆన్‌లైన్ నుండి ఈరోజు వార్తలు తెస్తున్నాను...');$("fetchBtn").disabled=true;
+  try{
+    const [te,en]=await Promise.all([fetchLang("te"),fetchLang("en")]);
+    if(!te.items.length&&!en.items.length)throw new Error("empty");
+    db[k]={te:te.items,en:en.items,src:{te:te.src,en:en.src},auto:true,at:Date.now()};save();cur=k;act=-1;render();
+    const t=new Date();net(`✅ ఆన్‌లైన్ వార్తలు వచ్చాయి (తెలుగు ${te.items.length}, English ${en.items.length}) • ${t.toLocaleTimeString("te-IN",{hour:"2-digit",minute:"2-digit"})}<br>⚠️ పిల్లలకు చదివే ముందు టీచర్ ఒకసారి చూడండి – అవసరమైతే ✏️ సవరించండి.`);
+  }catch(e){net("⚠️ ఆన్‌లైన్ వార్తలు రాలేదు – కాసేపటి తర్వాత 🔄 నొక్కండి. సేవ్ చేసిన వార్తలు చూపిస్తున్నాను.",1)}
+  $("fetchBtn").disabled=false;
+}
+$("fetchBtn").onclick=()=>{const k=today();if(db[k]&&db[k].manual&&!confirm("మీరు ఈరోజుకి రాసిన వార్తలు ఉన్నాయి. ఆన్‌లైన్ వార్తలతో మార్చాలా?"))return;fetchOnline(true)};
+window.addEventListener("online",()=>fetchOnline(false));
+
+/* యాప్ బ్యాక్ బటన్: లోపలి పేజీ మూసితే true */
+window.rvBack=function(){
+  if(presOn){presClose();return true}
+  if($("side").classList.contains("open")){closeSide();return true}
+  if($("ed").classList.contains("on")){$("ed").classList.remove("on");return true}
+  stopAll();return false;
+};
+render();
+fetchOnline(false);
+</script>
+</body>
+</html>
