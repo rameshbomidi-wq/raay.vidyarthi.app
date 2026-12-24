@@ -300,13 +300,29 @@ document.addEventListener("keydown",e=>{
 function scrollAct(){const el=$("list").children[act];el&&el.scrollIntoView({behavior:"smooth",block:"center"})}
 
 /* ---------- ONLINE AUTO NEWS ---------- */
+/* 📍 ఆంధ్రప్రదేశ్ వార్తలకే ప్రాధాన్యం (2026.12.24): [లింకు, ఎన్ని, గుంపు] – ap = రాష్ట్రం, in = దేశం/ప్రపంచం, sp = క్రీడలు, sc = సైన్స్ */
+const GN=(q,l)=>"https://news.google.com/rss/search?q="+encodeURIComponent(q+" when:2d")+(l==="te"?"&hl=te&gl=IN&ceid=IN:te":"&hl=en-IN&gl=IN&ceid=IN:en");
 const FEEDS={
- te:[["https://news.google.com/rss?hl=te&gl=IN&ceid=IN:te",6],
-     ["https://news.google.com/rss/headlines/section/topic/SPORTS?hl=te&gl=IN&ceid=IN:te",2],
-     ["https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=te&gl=IN&ceid=IN:te",2]],
- en:[["https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",2],
-     ["https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en",2],
-     ["https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en",1]]};
+ te:[[GN("ఆంధ్రప్రదేశ్ (విద్యార్థులు OR పాఠశాలలు OR విద్య) -తెలంగాణ -హైదరాబాద్","te"),2,"ap"],
+     [GN("ఆంధ్రప్రదేశ్ -తెలంగాణ -హైదరాబాద్","te"),2,"ap"],
+     [GN("(అమరావతి OR విశాఖపట్నం OR విజయవాడ OR తిరుపతి OR నెల్లూరు OR గుంటూరు OR కర్నూలు) -తెలంగాణ -హైదరాబాద్","te"),2,"ap"],
+     ["https://news.google.com/rss?hl=te&gl=IN&ceid=IN:te",2,"in"],
+     ["https://news.google.com/rss/headlines/section/topic/SPORTS?hl=te&gl=IN&ceid=IN:te",1,"sp"],
+     ["https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=te&gl=IN&ceid=IN:te",1,"sc"]],
+ en:[[GN("\"Andhra Pradesh\" -Telangana -Hyderabad","en"),2,"ap"],
+     ["https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",1,"in"],
+     ["https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en",1,"sp"],
+     ["https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en",1,"sc"]]};
+// తెలంగాణ వార్తలు తీసివేయడానికి (ఆంధ్రప్రదేశ్ పేరు కూడా ఉన్న ఉమ్మడి వార్త అయితే ఉంచుతాం)
+const TS_W=["నాగర్‌కర్నూల్","తెలంగాణ","హైదరాబాద్","సికింద్రాబాద్","భాగ్యనగర","రేవంత్","కేసీఆర్","కేటీఆర్","హరీశ్ రావు","హరీశ్‌రావు","హరీష్ రావు","హరీష్‌రావు","బీఆర్ఎస్","భట్టి విక్రమార్క","బండి సంజయ్","వరంగల్","హనుమకొండ","హన్మకొండ","కరీంనగర్","నిజామాబాద్","ఖమ్మం","నల్గొండ","నల్లగొండ","మహబూబ్‌నగర్","మహబూబాబాద్","ఆదిలాబాద్","ఆసిఫాబాద్","మెదక్","సిద్దిపేట","సిద్ధిపేట","సిరిసిల్ల","రంగారెడ్డి","సంగారెడ్డి","కామారెడ్డి","వికారాబాద్","మేడ్చల్","శంషాబాద్","జీహెచ్‌ఎంసీ","జీహెచ్ఎంసీ","హైడ్రా ","మూసీ","యాదాద్రి","యాదగిరిగుట్ట","భద్రాద్రి","భద్రాచలం","కొత్తగూడెం","సింగరేణి","ములుగు","మేడారం","జగిత్యాల","పెద్దపల్లి","మంచిర్యాల","నిర్మల్ జిల్లా","సూర్యాపేట","గద్వాల","వనపర్తి","జనగామ","భూపాలపల్లి","ఉస్మానియా","టీజీఎస్","టీజీపీఎస్సీ","టీఎస్",
+ "telangana","hyderabad","secunderabad","revanth","kcr","ktr","harish rao","brs ","warangal","karimnagar","nizamabad","khammam","nalgonda","mahabubnagar","adilabad","medak","siddipet","rangareddy","sangareddy","ghmc","hydraa","musi river","osmania","singareni","tgpsc","tgsrtc"];
+const AP_W=["ఆంధ్రప్రదేశ్","ఆంధ్రా","ఏపీ","అమరావతి","విశాఖ","విజయవాడ","తిరుపతి","తిరుమల","టీటీడీ","నెల్లూరు","గూడూరు","గుంటూరు","కర్నూలు","నంద్యాల","కడప","అనంతపురం","చిత్తూరు","ఒంగోలు","ప్రకాశం జిల్లా","బాపట్ల","పల్నాడు","ఏలూరు","మచిలీపట్నం","కాకినాడ","రాజమండ్రి","రాజమహేంద్రవరం","కోనసీమ","గోదావరి జిల్లా","విజయనగరం","శ్రీకాకుళం","అనకాపల్లి","అల్లూరి","పార్వతీపురం","మన్యం","అన్నమయ్య","పుట్టపర్తి","సత్యసాయి జిల్లా","శ్రీహరికోట","శ్రీశైలం","పోలవరం","చంద్రబాబు","పవన్ కల్యాణ్","పవన్ కళ్యాణ్","నారా లోకేశ్","నారా లోకేష్","మంత్రి లోకేశ్","మంత్రి లోకేష్",
+ "andhra","amaravati","visakhapatnam","vizag","vijayawada","tirupati","tirumala","nellore","guntur","kurnool","kadapa","anantapur","chittoor","ongole","eluru","kakinada","rajahmundry","rajamahendravaram","vizianagaram","srikakulam","sriharikota","polavaram","chandrababu","pawan kalyan","nara lokesh"];
+const zw=x=>x.replace(/[\u200b-\u200d]/g,"").toLowerCase();
+const TS_Z=TS_W.map(zw),AP_Z=AP_W.map(zw);
+const isTS=t=>TS_Z.some(w=>zw(t+" ").includes(w));
+// తెలంగాణ పేర్లు తీసేశాక చూస్తాం – "నాగర్‌కర్నూల్" ను కర్నూలుగా పొరబడకుండా
+const isAP=t=>{let x=zw(t+" ");TS_Z.forEach(w=>{x=x.split(w).join(" ")});return AP_Z.some(w=>x.includes(w))||/(^|[^a-z])ap([^a-z]|$)/i.test(x)};
 const NEED={te:10,en:5};
 // పిల్లలకు తగని వార్తలు తీసివేయడానికి
 const BAD_TE=["మృత","హత్య","ప్రమాద","అత్యాచార","ఆత్మహత్య","దాడి","అరెస్ట","చంప","మరణ","గాయ","దారుణ","కేసు","పోలీస","కాల్పు","ఉగ్ర","బాంబు","నేర","చోరీ","దొంగ","మోసం","విషాద","లైంగిక","వేధింప","శవ","మృతదేహ","యుద్ధ","కిడ్నాప","రేప్","హతం","బలి","డ్రగ్స","మద్యం","విడాకు","అశ్లీల","తిట్ట","బూతు","ఎన్‌కౌంటర","జైలు","హీరోయిన్","గ్లామర","హాట్"];
@@ -334,12 +350,18 @@ const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"").slice(0,40);
 async function fetchLang(l){
   const out=[],src=[],seen=new Set();let ok=0;
   const lists=await Promise.all(FEEDS[l].map(([u])=>getFeed(u).then(r=>(ok++,r)).catch(()=>[])));
-  const take=(arr,n)=>{let c=0;for(const it of arr){if(c>=n||out.length>=NEED[l])break;const {t,s}=splitTitle(it.t);
+  const take=(arr,n,only)=>{let c=0;for(const it of arr){if(c>=n||out.length>=NEED[l])break;const {t,s}=splitTitle(it.t);
     const k=norm(t);if(!t||t.length<12||seen.has(k)||isBad(t,l))continue;
+    const ap=isAP(t);if(!ap&&(isTS(t)||isTS(s)))continue;if(only&&!ap)continue;
     const age=it.d?(Date.now()-new Date(it.d))/36e5:0;if(age>36)continue;
-    seen.add(k);out.push(t.replace(/[.।]*$/,"")+(l==="te"?".":"."));src.push(s);c++}};
-  FEEDS[l].forEach(([u,n],i)=>take(lists[i],n));
-  lists.forEach(a=>take(a,NEED[l]));            // తక్కువైతే మిగతావి నింపు
+    seen.add(k);out.push(t.replace(/[.।]*$/,"")+(l==="te"?".":"."));src.push(s);c++}return c};
+  const F=FEEDS[l].map(([u,n,g],i)=>({n,g,a:lists[i]})),apF=F.filter(f=>f.g==="ap"),apN=apF.reduce((x,f)=>x+f.n,0);let got=0;
+  apF.forEach(f=>{got+=take(f.a,f.n,1)});                                   // 1) శీర్షికలోనే AP పేరు ఉన్నవి
+  apF.forEach(f=>{got+=take(f.a,Math.max(0,apN-got),1)});
+  F.filter(f=>f.g!=="ap").forEach(f=>{got+=take(f.a,Math.max(0,apN-got),1)}); // ప్రధాన వార్తల్లోని AP వార్తలు
+  apF.forEach(f=>{got+=take(f.a,Math.max(0,apN-got))});
+  F.filter(f=>f.g!=="ap").forEach(f=>take(f.a,f.n));                         // 2) దేశం, క్రీడలు, సైన్స్
+  F.forEach(f=>take(f.a,NEED[l]));                                           // 3) తక్కువైతే మిగతావి నింపు
   return {items:out,src,ok};
 }
 function net(m,err){const n=$("net");n.innerHTML=m;n.className="on"+(err?" err":"")}
@@ -347,12 +369,12 @@ async function fetchOnline(force){
   const k=today();
   if(!navigator.onLine){net("📴 ఇంటర్నెట్ లేదు – సేవ్ చేసిన వార్తలు చూపిస్తున్నాను.",1);return}
   if(db[k]&&db[k].manual&&!force){return}
-  if(db[k]&&db[k].auto&&!force){const age=(Date.now()-db[k].at)/36e5;if(age<3)return}
+  if(db[k]&&db[k].auto&&db[k].v===2&&!force){const age=(Date.now()-db[k].at)/36e5;if(age<3)return}
   net('<span class="spin">🔄</span> ఆన్‌లైన్ నుండి ఈరోజు వార్తలు తెస్తున్నాను...');$("fetchBtn").disabled=true;
   try{
     const [te,en]=await Promise.all([fetchLang("te"),fetchLang("en")]);
     if(!te.items.length&&!en.items.length)throw new Error("empty");
-    db[k]={te:te.items,en:en.items,src:{te:te.src,en:en.src},auto:true,at:Date.now()};save();cur=k;act=-1;render();
+    db[k]={te:te.items,en:en.items,src:{te:te.src,en:en.src},auto:true,v:2,at:Date.now()};save();cur=k;act=-1;render();
     const t=new Date();net(`✅ ఆన్‌లైన్ వార్తలు వచ్చాయి (తెలుగు ${te.items.length}, English ${en.items.length}) • ${t.toLocaleTimeString("te-IN",{hour:"2-digit",minute:"2-digit"})}<br>⚠️ పిల్లలకు చదివే ముందు టీచర్ ఒకసారి చూడండి – అవసరమైతే ✏️ సవరించండి.`);
   }catch(e){net("⚠️ ఆన్‌లైన్ వార్తలు రాలేదు – కాసేపటి తర్వాత 🔄 నొక్కండి. సేవ్ చేసిన వార్తలు చూపిస్తున్నాను.",1)}
   $("fetchBtn").disabled=false;
