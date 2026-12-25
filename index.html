@@ -3219,7 +3219,7 @@ function render0(){const app=$('#app');app.classList.toggle('v4bg',((view==='hom
 function header(){const p=pendingHw().length;return `<header class="top"><button class="ib" onclick="go('menu')" aria-label="మెనూ">☰</button><div class="who"><b>${esc(S.cur.n)}</b><small>${S.cur.c}వ తరగతి<span class="hd"> • ${fmtD(todayS())}</span></small></div>${view==='home'?`<button class="ib hstar" onclick="toast('టెస్ట్‌లో 80% పైన = 3⭐, హోంవర్క్ = 1⭐, ఆటలో 10+ = 1⭐')">⭐<small>${stars()}</small></button><button class="ib hav" onclick="go('avatar')" aria-label="బొమ్మ మార్చు">${avOf(S.cur.n)}</button>`:''}${S.cfg.type?`<button class="ib" id="syncb" onclick="go('sync')" aria-label="సింక్">${syncIcon()}</button>`:''}<button class="ib cal" onclick="go('schedule')" aria-label="షెడ్యూల్">📅</button><button class="ib bell" onclick="go('homework',{tab:'pend'})" aria-label="పెండింగ్">🔔${p?`<i>${p}</i>`:''}</button></header>`;}
 function nav(){const it=[['home','🏠','హోమ్'],['learn','📖','నేర్చుకో'],['test','📝','టెస్ట్'],['games','🎮','ఆటలు'],['homework','📒','హోంవర్క్']];
  const ph=S.cur?pendingHw().length:0;return `<nav class="bn">${it.map(([v,i,t])=>`<button class="${view===v||PARENT[view]===v?'on':''}" onclick="go('${v}')"><span>${i}${v==='homework'&&ph?`<i>${ph}</i>`:''}</span>${t}</button>`).join('')}</nav>`;}
-const APPV='2026.12.25-2';
+const APPV='2026.12.25-3';
 function footer(){return `<footer class="ft">© ${new Date().getFullYear()} <a href="${SITE}" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br><small style="opacity:.6">వెర్షన్ ${APPV}</small></footer>`;}
 const V={};
 
@@ -5140,8 +5140,8 @@ function atTog(c,d,sid,b){const dr=atDraft(c,d);dr[sid]=dr[sid]?0:1;PGDIRTY=true
 function atAll(c,d,v){const dr=atDraft(c,d);Object.keys(dr).forEach(k=>dr[k]=v);PGDIRTY=true;go('teacher',{t:'at',c,d});}
 function atSave(c,d){const dr=atDraft(c,d),key=atKey(d),ym=key.slice(0,4),m=atMon(d),out=[];let p=0,n=0;
  pgRoster(c).forEach(r=>{const v=dr[r.sid]?1:0;n++;p+=v;const dd=Object.assign({},r.dd||{});const was=dd[key];dd[key]=v;
-  const ks=Object.keys(dd).filter(x=>x.slice(0,4)===ym),att=(r.att||[]).slice();while(att.length<11)att.push([0,0]);const na=[ks.length,ks.filter(x=>dd[x]).length];
-  if(was===v&&att[m][0]===na[0]&&att[m][1]===na[1])return;att[m]=na;out.push(Object.assign({},r,{dd,att}));});
+  const ks=Object.keys(dd).filter(x=>x.slice(0,4)===ym),att=(r.att||[]).slice();while(att.length<11)att.push([0,0]);const pb=(r.pa||{})[m],kn=pb?ks.filter(x=>x>pb[2]):ks,na=[(pb?pb[0]:0)+kn.length,(pb?pb[1]:0)+kn.filter(x=>dd[x]).length];
+  if(was===v&&att[m]&&att[m][0]===na[0]&&att[m][1]===na[1])return;att[m]=na;out.push(Object.assign({},r,{dd,att}));});
  PGDIRTY=false;if(out.length)putMany('roster',out);delete ATD[c+'|'+d];toast(`✓ ${fmtD(d)} హాజరు సేవ్ – ${p}/${n} వచ్చారు`);go('teacher',{t:'at',c,d});}
 function atAbsentWa(c,d){const L=pgRoster(c).filter(r=>!atDraft(c,d)[r.sid]);if(!L.length)return toast('అందరూ వచ్చారు 🎉');
  const t=`🏫 ${S.cfg.sname||''}\n📅 ${fmtD(d)} – ${c}వ తరగతి గైర్హాజరు (${L.length}):\n`+L.map((r,i)=>`${i+1}. ${r.n}`).join('\n');window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
@@ -5749,13 +5749,13 @@ function pgPhone(p){p=String(p||'').replace(/\D/g,'').slice(-10);return /^[6-9]\
 TP.pg=()=>{const nJ=pgAppJoin();if(nJ)setTimeout(()=>toast('📱 యాప్‌లో చేరిన '+nJ+' మంది జాబితాలో చేరారు'),300);const v=param.v||'list',cls=pgCls(),hasAny=live('roster').length>0;
  const tabs=[['list','👥 జాబితా'],['mk','📝 మార్కులు'],['att','📅 హాజరు'],['rep','📊 తరగతి రిపోర్ట్'],['add','➕ జోడించు']].concat(isAdmin()?[['imp','📥 దిగుమతి']]:[]);
  const head=`<div class="tchips">${tabs.map(([k,n])=>`<button class="${v===k?'on':''}" onclick="go('teacher',{t:'pg',v:'${k}',c:${+param.c||0}})">${n}</button>`).join('')}</div>`;
- if(v==='imp')return head+pgImpView();
+ if(v==='imp')return head+pmCard()+pgImpView();
  if(v==='add')return head+pgAddView();
  if(v==='card'){const r=live('roster').find(x=>x.sid===param.sid);if(!r)return head+'<div class="empty">విద్యార్థి దొరకలేదు</div>';const mk=pgMkMap(r.sid),ph=pgPhone(r.ph);
   return head+`<div class="row2 noprint" style="margin-bottom:10px"><button class="btn ghost" style="margin:0" onclick="go('teacher',{t:'pg',v:'list',c:${r.c}})">← జాబితా</button><button class="btn" style="margin:0" onclick="pgPrint()">🖨️ ప్రింట్ / PDF</button></div>${pgCard(r,mk,{teacher:1})}
 <div class="row2 noprint"><button class="btn" style="margin:0;background:#16a34a" onclick="tParSend('${esc(r.sid)}')">👪 ఈ వారం రిపోర్ట్ WhatsApp</button><button class="btn ghost" style="margin:0" onclick="copyText(tParRep(live('roster').find(x=>x.sid==='${esc(r.sid)}')))">📋 కాపీ</button></div>
 ${ph?`<div class="row2 noprint"><a class="btn" style="background:#16a34a;text-align:center;text-decoration:none" href="https://wa.me/91${ph}?text=${encodeURIComponent(pgWaText(r,mk))}" target="_blank" rel="noopener">🟢 మార్కులు (FA/SA) WhatsApp</a><a class="btn ghost" style="text-align:center;text-decoration:none" href="tel:+91${ph}">📞 కాల్</a></div>`:''}`;}
- if(!hasAny)return head+`<div class="empty">ఇంకా విద్యార్థుల జాబితా లేదు.<br><small>ప్రతి పాఠశాలకు ఇది ఖాళీగా మొదలవుతుంది – మీ పిల్లలను జోడించండి.</small><br><button class="btn" onclick="go('teacher',{t:'pg',v:'add'})">➕ విద్యార్థులను జోడించు / Excel పేస్ట్</button>${isAdmin()?`<button class="btn ghost" onclick="go('teacher',{t:'pg',v:'imp'})">📥 ప్రగతి ఫైల్ ఉంటే దిగుమతి</button>`:''}</div>`;
+ if(!hasAny)return head+`<div class="empty">ఇంకా విద్యార్థుల జాబితా లేదు.<br><small>ప్రతి పాఠశాలకు ఇది ఖాళీగా మొదలవుతుంది – మీ పిల్లలను జోడించండి.</small><br><button class="btn" onclick="go('teacher',{t:'pg',v:'add'})">➕ విద్యార్థులను జోడించు / Excel పేస్ట్</button>${pmCard()}${isAdmin()?`<button class="btn ghost" onclick="go('teacher',{t:'pg',v:'imp'})">📥 ప్రగతి ఫైల్ ఉంటే దిగుమతి</button>`:''}</div>`;
  if(!cls.length)return head+'<div class="empty">మీ తరగతుల విద్యార్థులు జాబితాలో లేరు</div>';
  const ALL=v==='list'&&+param.c===-1;const c=cls.includes(+param.c)?+param.c:cls[0];const cchips=`<div class="tchips">${v==='list'?`<button class="${ALL?'on':''}" onclick="go('teacher',{t:'pg',v:'list',c:-1})">అన్నీ (${cls.reduce((a,k)=>a+pgRoster(k).length,0)})</button>`:''}${cls.map(k=>`<button class="${k===c&&!ALL?'on':''}" onclick="go('teacher',{t:'pg',v:'${v}',c:${k},s:'${param.s||''}',a:'${param.a||''}'})">${k}వ (${pgRoster(k).length})</button>`).join('')}</div>`;
  const L=ALL?cls.reduce((a,k)=>a.concat(pgRoster(k)),[]):pgRoster(c);const nApp=L.filter(r=>r.app).length;
@@ -5778,7 +5778,7 @@ ${L.map((r,k)=>{const a=(pgMkMap(r.sid)[s]||{})[A],old=!isFA&&Array.isArray(a)&&
  if(v==='att'){const m=param.m!=null&&param.m!==''?+param.m:pgCurMonth();const ws=L.map(r=>((r.att||[])[m]||[])[0]).filter(x=>+x>0),w=ws.length?Math.max(...ws):'';
   return head+cchips+`<div class="g2"><div><label>నెల</label><select onchange="go('teacher',{t:'pg',v:'att',c:${c},m:this.value})">${PG_MON.map((n,i)=>`<option value="${i}" ${i===m?'selected':''}>${n}</option>`).join('')}</select></div><div><label>పనిదినాలు</label><input id="pgw" inputmode="numeric" value="${w}" placeholder="ఉదా: 22"></div></div>
 <div class="tscroll" style="margin-top:10px"><table class="tbl pgin"><tr><th>#</th><th>పేరు</th><th>హాజరైన రోజులు</th><th>సంవత్సరం %</th></tr>${L.map((r,k)=>{const a=(r.att||[])[m],y=pgAtt(r.att);return `<tr data-sid="${esc(r.sid)}"><td>${k+1}</td><td class="s">${esc(r.n)}</td><td><input class="pga" inputmode="numeric" oninput="PGDIRTY=true" value="${a&&+a[0]>0?Math.max(+a[1]||0,0):''}"></td><td class="${y.pc!=null&&y.pc<75?'pglo':''}">${y.pc==null?'–':r1(y.pc)+'%'}</td></tr>`;}).join('')}</table></div>
-<button class="btn" onclick="pgSaveAtt(${c},${m})">💾 ${PG_MON[m]} హాజరు సేవ్</button>`;}
+<button class="btn" onclick="pgSaveAtt(${c},${m})">💾 ${PG_MON[m]} హాజరు సేవ్</button>${pmCard()}`;}
  if(v==='rep'){const A=PG_A.concat(['ANN']).includes(param.a)?param.a:'ANN',subs=subjectsFor(c),sc=c<=5?'P':'H',MS=mySubs(c),SI=subs.map((s,i)=>MS.includes(s)?i:-1).filter(i=>i>=0),FULL=SI.length===subs.length;
   const rows=L.map(r=>{const mk=pgMkMap(r.sid);return {r,x:pgAllA(c,mk,A),y:pgAtt(r.att)};});const done=rows.filter(o=>o.x.p!=null);
   const avg=subs.map((s,i)=>{const v=rows.map(o=>o.x.rs[i]).filter(x=>x&&!x.ab);return v.length?v.reduce((a,x)=>a+x.p,0)/v.length:null;});
@@ -5825,7 +5825,7 @@ function pgSaveMk(c,s,A){const out=[];document.querySelectorAll('.pgin tr[data-s
  PGDIRTY=false;putMany('marks',out);toast(out.length?`✓ ${out.length} మంది మార్కులు సేవ్ అయ్యాయి`:'మార్పులు లేవు');if(out.length)go('teacher',Object.assign({},param));}
 function pgSaveAtt(c,m){const w=+$('#pgw').value;if(!(w>0&&w<=31))return toast('పనిదినాలు సరిగ్గా ఇవ్వండి (1–31)');const out=[];let bad=0;
  document.querySelectorAll('.pgin tr[data-sid]').forEach(tr=>{const r=live('roster').find(x=>x.sid===tr.dataset.sid);if(!r)return;const iv=tr.querySelector('.pga').value.trim();if(iv===''&&!((r.att||[])[m]))return;
-  let p=iv===''?0:Math.round(+iv);if(isNaN(p)||p<0){bad++;return;}if(p>w)p=w;const att=(r.att||[]).slice();while(att.length<11)att.push([0,0]);const old=att[m];att[m]=[w,p];if(old&&old[0]===w&&old[1]===p)return;out.push(Object.assign({},r,{att}));});
+  let p=iv===''?0:Math.round(+iv);if(isNaN(p)||p<0){bad++;return;}if(p>w)p=w;const att=(r.att||[]).slice();while(att.length<11)att.push([0,0]);const old=att[m];att[m]=[w,p];if(old&&old[0]===w&&old[1]===p)return;const nr=Object.assign({},r,{att});if(nr.pa&&nr.pa[m]){nr.pa=Object.assign({},nr.pa);delete nr.pa[m];}out.push(nr);});
  PGDIRTY=false;putMany('roster',out);toast(`✓ ${PG_MON[m]} హాజరు సేవ్ (${out.length})`+(bad?` • ${bad} తప్పు`:''));go('teacher',Object.assign({},param));}
 function pgDel(sid){const r=live('roster').find(x=>x.sid===sid);if(!r||!delOK(r.n+' ను జాబితా నుండి తొలగించాలా? (మార్కులు కూడా)'))return;remove('roster',r.id);live('marks').filter(m=>m.sid===sid).forEach(m=>remove('marks',m.id));toast('తొలగించాం');go('teacher',Object.assign({},param));}
 /* ---------- ➕ విద్యార్థులను జోడించడం: ఒక్కొక్కరు / Excel పేస్ట్ / CSV – ప్రతి పాఠశాలకు ఖాళీ ఫార్మ్ ---------- */
@@ -5875,6 +5875,41 @@ function pgTemplate(){const head='తరగతి,పేరు,విద్య�
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+head+ex],{type:'text/csv'}));a.download='Raay_Vidyarthi_Students_Form.csv';document.body.appendChild(a);a.click();a.remove();toast('⬇️ ఖాళీ ఫార్మ్ డౌన్‌లోడ్ – Excel లో నింపి ఇక్కడ ఎంచుకోండి');}
 async function pgCsv(inp){const f=inp.files&&inp.files[0];if(!f)return;const t=await f.text();$('#paB').value=t.replace(/^﻿/,'');pgBulkPrev();}
 /* ---------- 📥 ప్రగతి ఫైల్ దిగుమతి (డేటా ప్రైవేట్ షీట్‌కే – GitHub కు కాదు) ---------- */
+/* ---------- 📅 2026.12.25 పోర్టల్ MIS A1.44 నెలవారీ హాజరు (.xlsx) – చాలా నెలలు ఒకేసారి. డేటా పాఠశాల సర్వర్‌కే; repo కు కాదు ---------- */
+let PMI=null;
+function pmCard(){return `<div class="card" style="text-align:left"><h3>📅 పోర్టల్ నెలవారీ హాజరు (MIS A1.44)</h3><p class="mut">పోర్టల్ నుండి వచ్చిన <b>MISReportA1.44</b> Excel ఫైళ్లు – అన్ని నెలలూ ఒకేసారి ఎంచుకోండి.</p>
+<label class="upbtn">📂 Excel ఫైళ్లు ఎంచుకో<input type="file" accept=".xlsx" multiple hidden onchange="pmPick(this)"></label><div id="pmPrev">${PMI?pmPrev():''}</div></div>`;}
+async function pmXlsx(buf){const d=new DataView(buf),u=new Uint8Array(buf),z={};let e=buf.byteLength-22;while(e>=0&&d.getUint32(e,true)!==0x06054b50)e--;if(e<0)throw new Error('xlsx');
+ let p=d.getUint32(e+16,true);for(let i=d.getUint16(e+10,true);i>0;i--){const m=d.getUint16(p+10,true),n=d.getUint32(p+20,true),nl=d.getUint16(p+28,true),h=d.getUint32(p+42,true),nm=new TextDecoder().decode(u.subarray(p+46,p+46+nl));
+  if(/worksheets\/sheet1\.xml$|sharedStrings\.xml$/.test(nm)){const a=h+30+d.getUint16(h+26,true)+d.getUint16(h+28,true),b=new Blob([u.subarray(a,a+n)]);z[nm.split('/').pop()]=await (m?new Response(b.stream().pipeThrough(new DecompressionStream('deflate-raw'))):b).text();}
+  p+=46+nl+d.getUint16(p+30,true)+d.getUint16(p+32,true);}
+ const X=t=>new DOMParser().parseFromString(t,'text/xml'),T=(n,t)=>[...n.getElementsByTagName(t)],tx=n=>T(n,'t').map(t=>t.textContent).join('');const ss=z['sharedStrings.xml']?T(X(z['sharedStrings.xml']),'si').map(tx):[];
+ return T(X(z['sheet1.xml']),'row').map(r=>{const o=[];T(r,'c').forEach((c,k)=>{const f=/^[A-Z]+/.exec(c.getAttribute('r')||''),n=f?[...f[0]].reduce((a,x)=>a*26+x.charCodeAt(0)-64,0)-1:k,v=T(c,'v')[0],t=c.getAttribute('t');o[n]=t==='inlineStr'?tx(c):v?(t==='s'?ss[+v.textContent]:v.textContent):'';});return Array.from(o,x=>String(x==null?'':x).trim());});}
+/* ఫైల్ పేరు చివరి అంకె 0 నుండి మొదలయ్యే నెల: _5 = జూన్ … _11 = డిసెంబర్, _0 = జనవరి … _3 = ఏప్రిల్ */
+function pmMon(name){const m=/A1\.44[_ -]*(\d{1,2})(?!\d)/i.exec(name);if(!m)return -1;const n=+m[1];return n>=5&&n<=11?n-5:n<=3?n+7:-1;}
+function pmRows(g){const h=g.findIndex(r=>r.some(x=>/child\s*id/i.test(x))&&r.some(x=>/attended/i.test(x)));if(h<0)return null;const ix=re=>g[h].findIndex(x=>re.test(x)),I=[/child\s*id/i,/child\s*name/i,/gender/i,/class/i,/working/i,/attended/i].map(ix);if(I.some((x,k)=>x<0&&k!==2))return null;
+ return g.slice(h+1).map(r=>({sid:String(r[I[0]]||'').replace(/\D/g,''),n:r[I[1]]||'',g:pgGOf(r[I[2]]),c:pgClsOf(r[I[3]]),w:parseInt(r[I[4]],10),p:parseInt(r[I[5]],10)})).filter(x=>x.sid.length>=6&&x.n&&x.c>=1&&x.c<=10&&x.w>0&&x.w<=31&&x.p>=0).map(x=>Object.assign(x,{p:Math.min(x.p,x.w)}));}
+async function pmPick(inp){const fs=[...(inp.files||[])],box=$('#pmPrev');if(!fs.length)return;box.innerHTML='<p class="mut">⏳ చదువుతోంది...</p>';const f=[],bad=[];
+ for(const x of fs){try{const r=pmRows(await pmXlsx(await x.arrayBuffer()));if(r&&r.length)f.push({name:x.name,mi:pmMon(x.name),r});else bad.push(x.name);}catch(e){bad.push(x.name);}}
+ f.sort((a,b)=>a.mi-b.mi);PMI={f,bad};const b2=$('#pmPrev');if(b2)b2.innerHTML=pmPrev();}
+function pmSet(i,v){PMI.f[i].mi=+v;$('#pmPrev').innerHTML=pmPrev();}
+/* పాత రికార్డు: ID → లేకపోతే అదే తరగతిలో అదే పేరు ఒక్కరే ఉంటే */
+function pmOld(R,x){return R.find(r=>r.sid===x.sid)||(l=>l.length===1?l[0]:null)(R.filter(r=>+r.c===x.c&&/^[89]/.test(r.sid)&&(r.app||r.sid.length===11)&&pgNk(r.n)===pgNk(x.n)));}
+function pmPrev(){const o=PMI,cl=myCls(),R=live('roster'),mine=x=>cl.includes(x.c),bad=o.bad.length?`<p class="ansErr">❌ చదవలేదు: ${o.bad.map(esc).join(', ')} – A1.44 .xlsx ఫైల్ కావాలి</p>`:'';if(!o.f.length)return bad;
+ const ms=o.f.map(f=>f.mi),err=ms.some(m=>m<0)?'నెల ఎంచుకోని ఫైల్ ఉంది':new Set(ms).size<ms.length?'ఒకే నెల రెండు ఫైళ్లకు ఉంది':'',all=new Map();o.f.forEach(f=>f.r.filter(mine).forEach(x=>all.set(x.sid,x)));const nw=[...all.values()].filter(x=>!pmOld(R,x)).length;
+ return bad+`<div class="tscroll" style="margin-top:10px"><table class="tbl pgin"><tr><th>నెల</th><th>పనిదినాలు</th><th>పిల్లలు</th><th>హాజరు %</th></tr>${o.f.map((f,i)=>{const L=f.r.filter(mine),w=L.reduce((a,x)=>a+x.w,0);return `<tr><td><select aria-label="నెల" onchange="pmSet(${i},this.value)"><option value="-1">– నెల –</option>${PG_MON.map((n,k)=>`<option value="${k}" ${k===f.mi?'selected':''}>${n}</option>`).join('')}</select></td><td>${[...new Set(L.map(x=>x.w))].join(', ')}</td><td>${L.length}</td><td>${w?r1(L.reduce((a,x)=>a+x.p,0)*100/w)+'%':'–'}</td></tr>`;}).join('')}</table></div>
+<p class="mut">👥 ${all.size} మంది${nw?` • 🆕 జాబితాలో కొత్తగా చేరేవారు: ${nw}`:''}. ఈ నెలల్లో యాప్‌లో ఉన్న హాజరు పోర్టల్ హాజరుతో మారుతుంది; మార్కులు మారవు.</p>${err?`<p class="ansErr">⚠️ ${err}</p>`:''}<button class="btn" id="pmGo" onclick="pmGo()" ${err||!all.size?'disabled':''}>☁️ ${o.f.length} నెలల హాజరు చేర్చు</button><div id="pmMsg" role="status"></div>`;}
+async function pmGo(){const o=PMI;if(!o)return;const b=$('#pmGo'),say=h=>{const e=$('#pmMsg');if(e)e.innerHTML=h;};b.disabled=true;say('<p class="mut">⏳ సర్వర్ చూస్తోంది...</p>');
+ const no=await pgServerOk();if(no){b.disabled=false;return say(`<p class="ansErr">❌ ${esc(no)}</p>`);}
+ const cl=myCls(),out=new Map(),ordOf={},t=new Date(),key=String(t.getFullYear()).slice(2)+String(t.getMonth()+1).padStart(2,'0')+String(t.getDate()).padStart(2,'0');live('roster').forEach(r=>{ordOf[r.c]=Math.max(ordOf[r.c]||0,r.ord||0);});
+ for(const f of o.f)for(const x of f.r){if(!cl.includes(x.c))continue;let r=out.get(x.sid);
+  if(!r){let old=pmOld(live('roster'),x);if(old&&old.app&&old.sid!==x.sid)old=Object.assign({},pgAppTake(x.c,x.n,x.sid),{sid:''});
+   r=old&&old.sid?Object.assign({},old):Object.assign({ord:(ordOf[x.c]=(ordOf[x.c]||0)+1),f:'',ph:'',g:'',h:'',yr:''},old||{},{id:'rs_'+x.sid,sid:x.sid,c:x.c,sec:'A',n:x.n.slice(0,60),del:false});
+   r.att=(r.att||[]).slice();while(r.att.length<11)r.att.push([0,0]);r.pa=Object.assign({},r.pa||{});if(!r.g)r.g=x.g;out.set(x.sid,r);}
+  r.att[f.mi]=[x.w,x.p];r.pa[f.mi]=[x.w,x.p,key];}
+ putMany('roster',[...out.values()]);const n=o.f.length;PMI=null;const done=`✅ ${out.size} మందికి ${n} నెలల హాజరు చేరింది.`;say(`<p class="szok">${done}</p>`);b.textContent='✓ పూర్తయింది';
+ if(S.cfg.type)for(let k=0;k<40&&Object.keys(S.q).length;k++){say(`<p class="szok">${done} సర్వర్‌కు పంపుతోంది... మిగిలినవి ${Object.keys(S.q).length}</p>`);await Sync.run();if(Sync.st==='err')break;}
+ say(`<p class="szok">${done}${S.cfg.type?(Object.keys(S.q).length?' ⚠️ కొన్ని ఇంకా పంపలేదు – తర్వాత దానంతట అదే వెళ్తాయి':' ☁️ సర్వర్‌కు చేరింది'):''}</p>`);}
 let PGIMP=null;
 function pgImpView(){return `<div class="card"><h3>📥 “విద్యార్థులు + ప్రగతి” ఫైల్ నుండి దిగుమతి</h3><p class="mut">మీ ప్రగతి <b>.html</b> ఫైల్ లేదా దాని <b>⬇️ బ్యాకప్ .json</b> ఎంచుకోండి. డేటా మీ పాఠశాల ప్రైవేట్ షీట్‌కు మాత్రమే వెళ్తుంది – ఎక్కడా పబ్లిక్‌గా రాదు. మళ్ళీ దిగుమతి చేస్తే పేర్లు/హాజరు అప్‌డేట్ అవుతాయి.</p>
 <label class="upbtn">📂 ఫైల్ ఎంచుకో<input type="file" accept=".html,.htm,.json" hidden onchange="pgPick(this)"></label><div id="pgPrev">${PGIMP?pgPrevHTML():''}</div></div>
