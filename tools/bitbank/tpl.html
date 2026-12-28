@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#6a1b9a">
-<title>3–5 తరగతుల బిట్ బ్యాంక్ – అన్ని సబ్జెక్టులు | రాయ్ ఎడ్యుకేషన్</title>
+<title>{{TITLE}}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Tiro+Telugu&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;700&family=Noto+Sans+Telugu:wght@400;600;700{{FONT}}&family=Tiro+Telugu&display=swap" rel="stylesheet">
 <style>
 :root{--p:#6a1b9a;--p2:#8e24aa;--a:#ff9800;--g:#2e7d32;--r:#c62828;--bg:#fff8e1;--card:#fff;--tx:#222;--mut:#5f5f5f;--line:#e1bee7;--soft:#f3e5f5}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
-body{font-family:'Noto Sans Telugu',sans-serif;background:var(--bg);color:var(--tx);min-height:100vh;display:flex;flex-direction:column;line-height:1.55;overflow-wrap:anywhere}
-h1,h2,h3{font-family:'Baloo Tamma 2','Noto Sans Telugu',sans-serif;line-height:1.3}
+body{font-family:'Noto Sans Telugu','Noto Sans Devanagari',sans-serif;background:var(--bg);color:var(--tx);min-height:100vh;display:flex;flex-direction:column;line-height:1.55;overflow-wrap:anywhere}
+h1,h2,h3{font-family:'Baloo Tamma 2','Noto Sans Telugu','Noto Sans Devanagari',sans-serif;line-height:1.3}
 button,select,input{font-family:inherit}
 button{cursor:pointer}
 header{background:linear-gradient(90deg,var(--p),var(--p2));color:#fff;display:flex;align-items:center;gap:6px;padding:8px 10px;position:sticky;top:0;z-index:20;box-shadow:0 2px 6px #0003}
@@ -25,7 +25,8 @@ header h1 small{display:block;font-size:.75rem;font-weight:500;opacity:.9;font-f
 #shade{position:fixed;inset:0;background:#0006;z-index:30;display:none}
 #shade.open{display:block}
 #menu .mh{background:var(--p);color:#fff;padding:8px 8px 8px 14px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
-#menu .grp{padding:10px 14px 2px;font-weight:700;color:var(--p);font-size:.95rem;border-top:1px solid #eee}
+#menu summary.grp{cursor:pointer;padding:11px 14px;min-height:46px}
+#menu .grp{font-weight:700;color:var(--p);font-size:.95rem;border-top:1px solid #eee}
 #menu button.it{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;border:0;background:none;padding:9px 14px;font-size:.98rem;min-height:44px;border-bottom:1px dashed #f0f0f0;color:var(--tx)}
 #menu button.it.sel{background:var(--soft);font-weight:700}
 .cnt{color:var(--mut);font-size:.8rem;white-space:nowrap}
@@ -42,15 +43,15 @@ select,input[type=number],input[type=text],input[type=search]{font-size:1rem;pad
 .btn.big{width:100%;font-size:1.25rem;min-height:60px}
 .btn[disabled]{opacity:.5}
 :focus-visible{outline:4px solid #ffb300;outline-offset:2px}
-.ctabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
-.ctab{border:3px solid var(--line);background:#fff;border-radius:14px;min-height:56px;font-size:1.1rem;font-weight:700;color:#4a148c;font-family:'Baloo Tamma 2','Noto Sans Telugu',sans-serif}
+.ctabs{display:grid;grid-template-columns:repeat({{NC}},1fr);gap:8px;margin-bottom:10px}
+.ctab{border:3px solid var(--line);background:#fff;border-radius:14px;min-height:56px;font-size:1.1rem;font-weight:700;color:#4a148c;font-family:'Baloo Tamma 2','Noto Sans Telugu','Noto Sans Devanagari',sans-serif}
 .ctab.sel{background:var(--p);border-color:var(--p);color:#fff}
 .subs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .sub{border:3px solid var(--c);background:#fff;border-radius:14px;padding:10px 4px;min-height:92px;color:var(--c);font-weight:700;font-size:1.02rem;text-align:center}
 .sub i{display:block;font-style:normal;font-size:1.6rem;line-height:1.3}
 .sub small{display:block;font-weight:500;font-size:.78rem}
 .sub.sel{background:var(--c);color:#fff}
-@media(max-width:480px){.subs{grid-template-columns:repeat(2,1fr)}.sub{min-height:80px}}
+@media(max-width:480px){.subs{grid-template-columns:repeat(2,1fr)}.sub{min-height:80px}.subs.many{grid-template-columns:repeat(3,1fr);gap:6px}.many .sub{font-size:.9rem;line-height:1.35;padding:6px 2px}.ctab{font-size:{{TF}}}}
 .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
 .mode{border:3px solid var(--line);background:#fff;border-radius:14px;padding:10px 12px;text-align:left;min-height:84px;color:var(--tx)}
 .mode b{display:block;font-size:1.05rem;color:var(--p)}
@@ -60,7 +61,7 @@ select,input[type=number],input[type=text],input[type=search]{font-size:1rem;pad
 .acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:10px}
 .resume{border-left:6px solid var(--a);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 /* read */
-.sec{font-family:'Baloo Tamma 2','Noto Sans Telugu',sans-serif;font-weight:700;color:#fff;background:var(--p2);border-radius:10px;padding:6px 12px;margin:16px 0 8px;font-size:1.05rem}
+.sec{font-family:'Baloo Tamma 2','Noto Sans Telugu','Noto Sans Devanagari',sans-serif;font-weight:700;color:#fff;background:var(--p2);border-radius:10px;padding:6px 12px;margin:16px 0 8px;font-size:1.05rem}
 .les{color:var(--p);font-weight:700;margin:14px 0 6px;font-size:1.05rem;border-bottom:2px solid var(--line)}
 .bit{background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:8px;box-shadow:0 1px 4px #0001;display:flex;gap:10px}
 .bit .no{font-family:'Baloo Tamma 2';font-weight:700;color:var(--p);min-width:30px}
@@ -118,7 +119,7 @@ footer a.app{display:inline-block;margin-top:6px;background:#e65100;color:#fff;t
 .paper h2{text-align:center;margin:0;font-size:1.25rem;color:#000}
 .paper .ph{text-align:center;margin-bottom:4px}
 .paper .pl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px;border-top:1px solid #000;border-bottom:1px solid #000;padding:5px 0;margin:6px 0 8px}
-.paper h3{break-after:avoid;page-break-after:avoid;break-inside:avoid;gap:10px;margin:12px 0 4px;font-size:1.05rem;display:flex;justify-content:space-between}
+.paper h3{line-height:1.6;padding-top:4px;break-after:avoid;page-break-after:avoid;break-inside:avoid;gap:10px;margin:8px 0 4px;font-size:1.05rem;display:flex;justify-content:space-between}
 .paper h3 span:last-child{white-space:nowrap}
 .paper .pi{margin:5px 0;break-inside:avoid;page-break-inside:avoid;display:flex;gap:6px}
 .paper .pi>span:first-child{min-width:26px}
@@ -133,7 +134,7 @@ footer a.app{display:inline-block;margin-top:6px;background:#e65100;color:#fff;t
 @media print{
  @page{size:A4;margin:12mm}
  body{background:#fff;display:block}
- header,#menu,#shade,footer,.noprint{display:none!important}
+ header,#menu,#shade,#toast,footer,.noprint{display:none!important}
  main{max-width:none;padding:0}
  .paper{box-shadow:none;padding:0;border-radius:0;font-size:11.5pt}
  .paper .key{page-break-before:always;break-before:page;border-top:0}
@@ -143,7 +144,7 @@ footer a.app{display:inline-block;margin-top:6px;background:#e65100;color:#fff;t
 <body>
 <header>
  <button class="hbtn" id="bMenu" aria-label="మెనూ">☰</button>
- <h1 id="ttl">బిట్ బ్యాంక్ <small>3, 4, 5 తరగతులు – అన్ని సబ్జెక్టులు</small></h1>
+ <h1 id="ttl">బిట్ బ్యాంక్ <small>{{SUBT}}</small></h1>
  <button class="hbtn" id="bVoice" aria-label="ఆటో వాయిస్" aria-pressed="false">🔊</button>
  <button class="hbtn" id="bHome" aria-label="హోమ్">🏠</button>
 </header>
@@ -155,17 +156,21 @@ footer a.app{display:inline-block;margin-top:6px;background:#e65100;color:#fff;t
  <a class="b" href="https://raayeducation.in" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br>
  <a class="app" href="https://www.raayeducation.in/app" target="_blank" rel="noopener">📱 రాయ్ ఎడ్యుకేషన్ App: www.raayeducation.in/app</a>
 </footer>
+<script type="application/json" id="bits">/*DATA*/[]</script>
 <script>
-const D=/*DATA*/[];
+const CFG=/*CFG*/{};const D=JSON.parse(document.getElementById('bits').textContent);
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const LS={g(k,d){try{const v=localStorage.getItem('rbb_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},s(k,v){try{localStorage.setItem('rbb_'+k,JSON.stringify(v))}catch(e){}},x(k){try{localStorage.removeItem('rbb_'+k)}catch(e){}}};
-const SUB={tel:['తెలుగు','📕','#c2185b'],eng:['English','📘','#1565c0'],mat:['గణితం','🧮','#00796b'],evs:['EVS','🌱','#558b2f']};
-const TY={m:['సరైన జవాబు','✅','నాలుగింటిలో ఒకటి ఎంచుకో','Choose the correct answer'],f:['ఖాళీలు','✍️','సరైన పదంతో ఖాళీ నింపు','Fill in the blanks'],t:['ఒప్పు / తప్పు','☑️','వాక్యం ఒప్పో తప్పో చెప్పు','True or False'],w:['పదాలు – అర్థాలు','📖','పదానికి సరైన అర్థం','Word meanings'],j:['జతపరచండి','🔗','పదాన్ని అర్థంతో కలుపు','Match the following'],a:['కలగలుపు','🎲','అన్ని రకాలు కలిపి','Mixed bits']};
-const S=Object.assign({c:3,s:'tel',l:'all',ty:'a',n:20,ord:'r',voice:false,sch:'ZPHS TV పల్లి'},LS.g('set',{}));
-/* URL: ?c=3|4|5 (తరగతి), ?v=paper (నేరుగా బిట్ పేపర్). APP = రాయ్ విద్యార్థి యాప్ లోపల */
+const LS={g(k,d){try{const v=localStorage.getItem(CFG.pre+k);return v==null?d:JSON.parse(v)}catch(e){return d}},s(k,v){try{localStorage.setItem(CFG.pre+k,JSON.stringify(v))}catch(e){}},x(k){try{localStorage.removeItem(CFG.pre+k)}catch(e){}}};
+const SUB={tel:['తెలుగు','📕','#c2185b'],te2:['తెలుగు (ద్వితీయ భాష)','📔','#ad1457'],hin:['हिंदी','📙','#d84315'],eng:['English','📘','#1565c0'],mat:['గణితం','🧮','#00796b'],sci:['సైన్స్','🔬','#6a1b9a'],phy:['భౌతిక శాస్త్రం','⚛️','#4527a0'],bio:['జీవ శాస్త్రం','🧬','#2e7d32'],soc:['సాంఘిక శాస్త్రం','🌍','#6d4c41'],evs:['EVS','🌱','#558b2f']};
+const subsOf=c=>Object.keys(SUB).filter(s=>D.some(l=>l.c==c&&l.s==s));
+const TY={m:['సరైన జవాబు','✅','నాలుగింటిలో ఒకటి ఎంచుకో','Choose the correct answer','सही उत्तर'],f:['ఖాళీలు','✍️','సరైన పదంతో ఖాళీ నింపు','Fill in the blanks','रिक्त स्थान'],t:['ఒప్పు / తప్పు','☑️','వాక్యం ఒప్పో తప్పో చెప్పు','True or False','सही / गलत'],w:['పదాలు – అర్థాలు','📖','పదానికి సరైన అర్థం','Word meanings','शब्दार्थ'],j:['జతపరచండి','🔗','పదాన్ని అర్థంతో కలుపు','Match the following','जोड़ी मिलाइए'],a:['కలగలుపు','🎲','అన్ని రకాలు కలిపి','Mixed bits','मिले-जुले']};
+const S=Object.assign({c:CFG.cls[0],s:'tel',l:'all',ty:'a',n:20,ord:'r',voice:false,sch:'ZPHS TV పల్లి'},LS.g('set',{}));
+/* URL: ?c=తరగతి, ?v=paper (నేరుగా బిట్ పేపర్). APP = రాయ్ విద్యార్థి యాప్ లోపల */
 const QS=new URLSearchParams(location.search);const APP=(()=>{try{return window.parent!==window&&typeof parent.toolNavHook==='function'}catch(e){return false}})();
-if(/^[345]$/.test(QS.get('c')||'')&&S.c!=+QS.get('c')){S.c=+QS.get('c');S.l='all'}
+if(CFG.cls.includes(+QS.get('c'))&&S.c!=+QS.get('c')){S.c=+QS.get('c');S.l='all'}
+if(!CFG.cls.includes(S.c)){S.c=CFG.cls[0];S.l='all'}
+const fixS=()=>{const L=subsOf(S.c);if(!L.includes(S.s)){S.s=S.s=='sci'?'phy':(S.s=='phy'||S.s=='bio')&&L.includes('sci')?'sci':L[0];S.l='all'}};fixS();
 if(APP&&(!S.schSet)){let n='';try{n=parent.eval("(S.cfg&&S.cfg.sname)||''")}catch(e){}S.sch=String(n||'')}
 const save=()=>LS.s('set',S);
 D.forEach((l,i)=>{l.i=i;l.b.forEach((b,j)=>{b.id=i+'.'+j;b.L=l})});
@@ -174,8 +179,11 @@ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 const seedShuf=(a,id)=>{let h=7;for(const c of id)h=(h*31+c.charCodeAt(0))>>>0;a=a.slice();for(let i=a.length-1;i>0;i--){h=(h*1103515245+12345)>>>0;const j=(h>>>8)%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 const opts=b=>b[0]=='m'?b.slice(1+1,6):b[0]=='f'?b.slice(2,5):[];
 const ansOf=b=>b[0]=='t'?(b[2]?tf(b)[0]:tf(b)[1]):b[2];
-const tf=b=>b.L.s=='eng'?['True','False']:['ఒప్పు','తప్పు'];
-const wq=b=>b.L.s=='eng'?`“${b[1]}” means …`:`“${b[1]}” అంటే?`;
+const tf=b=>b.L.s=='eng'?['True','False']:b.L.s=='hin'?['सही','गलत']:['ఒప్పు','తప్పు'];
+const nn=l=>l.n>100?'📝 ':l.n+'. ';/* 101+ = SA1 మోడల్ పేపర్ */
+/* “ఈ పాఠం…”, “కవి ఎవరు?” వంటి బిట్లు: చాలా పాఠాలు కలిపిన పేపర్‌లో పాఠం పేరు కూడా చూపాలి */
+const AMB=/(ఈ (పాఠ|కథ|గేయ|కవిత|పద్య|లేఖ|వ్యాస|యాత్ర|నాటిక)|^(పాఠం|కవి|రచయిత|కవయిత్రి|రచయిత్రి|ప్రక్రియ|మూలం|కథలో|పాఠంలో|కవితలో|గేయంలో|లేఖ)|\b(this|the) (poem|poet|author|story|lesson|narrator|speaker|text|play)\b|^(poet|author|theme|setting|narrator|rhyme scheme)|इस (पाठ|कविता|कहानी|गीत|दोहे)|^(लेखक|लेखिका|कवि|कवयित्री|पाठ|कविता|कहानी|यह पाठ))/i;
+const wq=b=>b.L.s=='eng'?`“${b[1]}” means …`:b.L.s=='hin'?`“${b[1]}” का अर्थ?`:`“${b[1]}” అంటే?`;
 const qText=b=>b[0]=='w'?wq(b):b[1];
 const gapH=(t,fill)=>esc(t).replace(/_{2,}/,`<span class="gap">${fill?esc(fill):'&nbsp;'}</span>`);
 const lessons=(c=S.c,s=S.s)=>D.filter(l=>l.c==c&&l.s==s);
@@ -185,10 +193,10 @@ function pool(ty=S.ty){const r=[];selLessons().forEach(l=>l.b.forEach(b=>{if(ty=
 const cntTy=(L,ty)=>L.reduce((n,l)=>n+l.b.filter(b=>ty=='a'||b[0]==ty||(ty=='j'&&b[0]=='w')).length,0);
 /* ---------- వాయిస్ ---------- */
 let VO=[];const loadV=()=>{try{VO=speechSynthesis.getVoices()}catch(e){}};if('speechSynthesis'in window){loadV();try{speechSynthesis.onvoiceschanged=loadV}catch(e){}}
-const isTe=t=>/[\u0C00-\u0C7F]/.test(t);
-function sayText(t){return String(t).replace(/_{2,}/g,isTe(t)?' ఖాళీ ':' dash ').replace(/×/g,isTe(t)||S.s=='mat'?' ఇంటూ ':' times ').replace(/÷/g,' భాగించు ').replace(/−/g,' మైనస్ ').replace(/(\d),(?=\d)/g,'$1').replace(/₹/g,' రూపాయలు ').replace(/[“”"•→|]/g,' ')}
+const isTe=t=>/[\u0C00-\u0C7F]/.test(t),isHi=t=>/[\u0900-\u097F]/.test(t);
+function sayText(t){return String(t).replace(/_{2,}/g,isTe(t)?' ఖాళీ ':isHi(t)?' खाली ':' dash ').replace(/×/g,isTe(t)||S.s=='mat'?' ఇంటూ ':' times ').replace(/÷/g,' భాగించు ').replace(/−/g,' మైనస్ ').replace(/(\d),(?=\d)/g,'$1').replace(/₹/g,' రూపాయలు ').replace(/[“”"•→|]/g,' ')}
 function speak(ts,done){if(!('speechSynthesis'in window)){done&&done();return}try{speechSynthesis.cancel()}catch(e){}
- ts=[].concat(ts).filter(Boolean);let k=0;const nx=()=>{if(k>=ts.length){done&&done();return}const t=sayText(ts[k++]);const u=new SpeechSynthesisUtterance(t);const te=isTe(t)||(S.s!='eng'&&!/[a-z]/i.test(t));u.lang=te?'te-IN':'en-IN';const v=VO.find(v=>v.lang.replace('_','-').startsWith(te?'te':'en-IN'))||(!te&&VO.find(v=>v.lang.startsWith('en')));if(v)u.voice=v;u.rate=.92;u.onend=nx;u.onerror=()=>{done&&done()};speechSynthesis.speak(u)};nx()}
+ ts=[].concat(ts).filter(Boolean);let k=0;const nx=()=>{if(k>=ts.length){done&&done();return}const t=sayText(ts[k++]);const u=new SpeechSynthesisUtterance(t);const plain=!/[a-z]/i.test(t);const g=isTe(t)?'te':isHi(t)?'hi':plain&&S.s=='hin'?'hi':plain&&S.s!='eng'?'te':'en';u.lang=g+'-IN';const v=VO.find(v=>v.lang.replace('_','-').startsWith(g+'-IN'))||VO.find(v=>v.lang.startsWith(g));if(v)u.voice=v;u.rate=.92;u.onend=nx;u.onerror=()=>{done&&done()};speechSynthesis.speak(u)};nx()}
 const hush=()=>{try{speechSynthesis.cancel()}catch(e){}};
 /* ---------- నావిగేషన్ ---------- */
 let STK=[],CUR=null;const EMB=(()=>{try{return window.top!==window}catch(e){return true}})();
@@ -200,20 +208,20 @@ function home(){STK=[];CUR=null;go(vHome)}
 function menu(o){$('#menu').classList.toggle('open',o);$('#shade').classList.toggle('open',o);if(o){drawMenu();const x=$('#menu .sel')||$('#menu button');x&&x.focus()}}
 function drawMenu(){let h=`<div class="mh"><span>📚 పాఠాలు</span><button class="hbtn" data-x="close" aria-label="మూసివేయి">✕</button></div>
 <button class="it" data-x="home"><span>🏠 హోమ్ / క్విజ్</span></button><button class="it" data-x="search"><span>🔎 బిట్లు వెతుకు</span></button><button class="it" data-x="paper"><span>🖨 బిట్ పేపర్ తయారీ</span></button><button class="it" data-x="hist"><span>🏆 నా ఫలితాలు</span></button>`;
- for(const s in SUB){h+=`<div class="grp">${S.c}వ తరగతి – ${SUB[s][1]} ${SUB[s][0]}</div>`;lessons(S.c,s).forEach(l=>{h+=`<button class="it ${S.s==s&&String(S.l)==String(l.n)?'sel':''}" data-l="${l.i}"><span>${l.n}. ${esc(l.t)}</span><span class="cnt">${l.b.length}</span></button>`})}
+ for(const s of subsOf(S.c)){h+=`<details ${S.s==s?'open':''}><summary class="grp">${SUB[s][1]} ${S.c}వ తరగతి – ${SUB[s][0]}</summary>`;lessons(S.c,s).forEach(l=>{h+=`<button class="it ${S.s==s&&String(S.l)==String(l.n)?'sel':''}" data-l="${l.i}"><span>${nn(l)}${esc(l.t)}</span><span class="cnt">${l.b.length}</span></button>`});h+='</details>'}
  $('#menu').innerHTML=h}
 $('#menu').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset.x;menu(false);if(x=='home')home();if(x=='search')go(vSearch);if(x=='paper')go(vPaperSet);if(x=='hist')go(vHist);if(b.dataset.l){const l=D[+b.dataset.l];S.c=l.c;S.s=l.s;S.l=String(l.n);S.ty='a';save();RP=0;go(vRead)}};
 $('#shade').onclick=()=>menu(false);$('#bMenu').onclick=()=>menu(!$('#menu').classList.contains('open'));$('#bHome').onclick=home;
 function vBtn(){const b=$('#bVoice');b.classList.toggle('on',!!S.voice);b.setAttribute('aria-pressed',!!S.voice);b.textContent=S.voice?'🔊':'🔇'}
 $('#bVoice').onclick=()=>{S.voice=!S.voice;save();vBtn();if(!S.voice)hush();else speak(['వాయిస్ ఆన్'])};
 /* ---------- హోమ్ ---------- */
-function lessonOptions(){const L=lessons();const g=e=>L.filter(l=>l.e==e).map(l=>`<option value="${l.n}">${l.n}. ${esc(l.t)}</option>`).join('');
+function lessonOptions(){const L=lessons();const g=e=>L.filter(l=>l.e==e).map(l=>`<option value="${l.n}">${nn(l)}${esc(l.t)}</option>`).join('');
  return `<option value="all">అన్ని పాఠాలు (${L.length})</option><option value="mo">📅 ఈ నెల పాఠాలు</option><option value="s1">సెమిస్టర్-1 పాఠాలు</option><option value="s2">సెమిస్టర్-2 పాఠాలు</option><optgroup label="సెమిస్టర్-1">${g(1)}</optgroup><optgroup label="సెమిస్టర్-2">${g(2)}</optgroup>`}
 function vHome(){const M=$('#main');const sv=LS.g('quiz',null);const all=D.filter(l=>l.c==S.c);
  if(S.l=='mo'&&!selLessons().length)S.l='all';
  M.innerHTML=`${sv&&sv.i<sv.k.length?`<div class="card resume"><div><b>⏸ ఆగిన క్విజ్ ఉంది</b><div class="info">${esc(sv.t)} • ${sv.i}/${sv.k.length} పూర్తి</div></div><button class="btn g" id="res">▶ కొనసాగించు</button></div>`:''}
- <div class="ctabs">${[3,4,5].map(c=>`<button class="ctab ${S.c==c?'sel':''}" data-c="${c}">${c}వ తరగతి</button>`).join('')}</div>
- <div class="card"><div class="subs">${Object.keys(SUB).map(s=>`<button class="sub ${S.s==s?'sel':''}" style="--c:${SUB[s][2]}" data-s="${s}"><i>${SUB[s][1]}</i>${SUB[s][0]}<small>${cntTy(lessons(S.c,s),'a')} బిట్లు</small></button>`).join('')}</div></div>
+ <div class="ctabs">${CFG.cls.map(c=>`<button class="ctab ${S.c==c?'sel':''}" data-c="${c}">${c}వ తరగతి</button>`).join('')}</div>
+ <div class="card"><div class="subs ${subsOf(S.c).length>4?'many':''}">${subsOf(S.c).map(s=>`<button class="sub ${S.s==s?'sel':''}" style="--c:${SUB[s][2]}" data-s="${s}"><i>${SUB[s][1]}</i>${SUB[s][0]}<small>${cntTy(lessons(S.c,s),'a')} బిట్లు</small></button>`).join('')}</div></div>
  <div class="card"><h2>1. పాఠాలు ఎంచుకోండి</h2><div class="row"><label class="f w">పాఠం / విభాగం<select id="les">${lessonOptions()}</select></label>
  <label class="f">బిట్ సంఖ్య నుండి<input type="number" id="fr" min="1" inputmode="numeric"></label><label class="f">వరకు<input type="number" id="to" min="1" inputmode="numeric"></label>
  <label class="f">ప్రశ్నలు<select id="cnt">${[10,15,20,25,30,50,0].map(n=>`<option value="${n}">${n||'అన్నీ'}</option>`).join('')}</select></label>
@@ -224,7 +232,7 @@ function vHome(){const M=$('#main');const sv=LS.g('quiz',null);const all=D.filte
  <p class="info center">మొత్తం ${D.reduce((n,l)=>n+l.b.length,0).toLocaleString('en-IN')} బిట్లు • ${D.length} పాఠాలు • ${S.c}వ తరగతిలో ${cntTy(all,'a').toLocaleString('en-IN')} బిట్లు</p>`;
  $('#les').value=S.l;if($('#les').selectedIndex<0){S.l='all';$('#les').value='all'}$('#cnt').value=S.n;$('#ord').value=S.ord;
  const md=()=>{const L=selLessons();$('#modes').innerHTML=['m','f','t','j','w','a'].map(t=>`<button class="mode ${S.ty==t?'sel':''}" data-t="${t}"><b>${TY[t][1]} ${TY[t][0]}</b><small>${TY[t][2]}</small><small>${cntTy(L,t)} ${t=='j'?'జతలు':'బిట్లు'}</small></button>`).join('');const n=pool().length;$('#fr').value=n?1:0;$('#to').value=n;$('#fr').max=$('#to').max=n;$('#start').disabled=$('#read').disabled=$('#cls').disabled=!n};md();
- $$('.ctab').forEach(b=>b.onclick=()=>{S.c=+b.dataset.c;S.l='all';save();vHome();$(`.ctab[data-c="${S.c}"]`).focus()});
+ $$('.ctab').forEach(b=>b.onclick=()=>{S.c=+b.dataset.c;S.l='all';fixS();save();vHome();$(`.ctab[data-c="${S.c}"]`).focus()});
  $$('.sub').forEach(b=>b.onclick=()=>{S.s=b.dataset.s;S.l='all';save();vHome();$(`.sub[data-s="${S.s}"]`).focus()});
  $('#les').onchange=e=>{S.l=e.target.value;save();md();if(!pool().length)toast('ఈ ఎంపికలో పాఠాలు లేవు – మరొకటి ఎంచుకోండి')};
  $('#cnt').onchange=e=>{S.n=+e.target.value;save()};$('#ord').onchange=e=>{S.ord=e.target.value;save()};
@@ -233,21 +241,21 @@ function vHome(){const M=$('#main');const sv=LS.g('quiz',null);const all=D.filte
  $('#start').onclick=()=>{let P=rng();if(!P.length)return;if(S.ty=='j')return startMatch(P,title());if(S.ord=='r')P=shuf(P);if(S.n)P=P.slice(0,S.n);startQuiz(P,S.ty,title())};
  $('#read').onclick=()=>{RP=0;go(vRead)};$('#cls').onclick=()=>openPres(rng());$('#pap').onclick=()=>go(vPaperSet);$('#sea').onclick=()=>go(vSearch);
  if($('#res'))$('#res').onclick=()=>resumeQuiz(sv)}
-function lesName(e){const o=e?{all:'All Lessons',mo:'This Month’s Lessons',s1:'Semester-1',s2:'Semester-2'}:{all:'అన్ని పాఠాలు',mo:'ఈ నెల పాఠాలు',s1:'సెమిస్టర్-1',s2:'సెమిస్టర్-2'};if(o[S.l])return o[S.l];const l=selLessons()[0];return l?`${l.n}. ${l.t}`:''}
+function lesName(e,h){const o=h?{all:'सभी पाठ',mo:'इस महीने के पाठ',s1:'सेमेस्टर-1',s2:'सेमेस्टर-2'}:e?{all:'All Lessons',mo:'This Month’s Lessons',s1:'Semester-1',s2:'Semester-2'}:{all:'అన్ని పాఠాలు',mo:'ఈ నెల పాఠాలు',s1:'సెమిస్టర్-1',s2:'సెమిస్టర్-2'};if(o[S.l])return o[S.l];const l=selLessons()[0];return l?`${nn(l)}${l.t}`:''}
 const title=()=>`${S.c}వ తరగతి ${SUB[S.s][0]} – ${lesName()} – ${TY[S.ty][0]}`;
 let tt;function toast(m){let t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';t.setAttribute('role','status');t.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#311b92;color:#fff;padding:10px 18px;border-radius:12px;z-index:60;max-width:90vw';document.body.append(t)}t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2600)}
 /* ---------- చదువు ---------- */
 let RP=0,RA=false;const PER=50;
-const bitTag=b=>b[0]=='m'&&b[6]?' <span class="tag">📒 వర్క్‌బుక్</span>':'';
+const bitTag=b=>b[0]=='m'&&b[6]?` <span class="tag">${CFG.wb}</span>`:'';
 function bitHtml(b,no,withLes){let o='';const A=opts(b);let an;
  if(b[0]=='m'||b[0]=='f'){const Z=seedShuf(A,b.id);o=`<ol>${Z.map((x,i)=>`<li>(${LET[i]}) ${esc(x)}</li>`).join('')}</ol>`;an=`జవాబు: (${LET[Z.indexOf(b[2])]}) ${esc(b[2])}`}
  else if(b[0]=='t'){an=b[2]?`✔ ${tf(b)[0]}`:`✘ ${tf(b)[1]} – ${esc(b[3])}`}
  else an=`= ${esc(b[2])}`;
- return `<div class="bit" data-id="${b.id}"><span class="no">${no}</span><div class="bd">${withLes?`<div class="info">${b.L.c}వ తరగతి • ${SUB[b.L.s][0]} • ${b.L.n}. ${esc(b.L.t)}</div>`:''}<div class="q">${b[0]=='w'?esc(b[1]):gapH(b[1])}${b[0]=='t'?` <span class="info">(${tf(b).join(' / ')})</span>`:''}${bitTag(b)}</div>${o}<div class="an ${b[0]=='t'&&!b[2]?'n':''}">${an}</div></div><div class="bt"><button class="ib" data-a="s" aria-label="వినిపించు">🔊</button><button class="ib" data-a="e" aria-label="జవాబు చూపు">👁</button></div></div>`}
-const secName=(t,s=S.s)=>s=='eng'?TY[t][3]:TY[t][0];
+ return `<div class="bit" data-id="${b.id}"><span class="no">${no}</span><div class="bd">${withLes?`<div class="info">${b.L.c}వ తరగతి • ${SUB[b.L.s][0]} • ${nn(b.L)}${esc(b.L.t)}</div>`:''}<div class="q">${b[0]=='w'?esc(b[1]):gapH(b[1])}${b[0]=='t'?` <span class="info">(${tf(b).join(' / ')})</span>`:''}${bitTag(b)}</div>${o}<div class="an ${b[0]=='t'&&!b[2]?'n':''}">${an}</div></div><div class="bt"><button class="ib" data-a="s" aria-label="వినిపించు">🔊</button><button class="ib" data-a="e" aria-label="జవాబు చూపు">👁</button></div></div>`}
+const secName=(t,s=S.s)=>s=='eng'?TY[t][3]:s=='hin'?TY[t][4]:TY[t][0];
 function bitClicks(root){root.onclick=e=>{const b=e.target.closest('.ib');if(!b)return;const el=b.closest('.bit'),[i,j]=el.dataset.id.split('.');const B=D[i].b[j];if(b.dataset.a=='e'){el.classList.toggle('show')}else{const sh=el.classList.contains('show')||RA;speak([qText(B)].concat(sh?[B[0]=='t'?ansOf(B)+(B[2]?'':'. '+B[3]):ansOf(B)]:[]))}}}
 function vRead(){const P=pool();const n=Math.ceil(P.length/PER);RP=Math.max(0,Math.min(RP,n-1));const pg=P.slice(RP*PER,RP*PER+PER);let h='',ll=null,lt=null;
- pg.forEach((b,i)=>{if(b.L!==ll){ll=b.L;lt=null;h+=`<div class="les">📖 పాఠం ${b.L.n}. ${esc(b.L.t)}</div>`}if(b[0]!=lt){lt=b[0];h+=`<div class="sec">${TY[lt][1]} ${secName(lt)}</div>`}h+=bitHtml(b,RP*PER+i+1)});
+ pg.forEach((b,i)=>{if(b.L!==ll){ll=b.L;lt=null;h+=`<div class="les">📖 పాఠం ${nn(b.L)}${esc(b.L.t)}</div>`}if(b[0]!=lt){lt=b[0];h+=`<div class="sec">${TY[lt][1]} ${secName(lt)}</div>`}h+=bitHtml(b,RP*PER+i+1)});
  const nav=n>1?`<div class="pg"><button class="btn w" data-p="-1" ${RP?'':'disabled'}>◀ ముందు</button><b>${RP+1} / ${n}</b><button class="btn w" data-p="1" ${RP<n-1?'':'disabled'}>తర్వాత ▶</button></div>`:'';
  $('#main').innerHTML=`<div class="card"><h2>${S.c}వ తరగతి – ${SUB[S.s][0]}</h2><div class="row"><label class="f w">పాఠం<select id="les">${lessonOptions()}</select></label><label class="f w">బిట్ రకం<select id="rty">${['a','m','f','t','w'].map(t=>`<option value="${t}">${TY[t][1]} ${TY[t][0]}</option>`).join('')}</select></label></div></div>
  <div class="bar2"><button class="btn g" id="all" aria-pressed="${RA}">${RA?'🙈 జవాబులు దాచు':'👁 అన్ని జవాబులు చూపు'}</button><button class="btn o" id="qz">▶ క్విజ్</button><button class="btn w" id="cl">📽️</button></div>
@@ -258,7 +266,7 @@ function vRead(){const P=pool();const n=Math.ceil(P.length/PER);RP=Math.max(0,Ma
  $('#qz').onclick=()=>{let q=pool();if(!q.length)return;if(S.ty=='j')return startMatch(q,title());q=shuf(q).slice(0,S.n||q.length);startQuiz(q,S.ty,title())};$('#cl').onclick=()=>openPres(P.slice(RP*PER));
  $$('[data-p]').forEach(b=>b.onclick=()=>{RP+=+b.dataset.p;vRead();window.scrollTo(0,0)});bitClicks($('#list'))}
 /* ---------- వెతుకు ---------- */
-let SQ='';function vSearch(){$('#main').innerHTML=`<div class="card"><h2>🔎 బిట్లు వెతుకు</h2><label class="f w">పదం టైప్ చేయండి (తెలుగు / English)<input type="search" id="sq" placeholder="ఉదా: సాధన, Raju, చుట్టుకొలత"></label><p class="info" id="si"></p></div><div id="list" class="showall"></div>`;
+let SQ='';function vSearch(){$('#main').innerHTML=`<div class="card"><h2>🔎 బిట్లు వెతుకు</h2><label class="f w">పదం టైప్ చేయండి (తెలుగు / English)<input type="search" id="sq" placeholder="${CFG.ex}"></label><p class="info" id="si"></p></div><div id="list" class="showall"></div>`;
  const q=$('#sq');q.value=SQ;const run=()=>{SQ=q.value;const k=SQ.trim().toLowerCase();const o=$('#list');if(k.length<2){o.innerHTML='';$('#si').textContent='కనీసం 2 అక్షరాలు టైప్ చేయండి.';return}const r=[];let n=0;for(const l of D)for(const b of l.b){if(b.slice(1).some(x=>typeof x=='string'&&x.toLowerCase().includes(k))||l.t.toLowerCase().includes(k)){n++;if(r.length<100)r.push(b)}}$('#si').textContent=n?`${n} బిట్లు దొరికాయి${n>100?' (మొదటి 100 చూపిస్తున్నాం)':''}`:'ఏమీ దొరకలేదు – వేరే పదంతో ప్రయత్నించండి.';o.innerHTML=r.map((b,i)=>bitHtml(b,i+1,true)).join('')};let t;q.oninput=()=>{clearTimeout(t);t=setTimeout(run,250)};run();bitClicks($('#list'));q.focus()}
 /* ---------- క్విజ్ ---------- */
 let Q=null;
@@ -268,7 +276,7 @@ function resumeQuiz(v){const P=v.k.map(id=>{const [i,j]=id.split('.');return D[i
 function quizOpts(b){if(b[0]=='t')return tf(b);if(b[0]=='w'){const all=[...new Set(b.L.b.filter(x=>x[0]=='w'&&x[2]!=b[2]).map(x=>x[2]))];let w=shuf(all).slice(0,3);if(w.length<3){const more=[...new Set(D.filter(l=>l.s==b.L.s&&l.c==b.L.c).flatMap(l=>l.b.filter(x=>x[0]=='w').map(x=>x[2])))].filter(x=>x!=b[2]&&!w.includes(x));w=w.concat(shuf(more).slice(0,3-w.length))}return shuf([b[2],...w])}return shuf(opts(b))}
 function vQuiz(){const b=Q.P[Q.i];if(!b)return vResult();const O=quizOpts(b),right=ansOf(b);
  $('#main').innerHTML=`<div class="card"><div class="qtop"><span>ప్రశ్న ${Q.i+1} / ${Q.P.length}</span><span class="tag">${TY[b[0]][1]} ${secName(b[0],b.L.s)}</span><span>✔ ${Q.ok} &nbsp; ✘ ${Q.wr.length}</span></div><div class="bar"><i style="width:${Q.i/Q.P.length*100}%"></i></div>
- <div class="info center">${b.L.n}. ${esc(b.L.t)}</div><div class="qq" id="qq">${gapH(qText(b))}</div><div class="center"><button class="ib" id="sp" aria-label="ప్రశ్న వినిపించు">🔊</button></div>
+ <div class="info center">${nn(b.L)}${esc(b.L.t)}</div><div class="qq" id="qq">${gapH(qText(b))}</div><div class="center"><button class="ib" id="sp" aria-label="ప్రశ్న వినిపించు">🔊</button></div>
  <div class="opts">${O.map((x,i)=>`<button class="opt" data-i="${i}"><span class="k">${b[0]=='t'?(i?'✘':'✔'):LET[i]}</span><span>${esc(x)}</span></button>`).join('')}</div><div class="fb" id="fb" role="status"></div><div class="center"><button class="btn o" id="nx" hidden>తర్వాత ▶</button></div></div>
  <div class="center"><button class="btn w" id="end">⏹ ముగించు</button></div>`;
  const say=()=>speak([qText(b)].concat(b[0]=='t'?[]:O));$('#sp').onclick=say;if(S.voice)say();
@@ -284,7 +292,7 @@ function vResult(){LS.x('quiz');const n=Q.P.length,p=n?Math.round(Q.ok/n*100):0;
 let MM=null;function groups5(P){const g=[];let left=P.slice();while(left.length>=2){const s=[],m=new Set(),k=new Set(),rest=[];const L=left[0].L;for(const b of left){if(s.length<5&&b.L===L&&!m.has(b[2])&&!k.has(b[1])){s.push(b);m.add(b[2]);k.add(b[1])}else rest.push(b)}if(s.length>=3)g.push(s);left=rest;if(s.length<1)break}return g}
 function startMatch(P,t){const by=new Map();P.forEach(b=>{if(!by.has(b.L))by.set(b.L,[]);by.get(b.L).push(b)});let g=[];by.forEach(v=>g.push(...groups5(v)));if(!g.length){g=groups5(pool('j'))}if(!g.length){toast('జతలు సరిపోవు – ఎక్కువ పాఠాలు ఎంచుకోండి');return}if(S.ord=='r')g=shuf(g);if(S.n)g=g.slice(0,Math.max(1,Math.round(S.n/5)));MM={g,i:0,ok:0,tot:0,t};go(vMatch)}
 function vMatch(){const s=MM.g[MM.i];if(!s){const n=MM.tot;const H=LS.g('hist',[]);H.unshift({t:MM.t,ok:MM.ok,n,d:Date.now()});LS.s('hist',H.slice(0,40));$('#main').innerHTML=`<div class="card center"><h2>${esc(MM.t)}</h2><div class="res">${MM.ok} / ${n}</div><p>మొదటిసారే సరిగా కలిపినవి</p><div class="acts"><button class="btn g" id="nw">🏠 హోమ్</button></div></div>`;$('#nw').onclick=home;return}
- const R=shuf(s);$('#main').innerHTML=`<div class="card"><div class="qtop"><span>పట్టిక ${MM.i+1} / ${MM.g.length}</span><span class="tag">🔗 ${secName('j',s[0].L.s)}</span></div><div class="info center">${s[0].L.n}. ${esc(s[0].L.t)}</div><p class="center info">ఎడమ పదం నొక్కి, తర్వాత సరైన అర్థం నొక్కండి</p><div class="mg">${s.map((b,i)=>`<button class="mi" data-l="${i}">${i+1}. ${esc(b[1])}</button><button class="mi" data-r="${i}">${LET[i]||'E'}) ${esc(R[i][2])}</button>`).join('')}</div><div class="fb" id="fb" role="status"></div><div class="center"><button class="btn o" id="nx" hidden>తర్వాత ▶</button></div></div><div class="center"><button class="btn w" id="end">⏹ ముగించు</button></div>`;
+ const R=shuf(s);$('#main').innerHTML=`<div class="card"><div class="qtop"><span>పట్టిక ${MM.i+1} / ${MM.g.length}</span><span class="tag">🔗 ${secName('j',s[0].L.s)}</span></div><div class="info center">${nn(s[0].L)}${esc(s[0].L.t)}</div><p class="center info">ఎడమ పదం నొక్కి, తర్వాత సరైన అర్థం నొక్కండి</p><div class="mg">${s.map((b,i)=>`<button class="mi" data-l="${i}">${i+1}. ${esc(b[1])}</button><button class="mi" data-r="${i}">${LET[i]||'E'}) ${esc(R[i][2])}</button>`).join('')}</div><div class="fb" id="fb" role="status"></div><div class="center"><button class="btn o" id="nx" hidden>తర్వాత ▶</button></div></div><div class="center"><button class="btn w" id="end">⏹ ముగించు</button></div>`;
  let cur=null,left=s.length;const miss=new Set();$('.mg').onclick=e=>{const b=e.target.closest('.mi');if(!b||b.classList.contains('ok'))return;if(b.dataset.l!=null){$$('.mi.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');cur=+b.dataset.l;if(S.voice)speak([s[cur][1]]);return}if(cur==null){toast('ముందు ఎడమ వైపు పదం నొక్కండి');return}const l=$(`[data-l="${cur}"]`);if(R[+b.dataset.r]===s[cur]){l.classList.remove('sel');l.classList.add('ok');b.classList.add('ok');MM.tot++;if(!miss.has(cur))MM.ok++;$('#fb').className='fb ok';$('#fb').textContent='🎉 సరైన జత!';cur=null;if(!--left){MM.i++;$('#nx').hidden=false;$('#nx').textContent=MM.i<MM.g.length?'తర్వాత ▶':'🏆 ఫలితం చూడు';$('#nx').focus()}}else{miss.add(cur);b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),600);$('#fb').className='fb bad';$('#fb').textContent='❌ మళ్ళీ ప్రయత్నించు'}};
  $('#nx').onclick=()=>{vMatch();window.scrollTo(0,0)};$('#end').onclick=()=>{MM.g=MM.g.slice(0,MM.i);if(MM.tot)vMatch();else home()}}
 /* ---------- ఫలితాలు ---------- */
@@ -293,7 +301,7 @@ function vHist(){const H=LS.g('hist',[]);$('#main').innerHTML=`<div class="card"
 let PR=null,PT=0;function openPres(P){if(!P||!P.length)return;PR={P,i:0,a:false,auto:false};$('#pres').classList.add('on');drawPres()}
 function closePres(){clearTimeout(PT);if(PR){PR=null;hush()}$('#pres').classList.remove('on')}
 function drawPres(){const b=PR.P[PR.i],Z=(b[0]=='m'||b[0]=='f')?seedShuf(opts(b),b.id):[];const sg=LS.g('gap',5);
- $('#pres').innerHTML=`<div class="pt"><span>${b.L.c}వ తరగతి ${SUB[b.L.s][0]} – ${b.L.n}. ${esc(b.L.t)}</span><span style="white-space:nowrap">${PR.i+1} / ${PR.P.length}</span><button class="hbtn" data-k="x" aria-label="మూసివేయి">✕</button></div><div class="pc"><div class="pq">${gapH(qText(b),PR.a&&b[0]=='f'?b[2]:'')}${b[0]=='t'?`<div class="info">(${tf(b).join(' / ')})</div>`:''}</div>${Z.length?`<div class="po">${Z.map((x,i)=>`<div>(${LET[i]}) ${esc(x)}</div>`).join('')}</div>`:''}<div class="pa">${PR.a?(b[0]=='t'?(b[2]?'✔ ':'✘ ')+esc(ansOf(b))+(b[2]?'':' – '+esc(b[3])):'✅ '+(Z.length?`(${LET[Z.indexOf(b[2])]}) `:'')+esc(b[2])):''}</div></div>
+ $('#pres').innerHTML=`<div class="pt"><span>${b.L.c}వ తరగతి ${SUB[b.L.s][0]} – ${nn(b.L)}${esc(b.L.t)}</span><span style="white-space:nowrap">${PR.i+1} / ${PR.P.length}</span><button class="hbtn" data-k="x" aria-label="మూసివేయి">✕</button></div><div class="pc"><div class="pq">${gapH(qText(b),PR.a&&b[0]=='f'?b[2]:'')}${b[0]=='t'?`<div class="info">(${tf(b).join(' / ')})</div>`:''}</div>${Z.length?`<div class="po">${Z.map((x,i)=>`<div>(${LET[i]}) ${esc(x)}</div>`).join('')}</div>`:''}<div class="pa">${PR.a?(b[0]=='t'?(b[2]?'✔ ':'✘ ')+esc(ansOf(b))+(b[2]?'':' – '+esc(b[3])):'✅ '+(Z.length?`(${LET[Z.indexOf(b[2])]}) `:'')+esc(b[2])):''}</div></div>
  <div class="pb"><button class="btn w" data-k="p">◀</button><button class="btn g" data-k="a">${PR.a?'తర్వాత ▶':'👁 జవాబు'}</button><button class="btn w" data-k="n">▶</button><button class="btn w" data-k="s" aria-label="వినిపించు">🔊</button><button class="btn o" data-k="u">${PR.auto?'⏸ ఆపు':'▶ ఆటో'}</button><select id="gp" aria-label="విరామం" style="width:auto">${[3,5,8,12].map(x=>`<option value="${x}" ${x==sg?'selected':''}>${x} సె.</option>`).join('')}</select></div>`;
  $('#gp').onchange=e=>LS.s('gap',+e.target.value)}
 function presSay(done){const b=PR.P[PR.i];speak(PR.a?[ansOf(b),b[0]=='t'&&!b[2]?b[3]:'']:[qText(b)].concat(b[0]=='m'||b[0]=='f'?seedShuf(opts(b),b.id):[]),done)}
@@ -302,26 +310,25 @@ function auto(){clearTimeout(PT);if(PR&&PR.auto)PT=setTimeout(()=>presStep('a'),
 $('#pres').onclick=e=>{const b=e.target.closest('[data-k]');if(b)presStep(b.dataset.k)};
 /* ---------- బిట్ పేపర్ ---------- */
 let PP=Object.assign({m:10,f:5,t:5,j:1,w:0,key:true},LS.g('pp',{}));
-function vPaperSet(){$('#main').innerHTML=`<div class="card"><h2>🖨 బిట్ పేపర్ తయారీ</h2><div class="row"><label class="f">తరగతి<select id="pc">${[3,4,5].map(c=>`<option value="${c}">${c}వ తరగతి</option>`).join('')}</select></label><label class="f">సబ్జెక్టు<select id="ps">${Object.keys(SUB).map(s=>`<option value="${s}">${SUB[s][0]}</option>`).join('')}</select></label><label class="f w">పాఠం<select id="les">${lessonOptions()}</select></label><label class="f w">పాఠశాల పేరు<input type="text" id="sch" maxlength="80" placeholder="మీ పాఠశాల పేరు"></label></div></div>
+function vPaperSet(){$('#main').innerHTML=`<div class="card"><h2>🖨 బిట్ పేపర్ తయారీ</h2><div class="row"><label class="f">తరగతి<select id="pc">${CFG.cls.map(c=>`<option value="${c}">${c}వ తరగతి</option>`).join('')}</select></label><label class="f">సబ్జెక్టు<select id="ps">${subsOf(S.c).map(s=>`<option value="${s}">${SUB[s][0]}</option>`).join('')}</select></label><label class="f w">పాఠం<select id="les">${lessonOptions()}</select></label><label class="f w">పాఠశాల పేరు<input type="text" id="sch" maxlength="80" placeholder="మీ పాఠశాల పేరు"></label></div></div>
  <div class="card"><h2>ఎన్ని బిట్లు?</h2><div class="chk">${['m','f','t','j','w'].map(t=>`<label class="f">${TY[t][1]} ${TY[t][0]}${t=='j'?' (5 జతల పట్టికలు)':''}<input type="number" min="0" max="${t=='j'?5:50}" id="n${t}" value="${PP[t]}" inputmode="numeric"></label>`).join('')}</div><p><label><input type="checkbox" id="pk" ${PP.key?'checked':''} style="width:22px;height:22px;vertical-align:middle"> జవాబుల పత్రం కూడా (వేరే పేజీలో)</label></p><button class="btn o big" id="mk">📄 పేపర్ తయారు చేయి</button></div>`;
  $('#pc').value=S.c;$('#ps').value=S.s;$('#les').value=S.l;$('#sch').value=S.sch;
- $('#pc').onchange=e=>{S.c=+e.target.value;S.l='all';save();vPaperSet()};$('#ps').onchange=e=>{S.s=e.target.value;S.l='all';save();vPaperSet()};$('#les').onchange=e=>{S.l=e.target.value;save()};$('#sch').oninput=e=>{S.sch=e.target.value;S.schSet=1;save()};
+ $('#pc').onchange=e=>{S.c=+e.target.value;S.l='all';fixS();save();vPaperSet()};$('#ps').onchange=e=>{S.s=e.target.value;S.l='all';save();vPaperSet()};$('#les').onchange=e=>{S.l=e.target.value;save()};$('#sch').oninput=e=>{S.sch=e.target.value;S.schSet=1;save()};
  $('#mk').onclick=()=>{['m','f','t','j','w'].forEach(t=>PP[t]=Math.max(0,Math.min(t=='j'?5:50,+$('#n'+t).value||0)));PP.key=$('#pk').checked;LS.s('pp',PP);if(!selLessons().length){toast('ఈ ఎంపికలో పాఠాలు లేవు');return}if(!(PP.m+PP.f+PP.t+PP.j+PP.w)){toast('కనీసం ఒక రకం బిట్లు ఇవ్వండి');return}go(vPaper)}}
-function vPaper(){const E=S.s=='eng',RO=['I','II','III','IV','V'];let sec=0,h='',key='',tot=0,no=0;const wUsed=new Set();
- const head=(t,m)=>`<h3><span>${RO[sec++]}. ${E?{m:'Choose the correct answer and write the letter in the brackets.',f:'Fill in the blanks.',t:'Write True or False.',j:'Match the following.',w:'Write the meanings.'}[t]:{m:'సరైన జవాబు గుర్తించి బ్రాకెట్‌లో రాయండి.',f:'ఖాళీలు పూరించండి.',t:'ఒప్పు / తప్పు రాయండి.',j:'జతపరచండి.',w:'అర్థాలు రాయండి.'}[t]}</span><span>${m} × 1 = ${m}</span></h3>`;
+function vPaper(){const E=S.s=='eng',H=S.s=='hin',many=selLessons().length>1,lx=b=>many&&AMB.test(b[1])?` <i>(${esc(b.L.t)})</i>`:'',RO=['I','II','III','IV','V'];let sec=0,h='',key='',tot=0,no=0;const wUsed=new Set();
+ const head=(t,m)=>`<h3><span>${RO[sec++]}. ${E?{m:'Choose the correct answer and write the letter in the brackets.',f:'Fill in the blanks.',t:'Write True or False.',j:'Match the following.',w:'Write the meanings.'}[t]:H?{m:'सही उत्तर चुनकर कोष्ठक में लिखिए।',f:'रिक्त स्थानों की पूर्ति कीजिए।',t:'सही / गलत लिखिए।',j:'जोड़ी मिलाइए।',w:'अर्थ लिखिए।'}[t]:{m:'సరైన జవాబు గుర్తించి బ్రాకెట్‌లో రాయండి.',f:'ఖాళీలు పూరించండి.',t:'ఒప్పు / తప్పు రాయండి.',j:'జతపరచండి.',w:'అర్థాలు రాయండి.'}[t]}</span><span>${m} × 1 = ${m}</span></h3>`;
  const row=(q,x='')=>`<div class="pi"><span>${++no}.</span><div>${q}${x}</div></div>`;
- const m=shuf(pool('m')).slice(0,PP.m);if(m.length){tot+=m.length;h+=head('m',m.length);const s0=RO[sec-1];key+=`<b>${s0}.</b><div class="kg">`;m.forEach(b=>{const Z=shuf(opts(b));h+=row(`<span class="br">(&nbsp;&nbsp;&nbsp;&nbsp;)</span>${gapP(b[1])}`,`<div class="po2">${Z.map((x,i)=>`<span>(${LET[i]}) ${esc(x)}</span>`).join('')}</div>`);key+=`<span>${no}. (${LET[Z.indexOf(b[2])]}) ${esc(b[2])}</span>`});key+='</div>'}
- const f=shuf(pool('f')).slice(0,PP.f);if(f.length){tot+=f.length;h+=head('f',f.length);key+=`<b>${RO[sec-1]}.</b><div class="kg">`;f.forEach(b=>{h+=row(gapP(b[1])+` &nbsp;<span>[ ${shuf(opts(b)).map(esc).join(' , ')} ]</span>`);key+=`<span>${no}. ${esc(b[2])}</span>`});key+='</div>'}
- const t=shuf(pool('t')).slice(0,PP.t);if(t.length){tot+=t.length;h+=head('t',t.length);key+=`<b>${RO[sec-1]}.</b><div class="kg">`;t.forEach(b=>{h+=row(`<span class="br">(&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)</span>${esc(b[1])}`);key+=`<span>${no}. ${esc(ansOf(b))}${b[2]?'':' – '+esc(b[3])}</span>`});key+='</div>'}
+ const m=shuf(pool('m')).slice(0,PP.m);if(m.length){tot+=m.length;h+=head('m',m.length);const s0=RO[sec-1];key+=`<b>${s0}.</b><div class="kg">`;m.forEach(b=>{const Z=shuf(opts(b));h+=row(`<span class="br">(&nbsp;&nbsp;&nbsp;&nbsp;)</span>${gapP(b[1])}${lx(b)}`,`<div class="po2">${Z.map((x,i)=>`<span>(${LET[i]}) ${esc(x)}</span>`).join('')}</div>`);key+=`<span>${no}. (${LET[Z.indexOf(b[2])]}) ${esc(b[2])}</span>`});key+='</div>'}
+ const f=shuf(pool('f')).slice(0,PP.f);if(f.length){tot+=f.length;h+=head('f',f.length);key+=`<b>${RO[sec-1]}.</b><div class="kg">`;f.forEach(b=>{h+=row(gapP(b[1])+lx(b)+` &nbsp;<span>[ ${shuf(opts(b)).map(esc).join(' , ')} ]</span>`);key+=`<span>${no}. ${esc(b[2])}</span>`});key+='</div>'}
+ const t=shuf(pool('t')).slice(0,PP.t);if(t.length){tot+=t.length;h+=head('t',t.length);key+=`<b>${RO[sec-1]}.</b><div class="kg">`;t.forEach(b=>{h+=row(`<span class="br">(&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)</span>${esc(b[1])}${lx(b)}`);key+=`<span>${no}. ${esc(ansOf(b))}${b[2]?'':' – '+esc(b[3])}</span>`});key+='</div>'}
  if(PP.j){const g=shuf(selLessons().flatMap(l=>groups5(shuf(l.b.filter(b=>b[0]=='w'))))).filter(x=>x.length==5).slice(0,PP.j);if(g.length){tot+=g.length*5;h+=head('j',g.length*5);key+=`<b>${RO[sec-1]}.</b><div class="kg">`;g.forEach(s=>{const R=shuf(s);h+=`<div class="pi"><div><table>${s.map((b,i)=>{wUsed.add(b.id);return `<tr><td>${no+i+1}. ${esc(b[1])}</td><td style="width:60px">(&nbsp;&nbsp;&nbsp;&nbsp;)</td><td>${'ABCDE'[i]}) ${esc(R[i][2])}</td></tr>`}).join('')}</table></div></div>`;s.forEach((b,i)=>key+=`<span>${no+i+1}. (${'ABCDE'[R.indexOf(b)]}) ${esc(b[2])}</span>`);no+=5});key+='</div>'}}
  const w=shuf(pool('w').filter(b=>!wUsed.has(b.id))).slice(0,PP.w);if(w.length){tot+=w.length;h+=head('w',w.length);key+=`<b>${RO[sec-1]}.</b><div class="kg">`;w.forEach(b=>{h+=row(`${esc(b[1])} = ______________________`);key+=`<span>${no}. ${esc(b[2])}</span>`});key+='</div>'}
  $('#main').innerHTML=`<div class="noprint bar2"><button class="btn o" id="pr">🖨 ప్రింట్ / PDF</button><button class="btn g" id="nw">🔀 కొత్త పేపర్</button><button class="btn w" id="ed">✏️ మార్చు</button></div>
- <div class="paper"><div class="ph"><b>${esc(S.sch)}</b></div><h2>${E?'Bit Paper':'బిట్ పేపర్'} – ${S.c}${E?'':'వ తరగతి'} ${E?'(Class '+S.c+') ':''}${SUB[S.s][0]}</h2><div class="ph">${esc(lesName(E))}</div><div class="pl"><span>${E?'Name':'పేరు'}: ________________________</span><span>${E?'Roll No':'రోల్ నం'}: ______</span><span>${E?'Date':'తేదీ'}: ____________</span><span>${E?'Marks':'మార్కులు'}: ______ / ${tot}</span></div>${h}${PP.key?`<div class="key"><h2>${E?'Answer Key':'జవాబుల పత్రం'}</h2><div class="ph">${E?'Class '+S.c:S.c+'వ తరగతి'} ${SUB[S.s][0]} – ${esc(lesName(E))}</div>${key}</div>`:''}</div>`;
- const pl=$('.paper h2');if(E)pl.textContent=`Bit Paper – Class ${S.c} English`;
+ <div class="paper"><div class="ph"><b>${esc(S.sch)}</b></div><h2>${E?`Bit Paper – Class ${S.c} English`:H?`बिट पेपर – कक्षा ${S.c} हिंदी`:`బిట్ పేపర్ – ${S.c}వ తరగతి ${SUB[S.s][0]}`}</h2><div class="ph">${esc(lesName(E,H))}</div><div class="pl"><span>${E?'Name':H?'नाम':'పేరు'}: ________________________</span><span>${E?'Roll No':H?'अनुक्रमांक':'రోల్ నం'}: ______</span><span>${E?'Date':H?'दिनांक':'తేదీ'}: ____________</span><span>${E?'Marks':H?'अंक':'మార్కులు'}: ______ / ${tot}</span></div>${h}${PP.key?`<div class="key"><h2>${E?'Answer Key':H?'उत्तर पत्र':'జవాబుల పత్రం'}</h2><div class="ph">${E?'Class '+S.c:H?'कक्षा '+S.c:S.c+'వ తరగతి'} ${SUB[S.s][0]} – ${esc(lesName(E,H))}</div>${key}</div>`:''}</div>`;
  $('#pr').onclick=()=>window.print();$('#nw').onclick=()=>vPaper();$('#ed').onclick=()=>back()}
 const gapP=t=>esc(t).replace(/_{2,}/,'______________');
 /* ---------- రిమోట్ / కీబోర్డ్ ---------- */
-function moveFocus(k){const root=$('#menu').classList.contains('open')?$('#menu'):$('#pres').classList.contains('on')?$('#pres'):document.body;const F=$$('button,select,input,a[href]',root).filter(x=>!x.disabled&&!x.hidden&&x.offsetParent!==null&&(root!==document.body||!x.closest('#menu')));const a=document.activeElement;if(!F.includes(a)){F[0]&&F[0].focus();return}const r=a.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;let best=null,bd=1e9;F.forEach(x=>{if(x===a)return;const q=x.getBoundingClientRect(),dx=q.left+q.width/2-cx,dy=q.top+q.height/2-cy;let p,s;if(k=='ArrowDown'){p=dy;s=Math.abs(dx)}else if(k=='ArrowUp'){p=-dy;s=Math.abs(dx)}else if(k=='ArrowRight'){p=dx;s=Math.abs(dy)*3}else{p=-dx;s=Math.abs(dy)*3}if(p<6)return;const d=p+s*1.2;if(d<bd){bd=d;best=x}});if(best){best.focus();best.scrollIntoView({block:'center',behavior:'smooth'})}}
+function moveFocus(k){const root=$('#menu').classList.contains('open')?$('#menu'):$('#pres').classList.contains('on')?$('#pres'):document.body;const F=$$('button,select,input,summary,a[href]',root).filter(x=>!x.disabled&&!x.hidden&&x.offsetParent!==null&&(root!==document.body||!x.closest('#menu')));const a=document.activeElement;if(!F.includes(a)){F[0]&&F[0].focus();return}const r=a.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;let best=null,bd=1e9;F.forEach(x=>{if(x===a)return;const q=x.getBoundingClientRect(),dx=q.left+q.width/2-cx,dy=q.top+q.height/2-cy;let p,s;if(k=='ArrowDown'){p=dy;s=Math.abs(dx)}else if(k=='ArrowUp'){p=-dy;s=Math.abs(dx)}else if(k=='ArrowRight'){p=dx;s=Math.abs(dy)*3}else{p=-dx;s=Math.abs(dy)*3}if(p<6)return;const d=p+s*1.2;if(d<bd){bd=d;best=x}});if(best){best.focus();best.scrollIntoView({block:'center',behavior:'smooth'})}}
 document.addEventListener('keydown',e=>{if(APP&&(e.key=='Escape'||e.key=='Backspace'))return;/* యాప్ బ్యాక్ చూసుకుంటుంది (rvBack) */const a=document.activeElement,typing=a&&/INPUT|SELECT|TEXTAREA/.test(a.tagName)&&a.type!='checkbox';const pres=$('#pres').classList.contains('on');
  if(e.key=='Escape'){e.preventDefault();if(pres)closePres();else menu(!$('#menu').classList.contains('open'));return}
  if(pres){if(typing)return;const m={ArrowRight:'n',ArrowDown:'n',PageDown:'n',ArrowLeft:'p',ArrowUp:'p',PageUp:'p',Enter:'a',' ':'a'}[e.key];if(m){e.preventDefault();presStep(m)}return}
