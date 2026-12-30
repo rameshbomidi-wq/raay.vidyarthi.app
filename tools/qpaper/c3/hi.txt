@@ -1,0 +1,186 @@
+@te1
+U|M|కవి తెలుగు తల్లిని కల్పవల్లితో ఎందుకు పోల్చారు?|కోరిన కోర్కెలు తీర్చే తల్లి కాబట్టి|చెట్లు ఎక్కువగా ఉన్నాయి కాబట్టి|చంద్రుడు కనిపిస్తాడు కాబట్టి|మేడలు ఎక్కువగా ఉన్నాయి కాబట్టి
+N|H|“తోటలో జామ, సపోట, మామిడి చెట్లు ఉన్నాయి.” ఈ వాక్యంలో ఎన్ని స్వల్ప విరామాలు, ఎన్ని పూర్ణ విరామాలు ఉన్నాయి?|2 స్వల్ప, 1 పూర్ణ|1 స్వల్ప, 2 పూర్ణ|3 స్వల్ప, 1 పూర్ణ|2 స్వల్ప, 2 పూర్ణ
+A|M|“రవి పుస్తకం పెన్ను పలక కొన్నాడు” – కామా సరిగా పెట్టిన వాక్యం ఏది?|రవి పుస్తకం, పెన్ను, పలక కొన్నాడు.|రవి, పుస్తకం పెన్ను పలక, కొన్నాడు.|రవి పుస్తకం పెన్ను, పలక, కొన్నాడు,|రవి పుస్తకం. పెన్ను. పలక కొన్నాడు
+E|H|మాతృభాషను ప్రేమించే మంచి పద్ధతి ఏది?|తెలుగు పుస్తకాలు చదువుతూ, ఇతర భాషలనూ గౌరవించడం|ఇతర భాషలు మాట్లాడేవారిని ఎగతాళి చేయడం|తెలుగు మాట్లాడటం మానేయడం|ఏ భాషా నేర్చుకోకపోవడం
+C|H|మన తెలుగు తల్లి గురించి మీ సొంత మాటల్లో నాలుగు వాక్యాలు లేదా చిన్న గేయం రాయండి.
+@te2
+U|M|శిష్యులు దొంగలకు నీళ్ళు పోసి, గంధం ఎందుకు పూశారు?|వాళ్ళను అతిథులు అనుకున్నారు కాబట్టి|దొంగలను భయపెట్టడానికి|రాజుగారు చెప్పారు కాబట్టి|పేరయ్య అడిగాడు కాబట్టి
+N|H|కథలో ఏది మొదట జరిగింది?|శిష్యులు పేరయ్యను స్తంభానికి కట్టేశారు|దొంగలు కన్నం వేశారు|రాజభటులు వచ్చారు|రాజుగారు సన్మానించారు
+A|M|“అబ్బో! ఎంత పెద్ద పాము” – వాక్యం చివర ఏ గుర్తు రావాలి?|!|?|,|( )
+E|H|పేరయ్యను కట్టేయడం సరైన పనేనా?|కాదు, ముందు ఆయన ఎవరో మర్యాదగా అడగాలి|అవును, పేరు పెట్టి పిలిచేవారిని కట్టేయాలి|అవును, అతిథులందరినీ కట్టేయాలి|కాదు, ఆయనకు సాంబ్రాణి వేయాలి
+C|H|మీ ఇంటికి అతిథులు వస్తే వారికి ఎలా మర్యాద చేస్తారో ఐదు వాక్యాలు రాయండి.
+@te3
+U|M|బాలుడు ముసలమ్మకు ఎందుకు సాయం చేశాడు?|రేపు మన అమ్మకూ ఎవరో సాయం చేయాలి కదా అని|ముసలమ్మ డబ్బులు ఇస్తుందని|టీచర్ చెప్పారని|స్నేహితులు పందెం వేశారని
+N|H|వీటిలో బహువచనం తప్పుగా ఉన్న జత ఏది?|పలక – పలుకులు|చెట్టు – చెట్లు|కుర్చీ – కుర్చీలు|తలుపు – తలుపులు
+A|M|“పిల్లవాడు ఆడుతున్నాడు” – బహువచనంలో ఎలా మారుతుంది?|పిల్లలు ఆడుతున్నారు|పిల్లలు ఆడుతున్నాడు|పిల్లవాడు ఆడుతున్నారు|పిల్లలు ఆడుతున్నది
+E|H|బస్సులో ముసలి తాత నిలబడి ఉన్నారు. మీరు ఏం చేయాలి?|లేచి నా సీటు ఇవ్వాలి|చూడనట్లు కిటికీ వైపు తిరగాలి|నవ్వాలి|వేరే వారిని లేవమనాలి
+C|H|మీరు ఎవరికైనా చేసిన సాయం గురించి ఐదు వాక్యాలు రాయండి.
+@te4
+U|M|ఖాదర్ నాజర్‌కు సంగీతం ఎందుకు నేర్పించాడు?|అతనికి మంచి తెలివి, కంఠం ఉన్నాయి కాబట్టి|అతను ధనవంతుడు కాబట్టి|అతను అల్లరి చేస్తాడు కాబట్టి|రాజు ఆజ్ఞ కాబట్టి
+N|H|వీటిలో వేరుగా ఉన్న పదం ఏది?|పుస్తకం|గుంజ|రాట|నిట్టాడు
+A|M|‘నామవాచకాలు’ మాత్రమే ఉన్న వరుస ఏది?|బూట్లు, బాపట్ల, జింక|చదివింది, బాపట్ల, ఆమె|వెళ్ళాడు, తిన్నాడు, రాశాడు|అతడు, ఆమె, వారు
+E|H|నాజర్ జీవితం నుండి మనం నేర్చుకోవాల్సింది ఏమిటి?|కష్టాలు ఉన్నా ఇష్టమైన కళను పట్టుదలతో నేర్చుకోవాలి|డబ్బు ఉంటేనే కళ వస్తుంది|పేదవారు కళలు నేర్చుకోకూడదు|చదువు అవసరం లేదు
+C|H|మీ బాల్యంలో మరచిపోలేని ఒక సంఘటనను ఐదు వాక్యాల్లో రాయండి.
+@te5
+U|M|“వెండి గొలుసు వేయడమే గాని తియ్యలేము” – ముగ్గును వెండి గొలుసు అని ఎందుకు అన్నారు?|తెల్లగా గొలుసులా కనిపిస్తుంది కాబట్టి|వెండితో చేస్తారు కాబట్టి|మెడలో వేసుకుంటారు కాబట్టి|చాలా ఖరీదు కాబట్టి
+N|H|“సీత, రాధ బడికి వెళ్ళారు. ___ కలిసి చదువుకున్నారు.” సరైన సర్వనామం?|వారు|ఆమె|అతడు|అది
+A|M|“రాము బంతి తెచ్చాడు. రాము దానితో ఆడాడు.” రెండో ‘రాము’ బదులు ఏ పదం వాడాలి?|అతడు|ఆమె|వారు|అవి
+E|H|పొడుపు కథలు చెప్పుకోవడం వల్ల ముఖ్యమైన లాభం ఏమిటి?|ఆలోచనా శక్తి, భాష పెరుగుతాయి|డబ్బు వస్తుంది|నిద్ర తగ్గుతుంది|బరువు పెరుగుతుంది
+C|H|మీరు సొంతంగా రెండు పొడుపు కథలు తయారు చేసి, వాటి విడుపులు రాయండి.
+@te6
+U|M|నీళ్ళు, నిప్పు మేమేకు మొదట సాయం చేయకపోవడానికి కారణం?|మేమే ముందు వారికి సాయం చేయలేదు|అవి రాజుకు భయపడ్డాయి|అవి నిద్రపోతున్నాయి|మేమే పొట్టిగా ఉంది
+N|H|మేమేకు దారిలో ఎదురైన వారి సరైన వరుస?|ఏరు, మంట, గాలి, వంటవాడు|గాలి, ఏరు, వంటవాడు, మంట|వంటవాడు, మంట, ఏరు, గాలి|మంట, వంటవాడు, గాలి, ఏరు
+A|M|“మేమే ఢిల్లీ వెళ్ళింది. ___ రాజును చూడాలనుకుంది.” ఖాళీలో సరైన సర్వనామం?|అది|అవి|అతడు|వారు
+E|H|మేమే చేసిన పెద్ద తప్పు ఏది?|అమ్మ మాట వినకుండా ఒంటరిగా వెళ్ళడం|అమ్మకు నిజం చెప్పడం|ఇంటికి తిరిగి రావడం|గాలికి కృతజ్ఞతగా ఉండటం
+C|H|మేమే స్థానంలో మీరు ఉంటే ఏరు, మంట, గాలి సాయం అడిగినప్పుడు ఏం చేసేవారు? కథ ముగింపు మార్చి రాయండి.
+@te7
+U|M|గడ్డిపరకల తాడు పద్యం ఏ విషయం చెబుతుంది?|కలిసి ఉంటే బలం|గడ్డి ఖరీదైనది|ఏనుగు బలహీనమైనది|తాడు చాలా పొడవైనది
+N|H|పిసినారి ధనవంతుడికి, సముద్రానికి పోలిక ఏమిటి?|ఎంత ఉన్నా ఎవరికీ ఉపయోగపడదు|ఇద్దరూ నీలంగా ఉంటారు|ఇద్దరూ లోతుగా ఉంటారు|ఇద్దరూ శబ్దం చేస్తారు
+A|M|“పిల్లలు మైదానంలో పరుగెత్తారు” – ఇందులో క్రియా పదం ఏది?|పరుగెత్తారు|పిల్లలు|మైదానంలో|పిల్లలు మైదానం
+E|H|లెక్కలు కష్టంగా ఉన్నాయని గీత వదిలేస్తోంది. వేమన పద్యం ప్రకారం ఆమెకు ఏ సలహా ఇస్తారు?|రోజూ సాధన చేస్తే తేలిక అవుతాయి|లెక్కలు మానేయి|వేరేవారితో చేయించు|కష్టమైనవి ఎవరికీ రావు
+C|H|మీకు నచ్చిన ఒక పద్యాన్ని రాసి, దాని భావాన్ని సొంత మాటల్లో రాయండి.
+@te8
+U|M|ఏటి వరదను ‘మూణ్ణాళ్ళ తిరుణాల’ అని ఎందుకు అన్నారు?|మూడు రోజులే సందడిగా ఉండి తగ్గిపోతుంది కాబట్టి|అక్కడ జాతర జరుగుతుంది కాబట్టి|మూడు ఊళ్ళ నుండి నీరు వస్తుంది కాబట్టి|మూడు ఏరులు కలుస్తాయి కాబట్టి
+N|H|సరైన వరుస ఏది?|వానలు → చెరువులు నిండడం → వరద → ఇసుక తిన్నెలు|వరద → వానలు → ఇసుక తిన్నెలు → చెరువులు నిండడం|ఇసుక తిన్నెలు → వరద → వానలు → చెరువులు నిండడం|చెరువులు నిండడం → ఇసుక తిన్నెలు → వానలు → వరద
+A|M|“పక్షి ఎగురుతున్నది” – బహువచనంలో?|పక్షులు ఎగురుతున్నాయి|పక్షులు ఎగురుతున్నది|పక్షి ఎగురుతున్నాయి|పక్షులు ఎగురుతున్నాడు
+E|H|ఏరు, నది శుభ్రంగా ఉండాలంటే మనం ఏం చేయాలి?|చెత్త, ప్లాస్టిక్ వేయకుండా చూసుకోవాలి|చెత్తంతా నీటిలో పడేయాలి|నీటిని మొత్తం తోడేయాలి|పట్టించుకోనవసరం లేదు
+C|H|మీ ఊరి చెరువు, ఏరు లేదా కాలువ గురించి ఐదు వాక్యాలు రాసి బొమ్మ వేయండి.
+@te9
+U|M|ఉగాది పచ్చడిలో ఆరు రుచులు ఎందుకు కలుపుతారు?|జీవితంలో కష్టసుఖాలు కలిసి ఉంటాయని తెలపడానికి|ఎక్కువ పచ్చడి కావాలని|రంగు బాగుండాలని|పిల్లలు తినకూడదని
+N|H|సరైన జత కానిది ఏది?|బెల్లం – చేదు|వేపపూత – చేదు|చింతపండు – పులుపు|ఉప్పు – ఉప్పదనం
+A|M|చైత్రం మొదటి తెలుగు నెల, ఫాల్గుణం చివరిది. ఫాల్గుణం తర్వాత వచ్చే నెల?|చైత్రం|వైశాఖం|మాఘం|జ్యేష్ఠం
+E|H|‘తొలి పండుగ’ కథలో పిల్లలందరూ కలిసి తినడం మనకు ఏం నేర్పుతుంది?|మతం, తేడాలు చూడకుండా కలిసిమెలిసి ఉండాలి|పండుగ ఒక్కరే చేసుకోవాలి|ఇతరులతో పంచుకోకూడదు|పండుగ రోజు ఆడుకోకూడదు
+C|H|మీ ఇంట్లో ఉగాది లేదా మీకు నచ్చిన పండుగ ఎలా జరుపుకుంటారో ఐదు వాక్యాలు రాయండి.
+@en1
+U|M|Why did the recipe book call the other things in the kitchen?|To help Raju finish the cooking|To play a game|To wake up the visitors|To close the hotel
+N|H|Which pair is NOT correct?|Mixer – slices vegetables|Knife – slices vegetables|Pot – cooks rice|Stove – helps to cook food
+A|M|“One dish, two dishes.” Then “one glass, two ___.”|glasses|glass|glassies|glasss
+E|H|Your friend is sick and has work to finish. What is the best thing to do?|Help him finish it|Laugh at him|Leave him alone|Hide his books
+C|H|Write any four steps to make lemon juice. Use the words: first, then, next, finally.
+@en2
+U|M|How did the thieves help Tenali Rama without knowing it?|They watered his garden|They filled his box with gold|They guarded the king|They cleaned his house
+N|H|What happened first in the story?|Tenali Rama saw thieves near the bushes|The thieves opened the box|The box was dropped into the well|Tenali Rama thanked the thieves
+A|M|Which sentence uses capital letters correctly?|My friend Ravi lives in Nellore.|my friend ravi lives in Nellore.|My friend ravi lives in nellore.|My Friend Ravi Lives in nellore.
+E|H|What was clever about Tenali Rama’s plan?|He caught the thieves without fighting|He fought with a stick|He gave them his jewels|He ran away from home
+C|H|Write four sentences about a time when you or someone you know solved a problem cleverly.
+@en3
+U|M|Why was there blood on the mongoose’s mouth?|It had killed the snake|It had hurt the baby|It had eaten the dinner|It had fallen down
+N|H|What was the farmer’s wife’s mistake?|She acted before finding out the truth|She went to the field|She kept a pet|She fed the baby
+A|M|Change into a question: “He is my friend.”|Is he my friend?|He is my friend?|Is my he friend?|My friend he is?
+E|H|You find your notebook torn and your little brother is near it. What should you do first?|Ask him calmly what happened|Shout at him at once|Tear his book|Tell everyone he is bad
+C|H|Write four sentences about a pet or an animal you like. Use two describing words (adjectives).
+@en4
+U|M|Why did the farmer, potter and others not help the rabbit?|They were busy with their work|They were sleeping|They were afraid of her|They did not hear her
+N|H|Choose the correct order in which the rabbit met them.|farmer → potter → barber → tailor|tailor → farmer → potter → barber|barber → tailor → farmer → potter|potter → farmer → tailor → barber
+A|M|“I was hungry, ___ I ate a banana and drank milk.” Choose the best word.|so|or|but|under
+E|H|A new student in your class looks lost. What is the kind thing to do?|Ask her name and show her the class|Laugh at her|Walk away|Hide her bag
+C|H|Write a short conversation (four lines) between you and a person who helps your village (farmer, tailor, potter…).
+@en5
+U|M|Why is the Samaritan called ‘Good’?|He helped a wounded stranger with kindness|He was very rich|He had a donkey|He lived in Jerusalem
+N|H|How were the priest and the Samaritan different?|The priest went away; the Samaritan helped|Both of them helped|The Samaritan went away; the priest helped|Both of them went away
+A|M|Choose the correct past tense sentence.|He washed the wounds and helped him.|He wash the wounds and helped him.|He washed the wounds and help him.|He washs the wounds and helps him.
+E|H|You see a person hurt on the road. What should you do?|Tell an elder and call 108|Take a photo and go|Walk away quickly|Wait for someone else to help
+C|H|Write four sentences about how you helped someone. Use words like helped, washed, carried, asked.
+@en6
+U|M|Why did Malli think a bad boy was shouting at him?|He did not know it was his own echo|He saw a boy on the hill|His mother told him so|A boy threw a stone
+N|H|Malli shouts “You are great!” in the valley. What will he hear?|You are great!|I love you!|That is not fair!|Nothing at all
+A|M|Choose the correct past tense: “Yesterday Malli ___ his mother.”|hugged|hug|hugs|huging
+E|H|What does the echo in the story teach us about life?|If we are kind, we get kindness back|We should always shout|Valleys are dangerous|Mothers do not give money
+C|H|Write four kind sentences you would like to shout in a valley and hear back.
+@en7
+U|M|Why did the ants gather food before the rainy season?|It is hard to find food in the rain|They wanted to sell it|The grasshopper asked them|They did not like singing
+N|H|How were the ants different from the grasshopper?|They planned for the future|They sang all day|They had no friends|They were bigger
+A|M|“I saw ___ elephant and ___ tiger.” Choose the correct articles.|an, a|a, an|a, a|an, an
+E|H|Your exam is after ten days. Who is behaving like the ants?|Ravi, who studies a little every day|Raju, who plays all ten days|Rani, who says exams are far away|Ramu, who sleeps in class
+C|H|Change the ending: the ants share their food with the grasshopper. Write what happens next in four sentences.
+@en8
+U|M|Why did King Sibi protect the dove?|He had promised to save it|He wanted to eat it|The eagle asked him to|He wanted to sell it
+N|H|Why did the eagle and the dove come to the king?|To test his kindness and promise|To live in his palace|To take his crown|To learn to fly
+A|M|The book is inside the bag. “The book is ___ the bag.”|in|on|under|behind
+E|H|You promised to return your friend’s book today, but it is raining. What is the best thing to do?|Tell him and return it safely as soon as you can|Forget about it|Say you never took it|Give the book to someone else
+C|H|Write four sentences about a promise you made and how you kept it.
+@ev1
+U|M|కుటుంబంలో పనులు పంచుకోవడం వల్ల ఏమవుతుంది?|పని త్వరగా, సంతోషంగా పూర్తవుతుంది|పని ఎక్కువవుతుంది|గొడవలు పెరుగుతాయి|ఎవరికీ లాభం లేదు
+N|H|వేరుగా ఉన్నది ఏది?|తాతయ్య|ఫ్రిజ్|మిక్సీ|వాషింగ్ మెషిన్
+A|M|రాణి నాన్నగారి చెల్లెలు రాణికి ఏమవుతుంది?|మేనత్త|అమ్మమ్మ|అక్క|పిన్ని
+E|H|పారిశుధ్య కార్మికులు ఒక వారం పని చేయకపోతే?|వీధులు మురికిగా మారి జబ్బులు వస్తాయి|ఏమీ జరగదు|వీధులు ఇంకా శుభ్రంగా ఉంటాయి|బడులు పెద్దవవుతాయి
+C|H|మీ కుటుంబ వృక్షం (Family flow chart) గీసి, ఒక్కొక్కరు చేసే ఒక పని రాయండి.
+@ev2
+U|M|మొక్కను చీకటి గదిలో ఉంచితే ఎందుకు వాడిపోతుంది?|సూర్యరశ్మి లేక ఆకులు ఆహారం తయారు చేయలేవు|వేర్లు పొడవు అవుతాయి|నీరు ఎక్కువవుతుంది|పువ్వులు ఎక్కువ పూస్తాయి
+N|H|వీటిలో వేరుగా ఉన్నది ఏది?|మామిడి|క్యారెట్|ముల్లంగి|బీట్‌రూట్
+A|M|కాకర తీగ పైకి ఎదగాలంటే ఏం చేయాలి?|కర్ర లేదా పందిరి ఆధారం ఇవ్వాలి|వేర్లు కత్తిరించాలి|నీడలో ఉంచాలి|ఆకులన్నీ తీసేయాలి
+E|H|రోడ్డు వెడల్పు కోసం చెట్లు నరికారు. మంచి పరిష్కారం ఏది?|ఇంకా ఎక్కువ కొత్త మొక్కలు నాటి పెంచడం|మిగిలిన చెట్లూ నరకడం|ఏమీ చేయకపోవడం|ప్లాస్టిక్ చెట్లు పెట్టడం
+C|H|ఒక మొక్క బొమ్మ గీసి భాగాలకు పేర్లు రాయండి. ఒక్కో భాగం చేసే పని రాయండి.
+@ev3
+U|M|పులిని ‘మాంసాహారి’ అని ఎందుకు అంటారు?|ఇతర జంతువుల మాంసం తింటుంది కాబట్టి|అడవిలో ఉంటుంది కాబట్టి|వేగంగా పరుగెత్తుతుంది కాబట్టి|చారలు ఉంటాయి కాబట్టి
+N|H|ఆవు, మేక, జింక – వీటిలో ఉన్న సామాన్య లక్షణం?|మూడూ శాకాహారులు|మూడూ అడవి జంతువులు|మూడూ నీటిలో ఉంటాయి|మూడూ గుడ్లు పెడతాయి
+A|M|నేలపైనా నీటిలోనా కనిపించే ఒక జంతువును చూశారు. అది ఏ రకం?|ఉభయచరం|పక్షి|కీటకం|మాంసాహారి మొక్క
+E|H|వేసవిలో పక్షులకు మీరు చేయగల మంచి సాయం?|గిన్నెలో నీళ్ళు, గింజలు పెట్టడం|పంజరంలో బంధించడం|రాళ్ళతో తరమడం|గూళ్ళు తీసేయడం
+C|H|మీకు నచ్చిన జంతువు బొమ్మ గీసి, అది ఉండే చోటు, తినే ఆహారం, ఉపయోగం రాయండి.
+@ev4
+U|M|భోజనానికి ముందు చేతులు ఎందుకు కడగాలి?|క్రిములు కడుపులోకి వెళ్ళకుండా|చేతులు చల్లగా ఉండాలని|రుచి పెరగాలని|ఆకలి తగ్గాలని
+N|H|వంటగదిలో నుంచి మంచి వాసన వస్తోంది, కూర కారంగా ఉందని తెలిసింది. ఏ రెండు జ్ఞానేంద్రియాలు పనిచేశాయి?|ముక్కు, నాలుక|కళ్లు, చెవులు|చెవులు, చర్మం|కళ్లు, చర్మం
+A|M|కళ్ళకు గంతలు కట్టుకుని చేతిలోని వస్తువు గరుకుగా ఉందని చెప్పారు. దేనితో తెలిసింది?|చర్మం|నాలుక|ముక్కు|చెవులు
+E|H|తెలియని వ్యక్తి చాక్లెట్ ఇచ్చి ‘నాతో రా’ అంటే ఏం చేయాలి?|“వద్దు” అని చెప్పి వెంటనే పెద్దల దగ్గరకు వెళ్ళాలి|చాక్లెట్ తీసుకుని వెళ్ళాలి|ఎవరికీ చెప్పకూడదు|ఒంటరిగా నిలబడాలి
+C|H|ఐదు జ్ఞానేంద్రియాల బొమ్మలు గీసి, ఒక్కోదానితో మీరు ఈరోజు తెలుసుకున్న ఒక విషయం రాయండి.
+@ev5
+U|M|రోజూ చిప్స్, కూల్‌డ్రింక్స్ ఎందుకు మంచివి కావు?|పోషకాలు తక్కువ, ఆరోగ్యానికి హాని|ధర తక్కువ|రుచి ఉండదు|త్వరగా వండాలి
+N|H|వీటిలో వేరుగా ఉన్నది ఏది?|పాలకూర|పెరుగు|నెయ్యి|వెన్న
+A|M|అన్నం, పప్పు, ఆకుకూర, గుడ్డు – ఇందులో జంతువుల నుంచి వచ్చేది?|గుడ్డు|పప్పు|ఆకుకూర|అన్నం
+E|H|ఆటల రోజు బడికి తీసుకెళ్ళడానికి ఏ భోజనం మంచిది?|చపాతీ, కూర, అరటిపండు, నీళ్ళు|చిప్స్, కూల్‌డ్రింక్|చాక్లెట్లు మాత్రమే|ఏమీ తినకపోవడం
+C|H|ఒక రోజుకు ఆరోగ్యకరమైన ఆహార పట్టిక (ఉదయం, మధ్యాహ్నం, రాత్రి) తయారు చేయండి.
+@ev6
+U|M|తాగే నీటిని ఎందుకు కాచి చల్లార్చాలి?|నీటిలోని క్రిములు చనిపోవడానికి|నీరు ఎక్కువ అవడానికి|నీటి రంగు మారడానికి|నీరు తియ్యగా అవడానికి
+N|H|వీటిలో వేరుగా ఉన్నది ఏది?|ఆనకట్ట|నది|సముద్రం|సరస్సు
+A|M|ఒక కుళాయి నుంచి రోజుకు 10 లీటర్లు కారిపోతోంది. వారానికి ఎంత వృథా?|70 లీటర్లు|17 లీటర్లు|7 లీటర్లు|100 లీటర్లు
+E|H|కూరగాయలు కడిగిన నీటిని ఏం చేయడం మంచిది?|మొక్కలకు పోయడం|వెంటనే పారబోయడం|తాగడం|కుళాయి తెరిచి ఇంకా పోయడం
+C|H|“నీటిని పొదుపు చేద్దాం” అనే పోస్టర్ తయారు చేసి, మూడు నినాదాలు రాయండి.
+@ev7
+U|M|వర్షం ఎక్కువ ఉండే చోట పైకప్పు వాలుగా ఎందుకు కడతారు?|వర్షపు నీరు సులభంగా జారిపోవడానికి|అందంగా కనిపించడానికి|పక్షులు కూర్చోవడానికి|ఎండ ఎక్కువ రావడానికి
+N|H|కచ్చా ఇల్లు, పక్కా ఇల్లు మధ్య సరైన తేడా?|పక్కా ఇల్లు దృఢం, కచ్చా ఇల్లు బలహీనం|కచ్చా ఇల్లు సిమెంట్‌తో కడతారు|రెండూ మంచుతో కడతారు|పక్కా ఇల్లు గడ్డితో కడతారు
+A|M|ఇంట్లో కుళాయి నుంచి నీరు కారుతోంది. ఎవరిని పిలవాలి?|ప్లంబర్|పెయింటర్|ఎలక్ట్రీషియన్|వడ్రంగి
+E|H|తుఫాను హెచ్చరిక వచ్చింది. మట్టి ఇంట్లో ఉన్నవారు ఏం చేయాలి?|ముందే సహాయ శిబిరానికి వెళ్ళాలి|ఇంట్లోనే ఉండాలి|సముద్రం దగ్గరకు వెళ్ళాలి|చెట్టు కింద నిలబడాలి
+C|H|మీ కలల ఇల్లు బొమ్మ గీసి, దానికి వాడే నాలుగు వస్తువులు, గదుల పేర్లు రాయండి.
+@ev8
+U|M|జీబ్రా క్రాసింగ్ దగ్గరే రోడ్డు ఎందుకు దాటాలి?|అక్కడ వాహనాలు ఆగుతాయి, సురక్షితం|అక్కడ నీడ ఉంటుంది|అది దగ్గర దారి|అక్కడ గీతలు అందంగా ఉంటాయి
+N|H|వీటిలో వేరుగా ఉన్నది ఏది?|నౌక|బస్సు|ఆటో|లారీ
+A|M|గూడూరు నుండి ఢిల్లీకి చాలా త్వరగా చేరాలంటే ఏది మంచిది?|విమానం|ఎడ్లబండి|సైకిల్|ఆటో
+E|H|దగ్గరలోని బడికి వెళ్ళడానికి కాలుష్యం లేని మంచి మార్గం?|నడవడం లేదా సైకిల్|ఒక్కరికే కారు|మోటారు సైకిల్|లారీ
+C|H|రోడ్డు భద్రతకు మీరు పాటించే ఐదు నియమాలు రాసి, ట్రాఫిక్ సిగ్నల్ బొమ్మ గీయండి.
+@ev9
+U|M|ట్రాఫిక్ సిగ్నల్ దృశ్య సమాచార మార్పిడి అని ఎందుకు అంటారు?|రంగులు చూసి అర్థం చేసుకుంటాం కాబట్టి|శబ్దం వింటాం కాబట్టి|చదువుతాం కాబట్టి|తాకి తెలుసుకుంటాం కాబట్టి
+N|H|వీటిలో వేరుగా ఉన్నది ఏది?|మొబైల్ ఫోన్|పావురం|పొగ సంకేతాలు|డప్పు చాటింపు
+A|M|దూరంగా ఉన్న అమ్మమ్మను చూస్తూ మాట్లాడాలంటే ఏది వాడాలి?|వీడియో కాల్|పోస్ట్‌కార్డు|డప్పు|పొగ సంకేతం
+E|H|తెలియని నంబర్ నుంచి మెసేజ్ వచ్చి ఇంటి చిరునామా అడిగితే?|చెప్పకుండా అమ్మానాన్నలకు చూపాలి|వెంటనే చెప్పాలి|ఫోటో కూడా పంపాలి|స్నేహితుల చిరునామా ఇవ్వాలి
+C|H|మీ స్నేహితుడికి మీ బడి గురించి ఒక చిన్న ఉత్తరం రాయండి.
+@ev10
+U|M|జట్టు స్ఫూర్తి అంటే ఏమిటి?|ఒకరికొకరు సాయం చేసుకుంటూ కలిసి ఆడటం|ఒక్కరే అన్నీ చేయడం|ఓడితే గొడవపడటం|ఎప్పుడూ గెలవడం
+N|H|వీటిలో వేరుగా ఉన్నది ఏది?|క్యారమ్స్|కబడ్డీ|ఖో-ఖో|ఫుట్‌బాల్
+A|M|కబడ్డీ ఆడటానికి రెండు జట్లకు మొత్తం ఎంతమంది కావాలి?|14|7|11|22
+E|H|ఆటలో మీ జట్టు ఓడిపోయింది. మీరు ఏం చేయాలి?|గెలిచిన జట్టును అభినందించి ఇంకా సాధన చేయాలి|గొడవపడాలి|ఆటలు మానేయాలి|మీ జట్టువారిని తిట్టాలి
+C|H|మీకు ఇష్టమైన ఆట పేరు, కావలసిన వస్తువులు, నియమాలు ఐదు వాక్యాల్లో రాయండి.
+@ev11
+U|M|పటంలో చిహ్నాలు ఎందుకు వాడతారు?|తక్కువ చోటులో ప్రదేశాలను సులభంగా చూపడానికి|పటం బరువుగా ఉండటానికి|రంగులు వేయడానికి|దిక్కులు మార్చడానికి
+N|H|సాయంత్రం సూర్యుని వైపు నిలబడ్డారు. మీ వెనుక ఏ దిక్కు?|తూర్పు|పడమర|ఉత్తరం|దక్షిణం
+A|M|మీరు ఉత్తరం వైపు నిలబడి ఉన్నారు. కుడి చేతి వైపు ఏ దిక్కు?|తూర్పు|పడమర|దక్షిణం|వాయువ్యం
+E|H|కొత్త ఊరిలో దారి తప్పిపోయారు. మంచి పని ఏది?|గుర్తింపు ప్రదేశం దగ్గర ఉండి పోలీసు లేదా దుకాణదారుని అడగడం|అపరిచితుల బండి ఎక్కడం|ఎటో పరుగెత్తడం|ఏడుస్తూ దాక్కోవడం
+C|H|మీ ఇంటి నుండి బడికి వెళ్ళే దారి పటం గీసి, మూడు గుర్తింపు ప్రదేశాలు చూపండి.
+@ma1
+C|H|3, 7, 0, 5 అంకెలతో (ఒక్కోటి ఒకసారే) ఏర్పడే ఐదు నాలుగంకెల సంఖ్యలు తయారు చేసి, ఆరోహణ క్రమంలో రాయండి.|Use the digits 3, 7, 0, 5 (once each) to make five 4-digit numbers. Write them in ascending order.
+@ma2
+C|H|మొత్తం 500 వచ్చేలా ఒక కూడిక పద సమస్యను మీరే తయారు చేసి సాధించండి.|Make your own addition word problem whose answer is 500 and solve it.
+@ma3
+C|H|“ఇంకా ఎంత కావాలి?” అని అడిగే ఒక తీసివేత పద సమస్య తయారు చేసి సాధించండి.|Make a subtraction word problem that asks “How much more is needed?” and solve it.
+@ma4
+C|H|12 × 6 కు సరిపోయే ఒక కథ లెక్క రాసి, బొమ్మతో చూపి సాధించండి.|Write a story problem for 12 × 6, show it with a picture and solve it.
+@ma5
+C|H|శేషం 2 వచ్చే మూడు భాగహారాలు తయారు చేసి, సరిచూడండి.|Make three division problems with remainder 2 and check them.
+@ma6
+C|H|ఒక దీర్ఘచతురస్రాన్ని గీసి 4 సమాన భాగాలు చేసి, ¾ భాగానికి రంగు వేయండి. ఎన్ని పావులకు రంగు వేశారు?|Draw a rectangle, divide it into 4 equal parts and colour ¾. How many quarters did you colour?
+@ma7
+C|H|మీ తరగతిలో 10 మందిని ఇష్టమైన పండు అడిగి, గణన చిహ్నాలతో పట్టిక తయారు చేయండి. ఎక్కువ మందికి నచ్చినది ఏది?|Ask 10 classmates their favourite fruit and make a tally table. Which is liked the most?
+@ma8
+C|H|త్రిభుజం, చతురస్రం, వృత్తం వాడి ఒక బొమ్మ (ఇల్లు, రైలు…) గీసి, ఏ ఆకారం ఎన్నిసార్లు వాడారో రాయండి.|Draw a picture (house, train…) using triangles, squares and circles. Write how many of each you used.
+@ma9
+C|H|మీ బల్ల పొడవును జానలతో, స్కేలుతో కొలిచి పట్టికలో రాయండి. ఏది కచ్చితమైనది? ఎందుకు?|Measure your desk with hand-spans and with a scale. Which is more exact? Why?

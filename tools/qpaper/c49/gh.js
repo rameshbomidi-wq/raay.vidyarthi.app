@@ -1,0 +1,21 @@
+/* ---------- కొత్త లెక్కలు (ప్రతిసారీ వేరే సంఖ్యలు), తెలుగు + English ---------- */
+const TE=["సున్న","ఒకటి","రెండు","మూడు","నాలుగు","ఐదు","ఆరు","ఏడు","ఎనిమిది","తొమ్మిది","పది","పదకొండు","పన్నెండు","పదమూడు","పద్నాలుగు","పదిహేను","పదహారు","పదిహేడు","పద్దెనిమిది","పందొమ్మిది"],TT=["","","ఇరవై","ముప్పై","నలభై","యాభై","అరవై","డెబ్బై","ఎనభై","తొంభై"];
+const tw=n=>n<20?TE[n]:n<100?TT[n/10|0]+(n%10?" "+TE[n%10]:""):n<1000?(n%100?(n<200?"నూట ":TE[n/100|0]+" వందల ")+tw(n%100):n==100?"వంద":TE[n/100|0]+" వందలు"):(n<2000?(n%1000?"ఒక వెయ్యి ":"ఒక వెయ్యి"):TE[n/1000|0]+(n%1000?" వేల ":" వేలు"))+(n%1000?tw(n%1000):"");
+const E1="zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(" "),E2=" , ,twenty,thirty,forty,fifty,sixty,seventy,eighty,ninety".split(",");
+const ew=n=>n<20?E1[n]:n<100?E2[n/10|0]+(n%10?"-"+E1[n%10]:""):n<1000?E1[n/100|0]+" hundred"+(n%100?" and "+ew(n%100):""):E1[n/1000|0]+" thousand"+(n%1000?(n%1000<100?" and ":" ")+ew(n%1000):"");
+const R=(a,b)=>a+rnd(b-a+1),P1=a=>a[rnd(a.length)],DG=n=>String(n).split("").map(Number);
+const xp=n=>{const s=String(n);return[...s].map((c,i)=>+c*10**(s.length-1-i)).filter(Boolean).join(" + ")};
+const nz4=()=>R(1,9)*1000+R(1,9)*100+R(1,9)*10+R(1,9);
+const cc=(a,b,o)=>{let c=0,k=0;for(let i=0;i<4;i++){const x=(a/10**i|0)%10,y=(b/10**i|0)%10;if(o=="+"){if(x+y+k>9){k=1;c++}else k=0}else{if(x-k<y){k=1;c++}else k=0}}return c};
+const until=(f,t)=>{for(let i=0;i<400;i++){const v=f();if(t(v))return v}return f()};
+const near=(v,...e)=>[...e,v+10,v-10,v+1,v-1,v+100,v+2].filter(x=>x!==v&&x>=0);
+const KD=[["రవి","Ravi"],["సీత","Sita"],["అను","Anu"],["రాము","Ramu"],["మీనా","Meena"],["కరీమ్","Karim"],["జాన్","John"],["లత","Latha"]];
+const TH=[["పెన్సిళ్ళు","pencils","పెన్సిళ్ళను"],["గోళీలు","marbles","గోళీలను"],["నిమ్మకాయలు","lemons","నిమ్మకాయలను"],["మామిడిపండ్లు","mangoes","మామిడిపండ్లను"],["పుస్తకాలు","books","పుస్తకాలను"],["పువ్వులు","flowers","పువ్వులను"]];
+const sv=(w,h,b)=>`<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" class="fig" role="img" aria-label="బొమ్మ">${b}</svg>`;
+const pie=(n,k)=>sv(76,76,Array.from({length:n},(_,i)=>{const a=i/n*2*Math.PI-Math.PI/2,b=(i+1)/n*2*Math.PI-Math.PI/2;return`<path d="M38 38L${(38+34*Math.cos(a)).toFixed(1)} ${(38+34*Math.sin(a)).toFixed(1)}A34 34 0 ${n<2?1:0} 1 ${(38+34*Math.cos(b)).toFixed(1)} ${(38+34*Math.sin(b)).toFixed(1)}Z" fill="${i<k?"#9A9A9A":"#fff"}" stroke="#222" stroke-width="2"/>`}).join(""));
+const clk=(h,m)=>{const p=(a,r)=>`${(42+r*Math.sin(a*Math.PI/180)).toFixed(1)} ${(42+(-r)*Math.cos(a*Math.PI/180)).toFixed(1)}`;return sv(84,84,`<circle cx="42" cy="42" r="39" fill="#fff" stroke="#222" stroke-width="2.5"/>${Array.from({length:12},(_,i)=>{const a=(i+1)*30*Math.PI/180;return`<text x="${(42+31*Math.sin(a)).toFixed(1)}" y="${(45.5-31*Math.cos(a)).toFixed(1)}" font-size="10" text-anchor="middle">${i+1}</text>`}).join("")}<path d="M42 42L${p(h*30+m/2,15)}" stroke="#222" stroke-width="4.5" stroke-linecap="round"/><path d="M42 42L${p(m*6,25)}" stroke="#222" stroke-width="2.2" stroke-linecap="round"/><circle cx="42" cy="42" r="3"/>`)};
+const tly=n=>{let x=5,s="";for(let k=0;k<n;k++){if(k%5==4){s+=`<path d="M${x-31} 27L${x-3} 7" stroke="#222" stroke-width="2.4"/>`;x+=8}else{s+=`<path d="M${x} 5v24" stroke="#222" stroke-width="2.4"/>`;x+=7}}return sv(x+4,34,s)};
+const SH=[["త్రిభుజం","Triangle",'<path d="M36 6L66 60H6z"/>',3],["చతురస్రం","Square",'<rect x="9" y="9" width="52" height="52"/>',4],["దీర్ఘచతురస్రం","Rectangle",'<rect x="4" y="17" width="64" height="36"/>',4],["వృత్తం","Circle",'<circle cx="36" cy="35" r="28"/>',0]];
+const S3=[["ఘనం","Cube",'<path d="M8 22h38v38H8zM8 22L22 8h38L46 22M60 8v38L46 60"/>',6,12,8],["గోళం","Sphere",'<circle cx="35" cy="34" r="27"/><ellipse cx="35" cy="34" rx="27" ry="8" stroke-dasharray="4 3"/>',1,0,0],["స్థూపం","Cylinder",'<ellipse cx="35" cy="13" rx="20" ry="7"/><path d="M15 13v42a20 7 0 0 0 40 0V13"/>',3,2,0],["శంఖువు","Cone",'<path d="M35 5L14 55M35 5l21 50"/><ellipse cx="35" cy="55" rx="21" ry="7"/>',2,1,1]];
+const shp=s=>sv(72,70,`<g fill="none" stroke="#222" stroke-width="2.4" stroke-linejoin="round">${s}</g>`);
+const two=n=>String(n).padStart(2,"0"),tm=(h,m)=>`${h} : ${two(m)}`,ad=(h,m,k)=>{const t=h*60+m+k;return[((t/60|0)-1)%12+1,t%60]};

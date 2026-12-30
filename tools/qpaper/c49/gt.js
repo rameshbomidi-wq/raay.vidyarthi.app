@@ -1,0 +1,1 @@
+function mkGen(g){for(let z=0;z<30;z++){const r=g[4](),a=String(r[2]),seen=new Set([a]),w=[],we=[];(r[3]||[]).forEach((x,i)=>{x=String(x);if(w.length<3&&!seen.has(x)&&x!="NaN"){seen.add(x);w.push(x);if(r[6])we.push(String(r[6][i]))}});if(w.length==3)return{L:LI[g[0]],t:0,s:GS(g),b:g[2],d:g[3],q:r[0],qe:r[1],o:[a,...w],oe:r[5]?[r[5],...we]:null,x:"",f:r[4]||"",g:1}}return null}
