@@ -9,8 +9,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="రాయ్ విద్యార్థి">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icon-192.png?v=3">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<link rel="icon" type="image/png" href="icon-192.png?v=4">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">
 <title>రాయ్ విద్యార్థి లెర్నింగ్ యాప్ – 1 నుండి 10 తరగతులు</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -252,7 +252,7 @@ html{scroll-padding:84px 0 104px}
 @media(prefers-reduced-motion:reduce){.bob,.tlab,.tiles .tile{animation:none}.tin{animation-duration:60s!important}}
 @media(max-width:340px){.daily{grid-template-columns:1fr}.slide{height:160px}}
 #splash{position:fixed;inset:0;z-index:200;background:linear-gradient(160deg,#063a5b,#2aa6a6);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;gap:6px;transition:opacity .45s}
-#splash img{width:96px;height:96px;border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:sp 1s ease}#splash b{font-size:24px;margin-top:10px}#splash small{opacity:.85}#splash.out{opacity:0}
+#splash img{width:190px;height:auto;max-height:46vh;object-fit:contain;background:#fff;padding:20px 26px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:sp 1s ease}#splash b{font-size:24px;margin-top:10px}#splash small{opacity:.85}#splash.out{opacity:0}
 @keyframes sp{from{transform:scale(.6);opacity:0}}
 .mascot{position:relative;cursor:pointer}.mascot .edit{position:absolute;right:-6px;bottom:-2px;font-size:14px;font-style:normal;background:#fff;border-radius:50%;width:24px;height:24px;display:grid;place-items:center}
 .avgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:10px}.avgrid button{border:2px solid var(--line);background:#fff;border-radius:14px;font-size:28px;aspect-ratio:1;padding:0}.avgrid button.on{border-color:var(--teal);background:#e6f6f6}
@@ -1063,7 +1063,7 @@ body:has(#app.v4bg){background:#083a1b}
 </style>
 </head>
 <body>
-<div id="splash"><img src="icon-192.png?v=3" alt=""><b>రాయ్ విద్యార్థి</b><small>లెర్నింగ్ యాప్ • రాయ్ ఎడ్యుకేషన్</small></div>
+<div id="splash"><img src="logo-raay.webp?v=1" alt="RAAY Educational App – రాయ్"><b>రాయ్ విద్యార్థి</b><small>లెర్నింగ్ యాప్ • రాయ్ ఎడ్యుకేషన్</small></div>
 <div id="app"></div>
 <div id="toast"></div>
 <script type="text/plain" id="gs-code">
@@ -3221,7 +3221,7 @@ function render0(){const app=$('#app');app.classList.toggle('v4bg',((view==='hom
 function header(){const p=pendingHw().length;return `<header class="top"><button class="ib" onclick="go('menu')" aria-label="మెనూ">☰</button><div class="who"><b>${esc(S.cur.n)}</b><small>${S.cur.c}వ తరగతి<span class="hd"> • ${fmtD(todayS())}</span></small></div>${view==='home'?`<button class="ib hstar" onclick="toast('టెస్ట్‌లో 80% పైన = 3⭐, హోంవర్క్ = 1⭐, ఆటలో 10+ = 1⭐')">⭐<small>${stars()}</small></button><button class="ib hav" onclick="go('avatar')" aria-label="బొమ్మ మార్చు">${avOf(S.cur.n)}</button>`:''}${S.cfg.type?`<button class="ib" id="syncb" onclick="go('sync')" aria-label="సింక్">${syncIcon()}</button>`:''}<button class="ib cal" onclick="go('schedule')" aria-label="షెడ్యూల్">📅</button><button class="ib bell" onclick="go('homework',{tab:'pend'})" aria-label="పెండింగ్">🔔${p?`<i>${p}</i>`:''}</button></header>`;}
 function nav(){const it=[['home','🏠','హోమ్'],['learn','📖','నేర్చుకో'],['test','📝','టెస్ట్'],['games','🎮','ఆటలు'],['homework','📒','హోంవర్క్']];
  const ph=S.cur?pendingHw().length:0;return `<nav class="bn">${it.map(([v,i,t])=>`<button class="${view===v||PARENT[view]===v?'on':''}" onclick="go('${v}')"><span>${i}${v==='homework'&&ph?`<i>${ph}</i>`:''}</span>${t}</button>`).join('')}</nav>`;}
-const APPV='2027.01.01-1';
+const APPV='2027.01.01-2';
 function footer(){return `<footer class="ft">© ${new Date().getFullYear()} <a href="${SITE}" target="_blank" rel="noopener">రాయ్ ఎడ్యుకేషన్</a><br><small style="opacity:.6">వెర్షన్ ${APPV}</small></footer>`;}
 const V={};
 
@@ -3286,7 +3286,7 @@ V.welcome=()=>{const w=param.w||'';const ps=pubServer();const back=`<button clas
 <div class="row2"><button class="btn" onclick="noteImage()">🖼️ ఫోటోగా సేవ్</button><button class="btn ghost" onclick="noteShare()">📤 షేర్ / WhatsApp</button></div>
 <div class="row2"><button class="btn ghost sm" onclick="copyText(noteText())">📋 కాపీ</button><button class="btn ghost sm" onclick="dl(noteFile('txt'),noteText())">📄 టెక్స్ట్ ఫైల్</button></div>
 <button class="btn" style="background:#16a34a" onclick="tAuth=true;go('teacher',{t:'hw'})">✓ సేవ్ చేశాను – కొనసాగించు</button></div>`;
- return `${reconnectCard()?'<div style="padding:14px 14px 0">'+reconnectCard()+'</div>':''}<div class="wel"><div class="logo">📚</div><h1>రాయ్ విద్యార్థి లెర్నింగ్ యాప్</h1><p>1 నుండి 10 తరగతులు • పాఠాలు, టెస్టులు, ఆటలు, హోంవర్క్</p>
+ return `${reconnectCard()?'<div style="padding:14px 14px 0">'+reconnectCard()+'</div>':''}<div class="wel"><div class="logo"><img src="logo-raay.webp?v=1" alt="RAAY Educational App – రాయ్" style="display:block;width:132px;height:auto;margin:0 auto 4px;background:#fff;padding:14px 18px;border-radius:24px;box-shadow:0 4px 16px rgba(6,58,91,.12)"></div><h1>రాయ్ విద్యార్థి లెర్నింగ్ యాప్</h1><p>1 నుండి 10 తరగతులు • పాఠాలు, టెస్టులు, ఆటలు, హోంవర్క్</p>
 <button class="role" style="background:#ccf0ee" onclick="go('welcome',{w:'t'})"><span>👩‍🏫</span><div><b>నేను ఉపాధ్యాయుడు / ఉపాధ్యాయురాలు</b><small>పాఠశాల వివరాలు నమోదు చేసి, పిల్లలకు కోడ్ ఇవ్వండి</small></div></button>
 <button class="role" style="background:#fdeaa8" onclick="go('welcome',{w:'s'})"><span>🧒</span><div><b>నేను విద్యార్థి</b><small>టీచర్ ఇచ్చిన పాఠశాల కోడ్‌తో చేరు</small></div></button>
 ${installBanner()}<button class="link" onclick="S.offline=true;save();go('home')">పాఠశాల లేకుండా సొంతంగా వాడుకో →</button><br><button class="link" onclick="go('help',{back:'welcome'})">❓ ఎలా వాడాలి (వీడియో)</button> • <button class="link" onclick="go('privacy')">🔒 గోప్యత & నిబంధనలు</button></div>`;};
@@ -6800,7 +6800,7 @@ function toggleSound(){S.sound=S.sound===false;save();toast(S.sound?'🔊 శబ
 let instEvt=null;
 function isStandalone(){try{return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true||document.referrer.startsWith('android-app://');}catch(e){return false;}}
 function installBanner(keep){if(isStandalone()||!/^https?:$/.test(location.protocol))return '';let hide=false;try{hide=!keep&&localStorage.getItem('raiInstHide')===todayS();}catch(e){}if(hide)return '';
- return `<div class="inst"${keep?' style="margin:0 0 10px"':''}><img src="icon-192.png?v=3" alt=""><div><b>యాప్‌గా ఇన్‌స్టాల్ చేయి</b>హోమ్ స్క్రీన్‌పై ఐకాన్, ఇంటర్నెట్ లేకున్నా పనిచేస్తుంది</div><button onclick="installApp()">ఇన్‌స్టాల్</button>${keep?'':`<button style="background:none;color:#fff;padding:4px" onclick="try{localStorage.setItem('raiInstHide',todayS())}catch(e){};render()">✕</button>`}</div>`;}
+ return `<div class="inst"${keep?' style="margin:0 0 10px"':''}><img src="icon-192.png?v=4" alt=""><div><b>యాప్‌గా ఇన్‌స్టాల్ చేయి</b>హోమ్ స్క్రీన్‌పై ఐకాన్, ఇంటర్నెట్ లేకున్నా పనిచేస్తుంది</div><button onclick="installApp()">ఇన్‌స్టాల్</button>${keep?'':`<button style="background:none;color:#fff;padding:4px" onclick="try{localStorage.setItem('raiInstHide',todayS())}catch(e){};render()">✕</button>`}</div>`;}
 async function installApp(){if(instEvt){instEvt.prompt();const r=await instEvt.userChoice;instEvt=null;if(r.outcome==='accepted')toast('ఇన్‌స్టాల్ అవుతోంది ✓');render();}
  else alert(/iphone|ipad/i.test(navigator.userAgent)?'Safari లో Share ⬆️ → “Add to Home Screen” నొక్కండి.':'Chrome మెనూ ⋮ → “Install app” లేదా “Add to Home screen” నొక్కండి.');}
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e;});

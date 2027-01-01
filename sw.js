@@ -1,7 +1,7 @@
 /* రాయ్ విద్యార్థి యాప్ – Service Worker (ఆఫ్లైన్ పనిచేయడానికి) */
-const VER = 'rai-vidyarthi-v11';
+const VER = 'rai-vidyarthi-v12';
 // 'raay-offline' = యాప్‌లోని “📥 ఆఫ్‌లైన్ డౌన్‌లోడ్” సేవ్ చేసిన ఫైళ్లు – అప్‌డేట్‌లో తొలగించం
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-96.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const SHELL = ['./', './index.html', './manifest.webmanifest', './logo-raay.webp?v=1', './icon-96.png', './icon-192.png?v=4', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 const BASE = new URL('./', self.location).pathname;
 
 self.addEventListener('install', e => {
