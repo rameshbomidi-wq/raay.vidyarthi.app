@@ -1,11 +1,11 @@
 /* రాయ్ విద్యార్థి యాప్ – Service Worker (ఆఫ్లైన్ పనిచేయడానికి) */
-const VER = 'rai-vidyarthi-v12';
+const VER = 'rai-vidyarthi-v13';
 // 'raay-offline' = యాప్‌లోని “📥 ఆఫ్‌లైన్ డౌన్‌లోడ్” సేవ్ చేసిన ఫైళ్లు – అప్‌డేట్‌లో తొలగించం
 const SHELL = ['./', './index.html', './manifest.webmanifest', './logo-raay.webp?v=1', './icon-96.png', './icon-192.png?v=4', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 const BASE = new URL('./', self.location).pathname;
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VER).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VER).then(c => c.addAll(SHELL.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VER && k !== 'raay-offline').map(k => caches.delete(k)))).then(() => self.clients.claim()));
@@ -39,6 +39,11 @@ self.addEventListener('fetch', e => {
   // పాఠం నోట్స్ (notes-3.js …): ముందు నెట్‌వర్క్ (కొత్త నోట్స్ వెంటనే), లేకపోతే కాష్ (ఆఫ్లైన్)
   if (/\.mp4$/i.test(url.pathname)) return;  // వీడియో: నేరుగా నెట్‌వర్క్ (కాష్ చేయం)
   if (same && (/\/(notes|answers|ssc)-\d+(-[a-z0-9]+)?\.js$/.test(url.pathname) || /\/help\.js$/.test(url.pathname))) {
+    e.respondWith(fetch(req, {cache: 'no-cache'}).then(r => keep(req, r)).catch(() => caches.match(req, {ignoreSearch: true})));
+    return;
+  }
+  // manifest, ఐకాన్లు: ముందు నెట్‌వర్క్ (కొత్త లోగో ఫోన్ ఐకాన్‌కు చేరాలి – 2027-01-01), లేకపోతే కాష్
+  if (same && /\/(manifest\.webmanifest|icon-[a-z0-9-]+\.png|apple-touch-icon\.png)$/.test(url.pathname)) {
     e.respondWith(fetch(req, {cache: 'no-cache'}).then(r => keep(req, r)).catch(() => caches.match(req, {ignoreSearch: true})));
     return;
   }
