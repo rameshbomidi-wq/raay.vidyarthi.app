@@ -16,3 +16,11 @@ OCR: తెలుగు/గణితం pdftoppm 200dpi gray + tesseract tel+eng
 | Class1_English_Workbook_Sem2.pdf | 73–140 (68) | PDF + 66 (67–134; 2–12 Numbers, 13–19 Colours, 20–26 Fruits, 27–34 Vegetables, 35–40 Animals, 41–48 Birds, 49–56 Days, 57–66 Seasons, 67–68 Misconception posters) |
 | Class1_Maths_Workbook_Sem2.pdf | 141–202 (62) | PDF + 134 (135–196) |
 English text = అసలు PDF pdftotext (సాదా). జవాబులు `tools/class1/wb/<ch>.py`, build1 `WBOOK`.
+
+## సెమిస్టర్-1 పాఠ్యపుస్తకాలు (2027-01-01; యూజర్ పంపిన CSE PDF 2026-27 (230 పుటలు, మూడు సబ్జెక్టులు కలిసి) → 120dpi JPEG, img2pdf + qpdf; అట్ట + రాజ్యాంగ పీఠిక (అసలు PDF 1–2) లేవు)
+| ఫైల్ | పుస్తకం | ముద్రిత పుట |
+|---|---|---|
+| Class1_Telugu_Textbook_Sem1.pdf | తెలుగు లోగిలి-1 సెమ్-1 (54) | PDF − 10 (ముందు పేజీలు 1–9, విషయసూచిక 10; పాఠం n = PDF 5n+6 నుండి 5n+10 (1–8 పాఠాలు), పద్యరత్నాలు 51–52, సూక్తులు 53, భావనాపటం 54) |
+| Class1_English_Textbook_Sem1.pdf | Blossoms-1 Sem-1 (50) | PDF + 44 (1.1 My Body Parts 5–15, 1.2 My Family 16–25, 2.1 My Actions 26–36, 2.2 My Fun 37–49, Mind map 50) |
+| Class1_Maths_Textbook_Sem1_Telugu.pdf | గణితంతో గమ్మత్తు-1 సెమ్-1 – తెలుగు పేజీలు మాత్రమే (66) | PDF 1–5 = 95–99, తర్వాత తెలుగు బేసి పేజీలు, ముద్రిత = 2×PDF + 89 (అధ్యా. 1 అంకెలు (0–9) = PDF 6–41, 2 కూడిక 42–52, 3 తీసివేత 53–63, భావనాపటం 64, బొమ్మ 65, ప్రాథమిక విధులు–RTE 66) |
+లైబ్రరీ → SEM 1 → పాఠ్యపుస్తకాలు లో కనిపిస్తాయి (ఫైల్ పేరు చాలు, index.html మార్పు లేదు). సెమ్-1 పాఠాల notes/జవాబులు ఇప్పటికీ వర్క్‌బుక్‌కే ముడిపడి ఉన్నాయి (wb.tb ఇవ్వలేదు).
