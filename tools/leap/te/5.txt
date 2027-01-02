@@ -1137,3 +1137,378 @@ E: The company name CAMLIN is printed in big letters. 'Soft White Erasers' tells
 T: తప్పు లేని వాక్యం ఏది?
 X: వాక్యం పెద్ద అక్షరంతో మొదలవ్వాలి, పేరు Andhra Pradesh, ప్రశ్న కాబట్టి చివర ?.
 E: It needs a capital letter at the start, capitals in Andhra Pradesh and a question mark at the end.
+#5e-15
+T: కింది రెండు వాక్యాలను బాగా కలిపేది ఏది?\nకప్పలు ఈగలను తింటాయి. గోదురు కప్పలు (toads) ఈగలను తింటాయి.
+X: చేసే పని ఒకటే కాబట్టి కర్తలను and తో కలిపితే చాలు: Frogs and toads eat flies.
+E: Both do the same thing, so join the subjects with 'and'.
+#5e-16
+T: గొర్రెల గుంపును FLOCK అంటారు.\nఆవుల గుంపును ఏమంటారు?
+X: a herd of cows = ఆవుల మంద. a pride of lions, a pack of wolves, a gang of thieves.
+E: We say a herd of cows, a pride of lions, a pack of wolves and a gang of thieves.
+#5e-17
+T: 'pots' పదాన్ని వెనుక నుంచి రాస్తే వచ్చేది:_______
+X: p-o-t-s → s-t-o-p: stop.
+E: p-o-t-s written backwards is s-t-o-p.
+#5e-18
+T: కింది వాక్యంలో గీత గీసిన పదానికి (Nikita's) బదులుగా ఏది వాడవచ్చు?\nనికిత సంచి ఎరుపుది.
+X: నికిత అమ్మాయి: Her bag. అబ్బాయికైతే His.
+E: Nikita is a girl, so we say 'Her bag'.
+#5e-19
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఏది?\nఅత్యాశ గల వ్యక్తి ఇంకో పెద్ద చాక్లెట్ __________ లాక్కున్నాడు.
+X: piece = ముక్క (i తర్వాత e). peace = శాంతి.
+E: 'piece' means a part. 'peace' means calm.
+#5e-20
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసే పదం ఏది?\nదారిదోపిడీ దొంగల _________ వల్ల రాత్రి ఆ రోడ్డుపై ప్రయాణం ప్రమాదకరమైంది.
+X: దొంగల గుంపును gang అంటారు. team ఆటగాళ్ళది, crew ఓడ/విమానం సిబ్బంది.
+E: A group of robbers is a 'gang'.
+#5e-21
+T: "నువ్వు ప్రకాశ్ కంటే ఎత్తా?"\n"కాదు, కానీ నేను __________."\nసంభాషణను సరిగ్గా పూర్తి చేసేది ఏది?
+X: as tall (as Prakash) = ప్రకాశ్ అంత ఎత్తు.
+E: 'as tall' means of the same height.
+#5e-22
+T: కింది పదాల గందరగోళాన్ని జాగ్రత్తగా చూడండి:\nchocolates - or - do you - like - better - sweets\nఏ అమరిక సరైన వాక్యం అవుతుంది?
+X: Do you like A or B better? – రెండిటిలో ఏది ఎక్కువ ఇష్టం అని అడిగే పద్ధతి. better చివర వస్తుంది.
+E: The pattern is: Do you like A or B better?
+#5e-23
+T: కింది పదాల గుంపుకు చెందని పదం ఏది?\n⟨1⟩
+X: chilli = మిరపకాయ. మిగిలినవన్నీ చలికి సంబంధించినవి: icy, chilly, wintry, freezing.
+E: 'chilli' is a hot vegetable. All the others are about cold.
+#5e-24
+T: గీత గీసిన పదం (sight) శబ్దానికి అతి దగ్గరగా ఉన్న పదం ఏది?\nముఖం లేని మనిషిని చూసి ఆమె భయపడింది.
+X: sight, cite రెండూ ఒకేలా (సైట్) పలుకుతారు.
+E: 'sight' and 'cite' are pronounced in the same way.
+#5e-25
+T: 'swimming' తో కలిసి కొత్త పదం చేసేది ఏది?
+X: swimming + pool = swimming pool (ఈత కొలను).
+E: swimming + pool = swimming pool.
+#5e-26
+T: 'request' (అభ్యర్థన) కు వ్యతిరేకం ఏది?
+X: request = మర్యాదగా అడగడం; order = ఆజ్ఞాపించడం.
+E: A request asks politely; an order commands.
+#5e-27
+T: కింది పదాల్లో (1 నుంచి 4) స్పెల్లింగ్ ⟪తప్పులు⟫ ఉన్నవి ఏవి?\n1. recieve\n2. fater\n3. comparision\n4. colour
+X: సరైనవి: receive, father/fatter, comparison. colour సరిగ్గా ఉంది.
+E: The correct forms are receive, father (or fatter) and comparison. 'colour' is right.
+#5e-29
+T: భరతనాట్య నర్తకి తన 'అరంగేట్రం' (మొదటి ప్రదర్శన) బాగా చేయడానికి ఎన్నో గంటలు సాధన చేసింది.\nఈ వాక్యం ప్రకారం ఆమెను ___________ అని చెప్పవచ్చు.
+X: ఎన్నో గంటలు సాధన చేయడం కష్టపడే గుణం: hardworking.
+E: Practising for several hours shows that she is hardworking.
+#5e-30
+T: 'MASTER' లోని అక్షరాలను మార్చి పెట్టి నీటి ప్రవాహం అనే అర్థం వచ్చే పదం చేయండి.
+X: stream = వాగు. మిగిలినవి పదాలు కావు.
+E: A 'stream' is a small river.
+#5e-31
+T: వాక్యాన్ని అర్థవంతంగా పూర్తి చేసేది ఎంచుకోండి.\nపొడవైన కథ వింటూ పిల్లలు ________ అయ్యారు.
+X: bored = విసుగు చెందిన. board = బల్ల/పలక, broad = వెడల్పైన.
+E: 'bored' means tired and not interested. 'board' is a flat piece of wood and 'broad' means wide.
+#5e-32
+T: వాక్యాన్ని అర్థవంతంగా పూర్తి చేసేది ఎంచుకోండి.\nసంగీతకారుల ________ ప్రదర్శన కోసం సాధన చేస్తోంది.
+X: సంగీతకారుల బృందం: a band of musicians.
+E: A group of musicians is called a 'band'.
+#5e-33
+T: ఈ గుర్తు ఎక్కడ కనిపిస్తుంది?\n⟨1⟩
+X: BUMP AHEAD = ముందు స్పీడ్ బ్రేకర్ ఉంది. రోడ్డు పక్కన ఉంటుంది.
+E: 'Bump ahead' warns drivers, so it stands along a road.
+#5e-34
+T: "మా కింద రెండు ఫ్లాట్లు ఉన్నాయి."\nసాధారణంగా దీని అర్థం ____________.
+X: కింద రెండు అంతస్తులు ఉంటే మాట్లాడేవారు మూడవ అంతస్తులో (third floor – ఎంపిక D) ఉన్నట్టు.
+E: With two flats below, the speaker lives on the third level of the building.
+#5e-35
+T: సీమ స్నేహితురాలికి బహుమతి ఇచ్చింది. లోపల ఏముందో తెలుసుకోవడానికి, పెట్టెపై లేని అక్షరాలను అమర్చమంది. ఆ పదాన్ని గుర్తించండి.\n⟨1⟩
+X: పెట్టెపై లేని అక్షరాలు e, p, r, s, u → purse (పర్సు).
+E: The letters missing on the box are e, p, r, s and u → purse.
+#5e-36
+T: కింది వాక్యాలు సరిగ్గా ఉండాలంటే ఏ మార్పు కావాలి?\nపోటీకి ముందు రాత్రి మోనాకు అసలు నిద్ర పట్టలేదు. తన గొంతు నొప్పి పుట్టి పాడలేకపోయినట్టు కల వచ్చింది.
+X: couldn't లో ఇప్పటికే not ఉంది. మళ్ళీ no రాకూడదు: couldn't get any sleep.
+E: 'couldn't' already has 'not', so we say 'couldn't get any sleep'.
+#5e-37
+T: సంభాషణను అర్థవంతంగా పూర్తి చేసేది ఏది?\nరషీద్: "మా ఇంట్లో కొన్ని చాక్లెట్లు ఉన్నాయి. నీకు కావాలా?"\nరికిన్: "______________."
+X: వద్దు అని మర్యాదగా చెప్పడం: No, thank you.
+E: The polite way to refuse is "No, thank you."
+#5e-38
+T: SARS గురించి ఇంకొంచెం తెలుసుకోవాలని ఉంది.\nపై వాక్యంలో "I'd" దేనికి సంక్షిప్త రూపం?
+X: I'd like to = I would like to.
+E: I'd like to = I would like to.
+#5e-39
+T: వాక్యంలో ఏ భాగంలో తప్పు ఉంది?\nనేను బడికి వెళ్ళినప్పుడు నా స్నేహితుడికి చాక్లెట్ ఇస్తాను.
+X: భవిష్యత్తు గురించి చెప్పేటప్పుడు when తర్వాత will రాదు: When I go to school.
+E: After 'when' we do not use 'will': When I go to school...
+#5e-40
+T: 'పెరగడం మొదలుపెట్టు' అనే అర్థం వచ్చే పదం ఏది?
+X: germinate = మొలకెత్తు. terminate = ముగించు, determine = నిర్ణయించు.
+E: 'germinate' means to begin to grow, as a seed does.
+#5e-41
+T: "జంతువులకు ఆహారం పెట్టవద్దు!" అనే బోర్డు ఎక్కడ ఉంటుంది?
+X: చాలా జంతువులను చూడడానికి వెళ్ళే చోటు జంతు ప్రదర్శనశాల (zoo).
+E: People see many animals at the zoo.
+#5e-42
+T: వీటిలో 'a' శబ్దం మిగిలిన వాటికి భిన్నంగా ఉన్న పదం ఏది?\nh⟦a⟧rm, m⟦a⟧rk, w⟦a⟧rm, m⟦a⟧sk, b⟦a⟧rn
+X: warm ను "వామ్/వార్మ్" లా "ఓ" శబ్దంతో పలుకుతారు; మిగిలిన వాటిలో "ఆ" శబ్దం.
+E: In 'warm' the 'a' sounds like 'aw'. In the others it sounds like 'ah'.
+#5e-43
+T: 'Giraffe' (జిరాఫీ) అనే వ్యాసంలో జిరాఫీ ఎత్తు గురించి సమాచారం ఏ ఉపశీర్షిక కింద వెతుకుతారు?
+X: ఎత్తు శరీర లక్షణం: Physical Features.
+E: Height is a feature of the body, so look under 'Physical Features'.
+#5e-44
+T: ఉదాహరణ చూడండి:\n'flame' (మంట), 'shoot' (కాల్చు) వేర్వేరు అర్థాలున్న పదాలు. రెండిటికీ బదులుగా 'fire' అనే ఒకే పదం వాడవచ్చు.\nఅలాగే 'similar' (ఒకేలాంటి), 'enjoy' (ఇష్టపడు) రెండు అర్థాలూ వచ్చే ఒకే పదం ఏది?
+X: like = లాంటి (It is like a ball), like = ఇష్టపడు (I like music).
+E: 'like' means similar (like a ball) and also enjoy (I like music).
+#5e-45
+T: 'disorder' లో 'dis-' కు ఉన్న అర్థమే ఏ పదంలో ఉంది?
+X: disorder లో dis- = "కాదు / వ్యతిరేకం". disagree = అంగీకరించకపోవు. మిగిలిన పదాల్లో dis- విడి భాగం కాదు.
+E: In 'disorder' dis- means not. 'disagree' means not agree.
+#5e-46
+T: ఏ వాక్యంలో ⟪తప్పు⟫ ఉంది?
+X: there = అక్కడ. ఇక్కడ their (వారి) రావాలి: in their friend's car.
+E: 'there' means in that place. It should be 'their friend's car'.
+#5e-47
+T: పులులను ఎందుకు కాపాడాలో మీరు వ్యాసం రాస్తున్నారు. మీ వ్యాసం ఏ ప్రశ్నకు బాగా జవాబిస్తుంది?
+X: ఎందుకు కాపాడాలి అంటే పులి ప్రాముఖ్యం ఏమిటో చెప్పాలి.
+E: To say why tigers must be cared for, we must tell why they are important.
+#5e-48
+T: The rain was heavy this morning that many places were flooded.\nవాక్యం సరిగ్గా ఉండాలంటే 'so' ఎక్కడ కలపాలి? (ఈ ఉదయం వాన ఎంత ఎక్కువ కురిసిందంటే చాలా చోట్లు మునిగిపోయాయి)
+X: so + heavy + that = అంత ఎక్కువ... ఎంతంటే. was తర్వాత so రావాలి.
+E: The pattern is 'so heavy that', so 'so' comes after 'was'.
+#5e-49
+T: ఒకటి నుంచి పది వరకు సంఖ్యల పేర్లలో (English) నిఘంటువులో ముందుగా వచ్చేది ఏది?
+X: eight (e) అనేది five, four (f), nine (n) కంటే ముందు వస్తుంది.
+E: 'eight' begins with e, which comes before f and n.
+#5e-50
+T: 'a cluster of __________' ను సరిగ్గా పూర్తి చేసేది ఏది?
+X: a cluster of stars = నక్షత్రాల గుంపు.
+E: We say 'a cluster of stars'.
+#5e-51
+T: 'like' పదాన్ని 'ఒకేలా కనిపించే, అదే పనికి వాడగల రెండు వస్తువులు' అనే అర్థంలో వాడిన వాక్యం ఏది?
+X: The box is like a stool – పెట్టె స్టూలులా ఉంది, కూర్చోవడానికి వాడవచ్చు. A, D లలో like = ఇష్టం.
+E: The box looks like a stool and can be used as one. In A and D 'like' means enjoy or want.
+#5e-52
+T: ఖాళీని సరిగ్గా పూర్తి చేసే ప్రశ్న ఏది?\nనీ ముఖం ఎర్రగా, ఉబ్బినట్టు ఉంది. ________________
+X: ప్రశ్నలో సహాయక క్రియ (Were) ముందు, కర్త (you) తర్వాత రావాలి.
+E: In a question the helping verb comes before the subject: Were you...?
+#5e-53
+T: ఖాళీలకు సరిపోయే పదాలు ఎంచుకోండి.\n__________ వల్ల అయిన గాయం బాధను వేటగాడు __________ లేకపోయాడు.
+X: bear = భరించు, bear = ఎలుగుబంటి. bare = ఆచ్ఛాదన లేని. రెండు చోట్లా bear.
+E: 'bear' means to put up with and is also an animal. 'bare' means uncovered.
+#5e-54
+T: 'b⟦ur⟧n' లో గీత గీసిన అక్షరాల శబ్దం ఉన్న పదం ఏది?
+X: burn, heard రెండిటిలోనూ "అర్" శబ్దం ఒకటే.
+E: 'burn' and 'heard' have the same 'er' sound.
+#5e-55
+T: స్పెల్లింగ్ ⟪తప్పుగా⟫ ఉన్న పదం ఏది?
+X: సరైనది interest: in-ter-est.
+E: The correct spelling is 'interest': in-ter-est.
+#5e-56
+T: గీత గీసిన మాటకు బదులుగా ఏ పదం వాడవచ్చు?\nమావటి ఏనుగుపై నుంచి ⟦దిగి⟧ దాన్ని కొట్టానికి తీసుకెళ్ళాడు.
+X: dismounted = (జంతువు/సైకిలుపై నుంచి) దిగు. disembarked = ఓడ/విమానం నుంచి దిగు.
+E: We 'dismount' from an animal and 'disembark' from a ship or plane.
+#5e-57
+T: రెండు వాక్యాలను బాగా కలిపేది ఏది?\nనాకు సహాయం కావాలి. ఈ లెక్క చేయలేను.
+X: without help = సహాయం లేకుండా. ఈ లెక్క సహాయం లేకుండా చేయలేను.
+E: 'without help' joins both ideas in one sentence.
+#5e-58
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\nపండుగలు ___________ ఆదివారం వచ్చి మనకు ఒక సెలవు పోతుంది.
+X: occasionally (అప్పుడప్పుడు): రెండు c లు, ఒక s, రెండు l లు.
+E: 'occasionally' has two c's, one s and two l's.
+#5e-59
+P: -
+T: స్పెల్లింగ్ ⟪తప్పుగా⟫ ఉన్న పదం ఏది?
+X: సరైనది memorable: memor + able.
+E: The correct spelling is 'memorable': memor + able.
+#5e-60
+P: -
+T: ఇచ్చిన వాక్యాలను ఒకే వాక్యంగా బాగా కలిపేది ఏది?\nరోనక్ చాక్లెట్ తిన్నాడు. తర్వాత స్నేహితులను కలవడానికి బయటకు వెళ్ళాడు.
+X: ముందు తిన్నాడు, తర్వాత వెళ్ళాడు: After Ronak ate..., he went out...
+E: He ate first and went out later: After Ronak ate his chocolate, he went out...
+#5e-61
+P: -
+T: వీటిలో ఆజ్ఞ (command) ఇచ్చే వాక్యం ఏది?
+X: "Write the date..." – కర్త లేకుండా క్రియతో మొదలై, చేయమని చెబుతోంది.
+E: "Write the date..." begins with a verb and tells us to do something.
+#5e-62
+T: ఏ వాక్యంలో ⟪తప్పు⟫ ఉంది?
+X: road, rode తారుమారయ్యాయి: I rode my bicycle... on the bumpy road.
+E: 'road' and 'rode' are mixed up: I rode my bicycle on the bumpy road.
+#5e-63
+T: వాక్యం సరిగ్గా ఉండాలంటే ఏ మార్పు చేయాలి?\nMy week of journeys have just begun. (నా ప్రయాణాల వారం ఇప్పుడే మొదలైంది.)
+X: కర్త "My week" ఏకవచనం కాబట్టి has రావాలి.
+E: The subject is 'My week', which is singular, so we need 'has'.
+#5e-64
+T: వాక్యాన్ని అర్థవంతంగా పూర్తి చేసే పదాల జంట ఏది?\nపగిలిన కిటికీ __________ వల్ల గాయమైన చేతిలో నాకు _____ అనిపించింది.
+X: pain = నొప్పి, pane = కిటికీ అద్దం. రెండూ ఒకేలా పలుకుతారు.
+E: 'pain' is what you feel; a 'pane' is the glass of a window.
+#5e-65
+T: పదాలను అకారాది క్రమంలో పెడితే ⟪రెండవదిగా⟫ వచ్చేది ఏది?
+X: క్రమం: flicker (c), flight (g), flimsy (m), flinch (n). రెండవది flight.
+E: The order is flicker, flight, flimsy, flinch.
+#5e-66
+T: పేర్లను అకారాది క్రమంలో పెడితే ⟪రెండవదిగా⟫ వచ్చేది ఏది?
+X: క్రమం: Sandeep (d), Sangeetha (g), Sanjyukta (j), Sanket (k).
+E: The order is Sandeep, Sangeetha, Sanjyukta, Sanket.
+#5e-67
+T: ముందు నుంచి, వెనుక నుంచి ఒకేలా చదివే పదాన్ని పాలిండ్రోమ్ అంటారు (ఉదా: వికటకవి).\nవీటిలో 'సమతలం/ఎగుడుదిగుడు లేని' అనే అర్థం వచ్చేది ఏది?
+X: level = సమతలం. l-e-v-e-l రెండు వైపుల నుంచీ ఒకటే.
+E: 'level' means flat and reads the same both ways.
+#5e-68
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nపిల్లలు పేక ముక్కల _________ తో కొన్ని ఆటలు ఆడాలనుకున్నారు.
+X: a pack of cards = పేక ముక్కల కట్ట.
+E: We say 'a pack of cards'.
+#5e-69
+T: క్రమంగా వచ్చే 'swishing' (స్విష్-స్విష్) శబ్దం దేనికి సంబంధించినది?
+X: వాన రోజు కారు వైపర్లు అటూ ఇటూ కదులుతూ క్రమంగా ఆ శబ్దం చేస్తాయి.
+E: Car wipers moving from side to side make a regular swishing sound.
+#5e-70
+T: 'b⟦ea⟧rd' లో గీత గీసిన అక్షరాల శబ్దమే ఉన్న పదం ఏది?
+X: beard (బియర్డ్), queer (క్వియర్) – "ఇయర్" శబ్దం ఒకటే.
+E: 'beard' and 'queer' have the same 'eer' sound.
+#5e-71
+T: వాక్యాన్ని పూర్తి చేసే సరైనది ఎంచుకోండి.\nఖాళీ సమయం ఉందని నా స్నేహితురాలు టీవీలో కార్టూన్ షో __________ అంది.
+X: టీవీ కార్యక్రమం కొంతసేపు చూడడాన్ని watch అంటాం.
+E: We 'watch' a show on television.
+#5e-72
+T: సతీశ్ విమానాశ్రయంలో ఎదురుచూస్తున్నాడు; అతని విమానం సమయానికి రాలేదు.\nటీవీ తెరపై వచ్చిన ఈ సందేశాన్ని పూర్తి చేసేది ఏది?\nFLIGHT JW165 TO DELHI __________
+X: DELAYED = ఆలస్యమైంది.
+E: 'DELAYED' means it is late.
+#5e-73
+T: వాక్యాన్ని పూర్తి చేసే సరైనది ఎంచుకోండి.\nప్రమాదంలో ఎవరూ చనిపోలేదు, __________.
+X: చనిపోలేదు – కానీ చాలా మంది గాయపడ్డారు: but.
+E: Nobody died, but many were injured. 'but' joins opposite ideas.
+#5e-74
+T: కింది పదాలను సరైన వాక్యంగా అమర్చినది ఎంచుకోండి.\nAndaman/ Islands/ been/ ever/ the/ to/ have/ you /?
+X: Have you ever been to...? = ఎప్పుడైనా వెళ్ళావా? ever అనేది you తర్వాత వస్తుంది.
+E: The pattern is: Have you ever been to...?
+#5e-75
+T: ఏ పదంలో అచ్చు శబ్దం మిగిలిన వాటికి భిన్నంగా ఉంది?
+X: father, rather, farther లలో "ఆ"; gather లో "యా" (చిన్న a) శబ్దం.
+E: father, rather and farther have 'ah'. 'gather' has the short 'a' as in cat.
+#5e-76
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\nతోటలో తెల్ల నెమలి నాజూగ్గా నాట్యం చేసే __________ దృశ్యం చూశాం.
+X: beautiful సరైనది. మిగిలినవి brilliant, remarkable, amazing అని ఉండాలి.
+E: 'beautiful' is correct. The others should be brilliant, remarkable and amazing.
+#5e-77
+T: ఏ పదంలో మొదటి భాగాన్ని తీసి 'arm' పెడితే అర్థవంతమైన పదం వస్తుంది?
+X: handchair → armchair (చేతులు ఆనించే కుర్చీ).
+E: handchair → armchair, a chair with supports for the arms.
+#5e-78
+T: గీత గీసిన మాటకు ⟪వ్యతిరేక⟫ అర్థం ఉన్నది ఏది?\nస్టేషన్‌కు ⟦బయలుదేరే⟧ సమయం దగ్గరపడుతోంది.
+X: leave for = (ఒక చోటికి) బయలుదేరు × return from = (ఆ చోటి నుంచి) తిరిగి రా.
+E: 'leave for' means to start towards; the opposite is 'return from'.
+#5e-79
+T: నిఘంటువులో 'host' నుంచి 'house' వరకు ఉన్న పేజీలో, 'house' కు సరిగ్గా ముందు వచ్చే పదం ఏది?
+X: క్రమం: host, hostess, hotel, hound, hour, house. house కు ముందు hour.
+E: The order is host, hostess, hotel, hound, hour, house.
+#5e-80
+T: 'similar' (ఒకేలాంటి), 'enjoy' (ఇష్టపడు) రెండు అర్థాలూ వచ్చే పదం ఎంచుకోండి.\nఉదా: 'flame', 'shoot' వేర్వేరు అర్థాలున్నా రెండిటికీ 'fire' అనే ఒకే పదం వాడవచ్చు.
+X: like = లాంటి, like = ఇష్టపడు.
+E: 'like' means similar and also enjoy.
+#5e-81
+T: కింది రెండు వాక్యాలను బాగా కలిపేది ఏది?\nకప్పలు ఈగలను తింటాయి. గోదురు కప్పలు (toads) ఈగలను తింటాయి.
+X: చేసే పని ఒకటే కాబట్టి కర్తలను and తో కలిపితే చాలు.
+E: Both do the same thing, so join the subjects with 'and'.
+#5e-82
+T: సంభాషణను సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\n"నువ్వు ప్రకాశ్ కంటే ఎత్తా?"\n"కాదు, కానీ నేను ________."
+X: as tall (as Prakash) = ప్రకాశ్ అంత ఎత్తు.
+E: 'as tall' means of the same height.
+#5e-83
+T: 'ENTERTAINMENT' లోని అక్షరాలతో ⟪మాత్రమే⟫ చేయగల పదం ఏది?
+X: TREATMENT అక్షరాలన్నీ అందులో ఉన్నాయి. ENTRY కి Y, MENTAL కి L, MAINTAINED కి D కావాలి – అవి లేవు.
+E: All letters of TREATMENT are there. ENTRY needs Y, MENTAL needs L and MAINTAINED needs D.
+#5e-85
+T: వాక్యంలో ఏ భాగంలో తప్పు ఉంది?\nనేను బడికి వెళ్ళినప్పుడు నా స్నేహితుడికి చాక్లెట్ ఇస్తాను.
+X: when తర్వాత will రాదు: When I go to school.
+E: After 'when' we do not use 'will': When I go to school...
+#5e-86
+T: పదాలు సరైన అకారాది క్రమంలో ఉన్నది ఎంచుకోండి.
+X: మూడవ అక్షరం చూడండి: a, e, i, o, r → shady, shelter, shiver, shock, shrink.
+E: Look at the third letter: a, e, i, o, r.
+#5e-87
+T: నాకు సహాయం కావాలి. ఈ లెక్క చేయలేను.\nరెండు వాక్యాలను బాగా కలిపేది ఏది?
+X: without help = సహాయం లేకుండా.
+E: 'without help' joins both ideas in one sentence.
+#5e-88
+T: ఖాళీని సరిగ్గా పూర్తి చేసే ప్రశ్న ఏది?\nనీ ముఖం ఎర్రగా, ఉబ్బినట్టు ఉంది. ______________
+X: ప్రశ్నలో సహాయక క్రియ ముందు వస్తుంది: Are you suffering...?
+E: In a question the helping verb comes first: Are you suffering...?
+#5e-90
+T: కింది వాక్యం ⟪చివర⟫ ఏ విరామ చిహ్నం రావాలి?\nనెమలి ఎంత అందమైన పక్షి_____
+X: ఆశ్చర్యాన్ని తెలిపే వాక్యం – ఆశ్చర్యార్థకం (!).
+E: It shows a strong feeling, so it ends with an exclamation mark (!).
+#5e-91
+T: 'HOUSE' లోని మధ్య శబ్దమే ఉన్న పదం ఏది?\n⟨1⟩
+X: house, fowl లలో "ఔ" శబ్దం. మిగిలిన వాటిలో "ఆ/ఓ" శబ్దం.
+E: 'house' and 'fowl' have the same 'ow' sound.
+#5e-92
+T: స్పెల్లింగ్ ⟪తప్పుగా⟫ ఉన్నది ఏది?
+X: సరైనది interest.
+E: The correct spelling is 'interest'.
+#5e-93
+T: మిథాలి సంభాషణను అర్థవంతంగా పూర్తి చేసేది ఏది?\nమేఘ: నాకు ఐస్‌క్రీమ్ అంటే ఎంతో ఇష్టం!\nమిథాలి: మ్‌మ్‌మ్, _________
+X: I love → do వాడాలి: so do I! (నాకూ అంతే!)
+E: 'I love' takes 'do': So do I!
+#5e-94
+T: గీత గీసిన పదం (tie) ఈ వాక్యంలో ఏ అర్థంలో వాడారు?\nఆటను ⟦సమం⟧ చేయడానికి బడి ఫుట్‌బాల్ జట్టుకు ఇంకో గోల్ కావాలి.
+X: ఆటల్లో tie = రెండు జట్ల స్కోరు సమానం కావడం.
+E: In games 'to tie' means to make the scores equal.
+#5e-95
+T: వాక్యాన్ని బాగా పూర్తి చేసేది ఏది?\nబెల్లా తన స్నేహితురాలితో మాట్లాడనని చెప్పింది __________
+X: until she said 'Sorry' = ఆమె 'Sorry' చెప్పేంత వరకు.
+E: She would not speak until her friend said 'Sorry'.
+#5e-96
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\n___________ కాలికి గాయంతో యుద్ధం నుంచి తిరిగి వచ్చాడు.
+X: commander సరైనది. మిగిలినవి soldier, warrior, colonel అని ఉండాలి.
+E: 'commander' is correct. The others should be soldier, warrior and colonel.
+#5e-97
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\nకొబ్బరి చట్నీ కోసం అమ్మ చిప్ప నుంచి కొబ్బరి __________.
+X: scrape → scraped (తురిమింది). scrapped (scrap నుంచి) = రద్దు చేసింది.
+E: scrape → scraped. 'scrapped' comes from 'scrap' and means thrown away.
+#5e-98
+T: గులాబ్ జామూన్లు తిన్నప్పుడు ఏమి జరిగిందో అనిత కింది నాలుగు వాక్యాల్లో చెబుతోంది.\nవీటిలో ⟪చివరగా⟫ జరిగి ఉండేది ఏది?
+X: పది తింది → కడుపు నిండింది → రాత్రి జబ్బు చేసింది → మళ్ళీ చూడాలని కూడా లేదు.
+E: She ate ten → felt full → got sick at night → does not want to see them again.
+#5e-99
+T: మంచి నడవడిక వల్ల అతను చాలా ⟦ఇష్టపడదగిన⟧ (likeable) వ్యక్తి.\n'likeable' లో 'able' కు ఉన్న అర్థమే ఏ పదంలో ఉంది?
+X: able = "చేయదగిన/చేయగల". breakable = పగిలిపోగల. stable, fable, constable లలో అలా విడదీయలేం.
+E: 'able' means 'can be'. breakable = can be broken. The other words cannot be split like that.
+#5e-100
+T: విరామ చిహ్నం సరిగ్గా ఉన్నది ఏది?
+X: What a beautiful day...! – ఆశ్చర్యాన్ని తెలిపే వాక్యం చివర ! రావాలి.
+E: A sentence showing strong feeling ends with '!'.
+#5e-101
+T: 'is' ను సరిగ్గా వాడిన వాక్యం ఏది?
+X: is ఏకవచనానికి: She is. hands, books, ears బహువచనాలు – are రావాలి.
+E: 'is' goes with one: She is. hands, books and ears need 'are'.
+#5e-102
+T: వ్యాకరణపరంగా సరైన వాక్యాన్ని ఎంచుకోండి.
+X: These books are – సరైనది. I do, My children are, We run అని ఉండాలి.
+E: 'These books are' is right. The others should be I do, My children are and We run.
+#5e-103
+T: వ్యాకరణపరంగా సరైన వాక్యం ఏది?
+X: వస్తువులకు which, మనుషులకు who వాడతాం: the cap which is torn.
+E: We use 'which' for things and 'who' for people.
+#5e-104
+T: వ్యాకరణపరంగా సరైన వాక్యం ఏది?
+X: నగరాలు, చాలా దేశాల పేర్ల ముందు the రాదు: Kuala Lumpur, Malaysia.
+E: We do not use 'the' before names of cities and most countries.
+#5e-105
+T: ప్రశ్నను పూర్తి చేసే సరైనది ఎంచుకోండి.\nరేపు నిన్ను ఎన్ని గంటలకు కలవాలో నాకు __________?
+X: tell + me (ఎవరికి చెప్పాలో వెంటనే వస్తుంది). say me అనకూడదు.
+E: We say 'tell me', not 'say me'.
+#5e-106
+T: 'SLATE' ను మార్చి పెడితే 'STEAL' (దొంగిలించు) వస్తుంది.\nవీటిలో ఏ పదం అక్షరాలను మార్చి పెడితే 'jump' (దూకు) అనే అర్థం వచ్చే పదం వస్తుంది?
+X: PALE → LEAP (దూకు).
+E: PALE → LEAP, which means jump.
+#5e-107
+T: స్పెల్లింగ్ తప్పున్న పదం ఏది?
+X: సరైనది caterpillar (గొంగళి పురుగు): చివర "ar".
+E: The correct spelling is 'caterpillar', ending in 'ar'.
+#5e-108
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\nనిన్నటి భారీ వానలో చాలా __________, ఉరుములు వచ్చాయి.
+X: lightning = మెరుపు. lightening = తేలిక చేయడం.
+E: 'lightning' is the flash in the sky. 'lightening' means making lighter.
+#5e-109
+T: గీత గీసిన పదానికి ⟪వ్యతిరేక⟫ పదంతో వాక్యాన్ని పూర్తి చేయండి.\nరాత్రి విధుల్లో ఉన్న పోలీసులు ⟦నిద్రమత్తులో⟧ ఉండకూడదు; నేరస్థులను పట్టుకోవడానికి __________ ఉండాలి.
+X: sleepy × alert (అప్రమత్తంగా).
+E: The opposite of 'sleepy' here is 'alert' – wide awake and watchful.
+#5e-110
+T: గీత గీసిన పదానికి అర్థంలో ⟪అతి దగ్గరి⟫ పదం ఏది?\nఈ రోజు షోరూమ్‌లో సరికొత్త రకం ⟦కొత్త⟧ సైకిలు చూశాను.
+X: new ≈ modern (ఆధునిక). ancient = పురాతన.
+E: 'new' is closest to 'modern'. 'ancient' means very old.
