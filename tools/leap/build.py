@@ -19,6 +19,7 @@ def load(c):
 def te(c,IT,PS={}):
     """te/<c>.txt: #id / T: ప్రశ్న (బొమ్మ గుర్తులు ⟨1⟩ ⟨~1⟩ అలాగే, \\n = కొత్త వరుస) / O: a | b | c | d (అవసరమైతే) / X: తెలుగు వివరణ / E: English వివరణ
     Q: = ఇంగ్లీషు ప్రశ్నను సరిచేయాలంటే (బొమ్మ గుర్తులు తప్పు చోట ఉంటే)
+    OE: a | b | c | d = ఇంగ్లీషు ఆప్షన్లను సరిచేయాలంటే (అదనపు అక్షరాలు చేరినప్పుడు)
     P: - = సంబంధం లేని ఉమ్మడి సమాచారం (passage) తీసేయడం
     ఉమ్మడి సమాచారం (passage) కు: #p4s2-11 / T: తెలుగు (బొమ్మ గుర్తులు లేకుండా)"""
     p=os.path.join(H,'te',f'{c}.txt');D={};cur=None
@@ -29,8 +30,8 @@ def te(c,IT,PS={}):
         if not ln.strip(): continue
         if ln[0]=='#': cur=ln[1:].strip();assert cur in IT or cur in PS,cur;D[cur]={};continue
         k,v=ln.split(': ',1);v=v.replace('\\n','\n').strip()
-        if k=='O': v=[a.strip() for a in v.split(' | ')];assert len(v)==4,(cur,v)
-        D[cur][{'T':'t','O':'ot','X':'x','E':'e','Q':'q','P':'p'}[k]]=v
+        if k in('O','OE'): v=[a.strip() for a in v.split(' | ')];assert len(v)==4,(cur,v)
+        D[cur][{'T':'t','O':'ot','X':'x','E':'e','Q':'q','P':'p','OE':'o'}[k]]=v
     for i in [i for i in D if i in PS]: PS[i]['te']=D.pop(i)['t']
     for i,d in D.items():
         assert {'t','x','e'}<=set(d),i;assert M(d['t'])==M(d.get('q',IT[i]['q'])),(i,'picture marks')
