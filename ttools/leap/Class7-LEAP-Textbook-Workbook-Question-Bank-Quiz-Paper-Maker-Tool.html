@@ -696,8 +696,8 @@ function body(it){
  const a=segs(it.t),b=segs(it.q);if(a.length!=b.length)return rich(it.t,F,'qt')+rich(it.q.replace(/⟨\d+⟩/g,''),F,'qs',1);
  return a.map((g,i)=>g[1]?img(F[g[1]-1]):(g[0]?`<div class="qt">${txt(g[0],F)}</div>`:'')+(b[i][0]?`<div class="qs" lang="en">${txt(b[i][0],F)}</div>`:'')).join('')}
 function opTxt(it,o){
- const F=it.of&&it.of[o],e=txt(it.o[o],F,F&&F.length?oiW(it):0);if(F&&F.length||it.s=='e'||!it.ot||lang=='en')return `<span>${e}</span>`;
- const t=txt(it.ot[o]);return lang=='both'&&t!=e?`<span>${t}<small lang="en">${e}</small></span>`:`<span>${t}</span>`}
+ const F=it.of&&it.of[o],e=txt(it.o[o],F,F&&F.length?oiW(it):0);if(it.s=='e'||!it.ot||lang=='en'||(F&&F.length&&!/[\u0C00-\u0C7F]/.test(it.ot[o])))return `<span>${e}</span>`;
+ const t=txt(it.ot[o],F,F&&F.length?oiW(it):0);return lang=='both'&&t!=e?`<span>${t}<small lang="en">${e}</small></span>`:`<span>${t}</span>`}
 const oiW=it=>!it.of?0:Math.max(0,...it.of.map((a,i)=>a.length&&/⟨\d/.test(it.o[i])?Math.max(...a.map(n=>n=='X'?0:IMS(n)[0])):0));
 function optsH(it,ord,o){ // o:{pick,show,btn}
  const w=oiW(it),sh=it.o.concat(it.ot||[]).every(x=>pl(x).length<11);
