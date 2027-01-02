@@ -1410,7 +1410,7 @@ T: ఇక్కడున్న అంకెల కార్డుల్లో �
 X: చివర సరి అంకె 4 లేదా 6. 4 చివర పెడితే 976314 – అతి పెద్దది. (976431 బేసి.)
 E: The last digit must be 4 or 6. With 4 at the end we get 976314, the largest. (976431 is odd.)
 #6m2-102
-T: 654312, 76536 రెండూ 8 తో భాగించబడతాయి. వీటిలో 8 తో భాగించబడ⟪కపోవచ్చు⟫ అనదగినది ఏది?
+T: 654312, 76536 రెండూ 8 తో భాగించబడతాయి. వీటిలో 8 తో ⟪భాగించబడకుండా⟫ ఉండే అవకాశం దేనికి ఉంది?
 X: 8 గుణిజాల కూడిక, తీసివేత, గుణకారం 8 తో భాగించబడతాయి. భాగహారానికి ఆ హామీ లేదు: 16 ÷ 8 = 2.
 E: Sums, differences and products of multiples of 8 are divisible by 8. Quotients need not be: 16 ÷ 8 = 2.
 #6m2-111
@@ -1491,3 +1491,256 @@ T: ⟨1⟩\nఒక నగరంలో కొంత భాగం పటం ఇద
 O: మ్యూజియం | మార్కెట్ | సరస్సు | కృష్ణ దేవాలయం
 X: 4 కి.మీ. అంటే పటంపై 8 సెం.మీ. అన్నిటికంటే దూరంగా ఉన్నది కృష్ణ దేవాలయం.
 E: 4 km is 8 cm on the map. The Krishna Temple is the farthest.
+#6e-1
+T: వీటిలో మతపరమైన ఆచారాన్ని / కర్మను తెలిపే పదం ఏది?
+X: rite = ఆచారం, కర్మ. right = కుడి/సరైన, write = రాయు, wright = తయారుచేసేవాడు. ఉచ్చారణ ఒకటే, అర్థాలు వేరు.
+E: 'rite' is a religious ceremony. 'right', 'write' and 'wright' sound the same but have other meanings.
+#6e-2
+T: గీత గీసిన పదాలకు బాగా సరిపోయే ఒకే పదం ఎంచుకోండి.\nచక్కెర ఏ ఉష్ణోగ్రత దగ్గర ⟦స్ఫటికాలుగా మారుతుందో⟧ తెలుసుకోవడానికి ప్రయోగం చేశాం.
+X: sugar ఏకవచనం, వర్తమానం: crystallises = స్ఫటికాలుగా మారుతుంది.
+E: 'sugar' is singular, so the verb is 'crystallises' (forms crystals).
+#6e-3
+T: ఈ ప్రశ్నకు ⟪అతి సరైన⟫ జవాబు ఎంచుకోండి:\nనువ్వు నీ స్నేహితులకు ఎప్పుడు ఉత్తరం రాస్తావు?
+X: When (ఎప్పుడు) అడిగారు; సమయం చెప్పే జవాబు: whenever I have the time = సమయం దొరికినప్పుడల్లా.
+E: 'When' asks about time. 'whenever I have the time' tells the time.
+#6e-4
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nఆటలమ్మ, టైఫాయిడ్, జ్వరం, విరేచనాలతో బాధపడేవాళ్ళంతా _______________.
+X: patients = రోగులు. patience = ఓర్పు. మిగిలినవి తప్పు స్పెల్లింగ్.
+E: 'patients' are sick people. 'patience' means being calm. The other two are wrongly spelt.
+#6e-5
+T: వాక్యంలో గీత గీసిన పదం అర్థాన్ని తెలిపేది ఎంచుకోండి.\nఆటను ⟦సమం (tie)⟧ చేయడానికి జట్టుకు ఇంకొక పాయింటు కావాలి.
+X: tie the game = రెండు జట్లకూ సమాన స్కోరు రావడం. tie కు "కట్టు" అనే అర్థం ఇక్కడ సరిపోదు.
+E: To 'tie' a game is to make the same score. Here it does not mean to fasten.
+#6e-6
+T: ఈ సంభాషణకు సరిపోయే జవాబు ఎంచుకోండి.\nకాస్త విరామం తీసుకోరాదా? _________ ఫ్లేవర్డ్ పాలు తాగుతావా?
+X: ఏదైనా ఇవ్వజూపుతూ అడిగే ప్రశ్నలో some వాడతాం: Would you like to have some...?
+E: We use 'some' when we offer something: Would you like to have some...?
+#6e-7
+T: 'snake' (పాము) కు బాగా సంబంధించిన పదం ఏది? (సూచనకు కింది వాక్యంలో 'fox', 'fur' చూడండి.)\nనక్కకు బొచ్చు (fur) ఎలాగో పాముకు ___________ అలాగ.
+X: fur నక్క శరీరంపై ఉండే కవచం. పాము శరీరంపై పొలుసులు = scales.
+E: Fur covers a fox's body. Scales cover a snake's body.
+#6e-8
+T: తప్పు లేని వాక్యం ఏది?
+X: పేర్లు పెద్ద అక్షరంతో: Mehtas, Swastik Society. ప్రశ్న కాబట్టి చివర ?.
+E: Names start with capitals: Mehtas, Swastik Society. It is a question, so it ends with '?'.
+#6e-9
+T: 'fence' తో బాగా ప్రాస కలిసే పదం ఏది?
+X: fence, sense – చివరి శబ్దం ఒకటే (-ens). scents, cents లో "ట్స్", friends లో "డ్జ్".
+E: 'fence' and 'sense' end with the same sound. 'scents' and 'cents' end in 'ts'.
+#6e-10
+T: అరటిపండ్ల సమూహాన్ని ఏమంటారు?
+X: a bunch of bananas = అరటిపండ్ల గెల/అత్తం.
+E: We say 'a bunch of bananas'.
+#6e-11
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\n__________ ఆరోగ్యానికి మంచివి.
+X: tomato → బహువచనం tomatoes (o తర్వాత es).
+E: The plural of tomato is 'tomatoes' (add -es).
+#6e-12
+T: వాక్యాన్ని బాగా పూర్తి చేసే పదం ఎంచుకోండి.\nనేను ___________ బొమ్మలు గీస్తానని మా డ్రాయింగ్ టీచర్ చెప్పారు.
+X: draw (క్రియ) ఎలా అని చెప్పడానికి క్రియా విశేషణం: well. good, nice నామవాచకాలకు.
+E: An adverb tells how we draw: 'well'. 'good' and 'nice' describe nouns.
+#6e-13
+T: కింది పదాల్లో మిగిలిన వాటి కంటే ⟪భిన్నమైనది⟫ ఏది?\n⟨1⟩
+X: huge, gigantic, enormous, immense = చాలా పెద్ద. terrifying = భయంకరమైన.
+E: huge, gigantic, enormous and immense mean very big. 'terrifying' means causing great fear.
+#6e-14
+T: కింది వాక్యం అర్థాన్ని ఇచ్చే నోటీసు ఏది?\nమీరు లోపలికి వెళ్ళకూడదు.
+X: Danger! Keep out! = ప్రమాదం! బయటే ఉండండి (లోపలికి రావద్దు).
+E: 'Danger! Keep out!' means you must not go in.
+#6e-15
+T: ఖాళీకి సరైన పదం ఎంచుకోండి.\nబయట చలిగా ఉంది కాబట్టి వెచ్చని ________ వేసుకోమని అమ్మ చెప్పింది.
+X: clothes = దుస్తులు. cloth = గుడ్డ; cloths = గుడ్డ ముక్కలు; clots = గడ్డలు.
+E: 'clothes' are what we wear. 'cloth' is material and 'cloths' are pieces of it.
+#6e-16
+T: 'glean' లోని అక్షరాలను మార్చి రాస్తే వచ్చే, రేఖాగణితంలో వాడే పదం ఏది?
+X: glean → angle = కోణం. angel = దేవదూత.
+E: glean → 'angle', a term in geometry. An 'angel' is a heavenly being.
+#6e-17
+T: కింది దానికి బదులుగా ఏ వాక్యం వాడవచ్చు?\nBirds of a feather flock together. (ఒకే రకం పక్షులు కలిసి ఎగురుతాయి)
+X: సామెత అర్థం: ఒకే అభిరుచులున్నవాళ్ళు స్నేహంగా కలిసి ఉంటారు.
+E: The proverb means that people with the same likes become friends and stay together.
+#6e-18
+T: ⟪ఈ వాక్యాన్ని సరిగ్గా తిరిగి రాసింది ఏది?⟫\n⟪ఈ పుస్తకం నాకు చెందినది (This book belongs to me).⟫
+X: This is my book. = This book is mine. ("for I", "mines", "mine book" తప్పులు.)
+E: This is my book = This book is mine. 'for I', 'mines' and 'mine book' are wrong.
+#6e-19
+T: BANKER కు BANK తో ఎలాంటి సంబంధమో COLONEL కు __________ తో అలాంటి సంబంధం.
+X: banker బ్యాంకులో పని చేస్తాడు; colonel (కల్నల్) సైన్యంలో (army) అధికారి.
+E: A banker works in a bank. A colonel is an officer in the army.
+#6e-20
+T: విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి.
+X: పుస్తకం పేరు పెద్ద అక్షరాలతో, కొటేషన్లలో: 'Alice in Wonderland'. said that తర్వాత కామా, కొటేషన్ అవసరం లేదు.
+E: The book title has capitals and quotation marks. After 'said that' no comma or speech marks are needed.
+#6e-21
+T: ⟪ఈ వాక్యాన్ని తిరిగి రాసే సరైన విధానం ఎంచుకోండి.⟫\n⟪Sharmila said, ''I am not going to school today.'' (షర్మిల: "నేను ఈ రోజు బడికి వెళ్ళడం లేదు" అంది.)⟫
+X: Indirect speech: am → was, I → she, today → that day; కొటేషన్లు, అనవసర కామాలు ఉండవు.
+E: In indirect speech am → was, I → she, today → that day, with no speech marks or extra commas.
+#6e-22
+T: ABC క్రమంలో పెడితే ⟪మూడవది⟫ ఏది?\nlung\nlure\nluck\nluggage\nlump
+X: మూడవ అక్షరం: luck, luggage, lump, lung, lure. మూడవది lump.
+E: Look at the third letter: luck, luggage, lump, lung, lure. The third is 'lump'.
+#6e-23
+T: 'visual' అనే పదాన్ని పనిని తెలిపే పదంగా (క్రియగా) మార్చే ప్రత్యయం ఏది?
+X: visual + ise = visualise (మనసులో ఊహించుకొను).
+E: visual + ise = visualise, which means to form a picture in the mind.
+#6e-24
+T: 'మీరు లోపలికి వెళ్ళకూడదు' అని చెప్పే నోటీసు ఏది?
+X: Danger! Keep out! = ప్రమాదం! బయటే ఉండండి.
+E: 'Danger! Keep out!' means you must not go in.
+#6e-25
+T: సరైన ABC క్రమంలో ఉన్న పదాల సమూహం ఏది?
+X: మూడవ అక్షరాలు a, e, i, o, u: flask, flesh, fling, flower, flute – A.
+E: The third letters are a, e, i, o, u: flask, flesh, fling, flower, flute – A.
+#6e-26
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\n__________ ఆరోగ్యానికి మంచివి.
+X: tomato → బహువచనం tomatoes (o తర్వాత es).
+E: The plural of tomato is 'tomatoes' (add -es).
+#6e-27
+T: ఖాళీకి సరైన పదం ఎంచుకోండి.\nవరి, గోధుమలను సాధారణంగా __________లో పండిస్తారు.
+X: fields = పొలాలు. f-i-e-l-d-s. మిగిలినవి తప్పు స్పెల్లింగ్.
+E: The correct spelling is 'fields'.
+#6e-28
+T: ⟪సరైన⟫ స్పెల్లింగ్ ఉన్న పదం ఎంచుకోండి.
+X: refer + ed → r రెండుసార్లు: referred. f ఒక్కటే.
+E: refer + ed doubles the r: referred, with one f.
+#6e-29
+T: ⟪సరైన⟫ స్పెల్లింగ్ ఉన్న పదం ఎంచుకోండి.
+X: murmur + ed = murmured (గొణిగాడు). r రెండింతలు కాదు.
+E: murmur + ed = murmured. The r is not doubled.
+#6e-30
+T: ఖాళీకి అతి సరైన పదం ఎంచుకోండి.\nచాక్లెట్ల నాణ్యతపై వినియోగదారుడి ఫిర్యాదు చాలా __________.
+X: ఫిర్యాదు ఆందోళన కలిగిస్తుంది – worrying. worried అంటే ఆందోళన పడినవాళ్ళు (మనుషులకు).
+E: The complaint causes worry, so it is 'worrying'. People are 'worried'.
+#6e-31
+T: తప్పు లేని వాక్యం ఎంచుకోండి.
+X: said తర్వాత కామా, మాటలు కొటేషన్లలో, lady ముందు కామా, చిన్న l, చివర గుర్తు.
+E: There is a comma after 'said' and before 'lady', speech marks around the words and a mark at the end.
+#6e-33
+T: కింది వాక్యంలో 'main' అర్థమే 'key' కు ఏ వాక్యంలో ఉంది?\n''టీచర్ పాఠంలోని ⟦ముఖ్యమైన (main)⟧ విషయాన్ని గుర్తించారు.''
+X: key words = ముఖ్యమైన పదాలు. A లో తాళంచెవి, B లో శ్రుతి చేయడం, D లో జవాబుల పట్టిక.
+E: 'key words' are the main words. In A it opens a door, in B it means to tune and in D a list of answers.
+#6e-34
+T: సోహిని బడిలో తన సంచి తప్ప వేరే ఏదీ వదిలిపెట్టలేదు అనే అర్థం ఇచ్చే వాక్యం ఏది?
+X: only దేని ముందు ఉంటే దానికే వర్తిస్తుంది: left only her bag = సంచి మాత్రమే వదిలింది.
+E: 'only' limits the word after it: 'only her bag' means nothing but her bag.
+#6e-35
+T: గీత గీసిన పదబంధం సరైన అర్థం ఎంచుకోండి.\n''సంగీతకారుల మధ్య ఆ చిత్రకారుడికి ⟦a fish out of water⟧ లా అనిపించింది.''
+X: a fish out of water = నీళ్ళలోంచి బయటపడ్డ చేపలా, అలవాటు లేని చోట ఇబ్బంది పడేవాడు.
+E: 'a fish out of water' is someone who feels uncomfortable in a strange place.
+#6e-36
+T: గీత గీసిన పదబంధం సరైన అర్థం ఎంచుకోండి.\n''కొందరు ఎప్పుడూ పనులను ⟦at the eleventh hour⟧ చేస్తారు.''
+X: at the eleventh hour = చివరి నిమిషంలో.
+E: 'at the eleventh hour' means at the last moment.
+#6e-37
+T: ⟪కారణం⟫, ⟪ఫలితం⟫ రెండూ చూపే వాక్యం ఏది?
+X: గ్రీష ఎక్కువసేపు నిద్రపోయింది (కారణం) → తరగతులు తప్పాయి (ఫలితం).
+E: Greesha overslept (cause), so she missed her classes (effect).
+#6e-38
+T: కింది వాక్యంలో ⟪తప్పు⟫ ఉన్న భాగం ఎంచుకోండి.\n''The number ⟦of children wearing spectacles have increased by the day.⟧'' (కళ్ళజోడు పెట్టుకునే పిల్లల సంఖ్య రోజురోజుకూ పెరిగింది.)
+X: The number ఏకవచనం: has increased అని ఉండాలి.
+E: 'The number' is singular, so it should be 'has increased'.
+#6e-39
+T: విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి.
+X: Mr. లో చుక్క, s తో ముగిసే పేరుకు Das', wasn't లో n, t మధ్య ', చివర పూర్ణవిరామం.
+E: 'Mr.' has a full stop, Das' has the apostrophe after s, 'wasn't' is correct and there is a full stop at the end.
+#6e-40
+T: విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి.
+X: said తర్వాత కామా, తర్వాత కొటేషన్ మొదలు; చివర పూర్ణవిరామం కొటేషన్ లోపల.
+E: A comma after 'said', then the speech marks open, and the full stop comes inside the closing marks.
+#6e-41
+T: కింది వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nచిన్న విరామం తర్వాత టీచర్ తరగతికి వచ్చేసరికి విద్యార్థులు తమ చోట్లలో _________.
+X: found (గత కాలం), students (బహువచనం) → were seated.
+E: 'found' is past tense and 'students' is plural → 'were seated'.
+#6e-42
+T: కింది సామెతను సరిగ్గా వివరించేది ఏది?\nDon't put the cart before the horse. (గుర్రానికి ముందు బండి కట్టకు)
+X: పనులను సరైన క్రమంలో చేయాలి – ముందు చేయాల్సిన ముఖ్యమైన పనులు ముందు.
+E: It means do things in the right order – the more important things first.
+#6e-43
+T: షిరిన్‌కు నాట్యం చేయడం వచ్చు అని తెలిపే వాక్యం ఏది?
+X: can = సామర్థ్యం. may = అవకాశం/అనుమతి, will = భవిష్యత్తు, must = తప్పనిసరి.
+E: 'can' shows ability. 'may' shows possibility, 'will' the future and 'must' a duty.
+#6e-44
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nప్రసిద్ధ సామెత: చేతిలో ఉన్న ఒక పక్షి __________లోని రెండు పక్షులతో సమానం.
+X: A bird in hand is worth two in the bush. (bush = పొద) – ఉన్నదానికే విలువ ఎక్కువ.
+E: The proverb is 'A bird in hand is worth two in the bush.' What we have is more valuable.
+#6e-45
+T: సరిగ్గా చేయని పనికి మనుషులు సాకులు వెతుకుతారు అనే అర్థం ఇచ్చే సామెత ఏది?
+X: A bad workman always blames his tools = పని చేతకానివాడు పనిముట్లను నిందిస్తాడు. (ఆడలేక మద్దెల ఓడు అన్నట్టు.)
+E: 'A bad workman always blames his tools' means he finds excuses for his bad work.
+#6e-46
+T: గీత గీసిన భాగానికి బదులుగా ఏ జాతీయం వాడవచ్చు?\nపరీక్షలోని ప్రశ్నకు నమితకు జవాబు తెలియదు. కానీ ఆమె ⟦ధైర్యం చేసి జవాబును ఊహించాలని⟧ నిర్ణయించుకుంది.
+X: to take a shot in the dark = ఏమీ తెలియకుండా ఊహించి ప్రయత్నించడం.
+E: 'to take a shot in the dark' means to guess without knowing.
+#6e-47
+T: 'run' కు 'ఒకదాని బాధ్యత చూసుకోవడం / నడపడం' అనే అర్థం ఏ వాక్యంలో ఉంది?
+X: run the garment shop = బట్టల దుకాణం నడపడం. మిగిలిన వాటిలో పరుగెత్తు, నడుచు (కారు), పారు (నీళ్ళు).
+E: 'run the garment shop' means to manage it. In the others it means to move fast, to work or to flow.
+#6e-48
+T: 'to smell a rat' అనే పదబంధం సరైన అర్థం ఎంచుకోండి.
+X: to smell a rat = ఏదో తేడాగా ఉందని అనుమానించడం.
+E: 'to smell a rat' means to suspect that something is wrong.
+#6e-49
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nపిల్లలు అమ్మను ఎంతో బతిమాలగా చివరకు ఆమె వాళ్ళ కోరికకు __________.
+X: gave in = ఒప్పుకుంది/లొంగింది. gave up = మానేసింది; gave the slip = తప్పించుకుంది.
+E: 'gave in' means agreed at last. 'gave up' means stopped trying and 'gave the slip' means escaped.
+#6e-50
+T: ఈ వాక్యాన్ని సరిగ్గా తిరిగి రాసింది ఏది?\nThe stone hurt him on his head. (రాయి అతని తలకు తగిలి గాయమైంది.)
+X: Passive voice: him → He, hurt → was hurt ... by the stone.
+E: In the passive voice 'him' becomes 'He' and 'hurt' becomes 'was hurt ... by the stone'.
+#6e-51
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసే సామెత ఎంచుకోండి.\nజంక్ ఫుడ్ మానేయాలని రాహుల్ ఎన్నోసార్లు ప్రయత్నించాడు; కానీ తరచూ పిజ్జా కోసం దుకాణానికి వెళ్తూనే ఉన్నాడు. అందుకే ______________ అనవచ్చు.
+X: old habits die hard = పాత అలవాట్లు అంత తేలికగా పోవు.
+E: 'old habits die hard' means it is difficult to give up old habits.
+#6e-52
+T: కింది వాక్యంలో ఏ సవరణ చేయాలి?\nA thick glass is most likely to crack than a thin one if hot water is poured into it. (వేడి నీళ్ళు పోస్తే సన్నని గాజు కంటే మందపాటి గాజు పగిలే అవకాశం ఎక్కువ.)
+X: than ఉంది కాబట్టి రెండిటి పోలిక: more likely ... than.
+E: 'than' compares two things, so we need 'more', not 'most'.
+#6e-53
+T: కింది వాక్యాన్ని Direct Speech లో సరిగ్గా రాసింది ఏది?\nAt the end of the lesson, the teacher asked us if we understood how birds fly. (పక్షులు ఎలా ఎగురుతాయో అర్థమైందా అని టీచర్ అడిగారు.)
+X: said to us తర్వాత కామా, కొటేషన్; Do you + understand (మూల రూపం); ? కొటేషన్ లోపల.
+E: 'said to us', a comma, speech marks, 'Do you understand' (base verb) and '?' inside the marks.
+#6e-54
+T: ఈ వాక్యంలో విరామ చిహ్నాల్లో ఏ సవరణ చేయాలి?\n''నువ్వు రోజూ ఈ మెట్లు ఎక్కి దిగుతావు (everyday) వీటిలో ఎన్ని మెట్లున్నాయో చెప్పగలవా?''
+X: రెండు వేర్వేరు వాక్యాలు: everyday తర్వాత పూర్ణవిరామం, తర్వాత Can పెద్ద అక్షరంతో.
+E: There are two sentences: a full stop after 'everyday' and then 'Can' with a capital.
+#6e-55
+T: 'ఒకరిని మంత్రముగ్ధులను చేసి ఆనందపెట్టడం' అనే అర్థం ఉన్న పదం ఏది?
+X: enchant = మంత్రముగ్ధులను చేయు. defiant = ఎదిరించే; slant = వంపు; vigilant = అప్రమత్తమైన.
+E: 'enchant' means to charm and delight. defiant = refusing to obey; slant = slope; vigilant = watchful.
+#6e-56
+T: 'Pattering' అనే శబ్దం 'వాన', 'అడుగుల'కు సంబంధించినది.\n'hissing' (బుస్/సుస్ శబ్దం) దేనికి సంబంధించినది?
+O: చాలా వేడిగా ఉన్న ఉపరితలంపై నీళ్ళు పడినప్పుడు | ఎండు పుల్లలపై నడిచినప్పుడు | మెషిన్ గన్ పేల్చినప్పుడు | పుస్తకం పేజీలు తిప్పినప్పుడు
+X: వేడి పెనంపై నీళ్ళు పడితే "సుస్" మని hissing శబ్దం వస్తుంది.
+E: Water falling on a hot pan makes a hissing sound.
+#6e-57
+T: బ్రాకెట్లో ఏ పదం పెడితే కుడివైపు ఉన్న వాటితో పూర్తి పదాలు ఏర్పడతాయి?\n⟨1⟩
+X: pass + age = passage, pass + able = passable, pass + port = passport.
+E: pass + age = passage, pass + able = passable, pass + port = passport.
+#6e-58
+T: 'బరువైన వస్తువులను ఎత్తే యంత్రం' అనే అర్థం, 'మెడ చాచి చూడు' అనే క్రియార్థం రెండూ ఉన్న పదం ఏది?
+X: crane = క్రేన్ (యంత్రం); to crane one's neck = మెడ చాచడం.
+E: A 'crane' lifts heavy things, and 'to crane one's neck' means to stretch it.
+#6e-59
+T: వాక్యాలను సరిగ్గా పూర్తి చేసే పదబంధం ఏది?\nఆదిత్య అంత సంతోషంగా లేడు. కొంచెం ______________ గా ఉన్నాడు.
+X: down in the dumps = దిగులుగా. over the moon = చాలా సంతోషంగా; in the red = అప్పుల్లో.
+E: 'down in the dumps' means sad. 'over the moon' means very happy and 'in the red' means in debt.
+#6e-60
+T: కింది వాక్యాన్ని Direct Speech లో సరిగ్గా రాసింది ఏది?\nHe told his mother that he woke up every time wishing it was a Sunday. (ఆదివారమైతే బాగుండు అనుకుంటూ ప్రతిసారీ లేస్తానని అమ్మతో చెప్పాడు.)
+X: woke → wake, was → is, he → I: ''Every time I wake up wishing it is a Sunday.''
+E: In direct speech woke → wake, was → is, he → I.
+#6e-61
+T: 'It is to be written by me.' (అది నా చేత రాయబడాల్సి ఉంది.)\nదీన్ని Active Voice లో రాస్తే: __________
+X: is to be written by me → I am to write it.
+E: 'is to be written by me' becomes 'I am to write it'.
+#6e-62
+T: 'daisy' లోని 's' శబ్దమే ఏ పదంలో ఉంది?
+X: daisy, resign – s ను "జ్ (z)" అని పలుకుతాం. crystal, wrestler లలో "స్"; gesture లో "చ్".
+E: In 'daisy' and 'resign' the s sounds like z. In 'crystal' and 'wrestler' it is s, in 'gesture' ch.
+#6e-63
+T: మంటలు ఆర్పాక, పనిని మళ్ళీ __________ నుంచి మొదలుపెట్టాలని నా తల్లిదండ్రులు గ్రహించారు.\nఈ వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఏది?
+X: from scratch = పూర్తిగా మొదటి నుంచి.
+E: 'from scratch' means from the very beginning.
+#6e-64
+T: 'గాలికి సంబంధించిన పని', 'పిడికిలి దెబ్బ' – రెండు అర్థాలూ ఉన్న పదం ఏది?
+X: blow = (గాలి) వీచు; a blow = దెబ్బ. gust = ఒక్కసారిగా వీచే గాలి మాత్రమే.
+E: The wind can 'blow', and a 'blow' is a stroke with the fist. 'gust' is only a rush of wind.
