@@ -18,6 +18,7 @@ def load(c):
     return {k:json.loads(v) for k,v in re.findall(r'<script type="application/json" id="(\w+)">(.*?)</script>',s,re.S)}
 def te(c,IT,PS={}):
     """te/<c>.txt: #id / T: ప్రశ్న (బొమ్మ గుర్తులు ⟨1⟩ ⟨~1⟩ అలాగే, \\n = కొత్త వరుస) / O: a | b | c | d (అవసరమైతే) / X: తెలుగు వివరణ / E: English వివరణ
+    Q: = ఇంగ్లీషు ప్రశ్నను సరిచేయాలంటే (బొమ్మ గుర్తులు తప్పు చోట ఉంటే)
     ఉమ్మడి సమాచారం (passage) కు: #p4s2-11 / T: తెలుగు (బొమ్మ గుర్తులు లేకుండా)"""
     p=os.path.join(H,'te',f'{c}.txt');D={};cur=None
     if not os.path.exists(p): return D
@@ -28,10 +29,10 @@ def te(c,IT,PS={}):
         if ln[0]=='#': cur=ln[1:].strip();assert cur in IT or cur in PS,cur;D[cur]={};continue
         k,v=ln.split(': ',1);v=v.replace('\\n','\n').strip()
         if k=='O': v=[a.strip() for a in v.split(' | ')];assert len(v)==4,(cur,v)
-        D[cur][{'T':'t','O':'ot','X':'x','E':'e'}[k]]=v
+        D[cur][{'T':'t','O':'ot','X':'x','E':'e','Q':'q'}[k]]=v
     for i in [i for i in D if i in PS]: PS[i]['te']=D.pop(i)['t']
     for i,d in D.items():
-        assert {'t','x','e'}<=set(d),i;assert M(d['t'])==M(IT[i]['q']),(i,'picture marks')
+        assert {'t','x','e'}<=set(d),i;assert M(d['t'])==M(d.get('q',IT[i]['q'])),(i,'picture marks')
         bad=[ch for ch in json.dumps(d,ensure_ascii=False) if 0x900<=ord(ch)<0xC00 or 0xC80<=ord(ch)<0xE00];assert not bad,(i,bad)
     return D
 def prep(c,tb):
