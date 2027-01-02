@@ -1251,3 +1251,427 @@ T: వీటిలో ఏ భాగహారానికి రెండంక�
 O: 400 ÷ 2 | 408 ÷ 4 | 428 ÷ 4 | 426 ÷ 6
 X: 426 ÷ 6 = 71. మిగిలినవి 200, 102, 107 – మూడంకెలవి.
 E: 426 ÷ 6 = 71. The others give 200, 102 and 107.
+#4e-1
+T: 'dear' పదానికి వ్యతిరేక పదం __________.
+X: ఇక్కడ dear అంటే "ఖరీదైనది". దానికి వ్యతిరేకం cheap (చౌక). expensive కూడా "ఖరీదైనది" అనే అర్థమే.
+E: Here 'dear' means costly. Its opposite is 'cheap'.
+#4e-2
+T: 'rain' తో కలిసి కొత్త పదం చేసేది ఏది?
+X: rain + bow = rainbow (ఇంద్రధనస్సు).
+E: rain + bow = rainbow.
+#4e-3
+T: పదాల జాబితా:\ntank, pond, camp, wind, jump, stamp, sand, limp\n'lamp' చివర వచ్చే శబ్దంతోనే ముగిసే పదాల సమూహం ఏది?
+X: lamp చివర "mp" శబ్దం. camp, jump, stamp, limp అన్నీ "mp" తో ముగుస్తాయి.
+E: 'lamp' ends with the sound 'mp'. So do camp, jump, stamp and limp.
+#4e-4
+T: ఈ సూచన దేనిపై కనిపించవచ్చు?\n⟨1⟩
+X: "Keep in a cold place" – చల్లని చోట ఉంచండి. ఆహార పదార్థాలు పాడవకుండా చల్లని చోట ఉంచుతాం.
+E: Food is kept in a cold place so that it does not spoil.
+#4e-5
+T: కింది ప్రశ్నకు సరైన జవాబు ఎంచుకోండి.\n"నీ వయస్సు ఎంత?"
+X: వయస్సు చెప్పేటప్పుడు: I am + సంఖ్య + years old. → I'm eight years old.
+E: We say: I am + number + years old.
+#4e-6
+T: కింది ప్రశ్నకు సరైన జవాబు ఏది?\n"నీకు English ఇష్టమా?"
+X: "Do you...?" ప్రశ్నకు చిన్న జవాబు: Yes, I do. / No, I don't.
+E: The short answer to "Do you...?" is "Yes, I do."
+#4e-7
+T: ఖాళీని సరైన పదంతో పూరించండి.\nఆవులు, కుక్కలు, మేకలు, పిల్లులు, ______ వంటి జంతువులు కూడా అక్కడ సంతోషంగా ఉంటాయి.
+X: sheep (గొర్రె) పదానికి ఏకవచనం, బహువచనం ఒకటే: one sheep, many sheep.
+E: The plural of 'sheep' is also 'sheep'.
+#4e-8
+T: 'first' తో కలిసి కొత్త పదం చేసేది ఏది?
+X: first + aid = first aid (ప్రథమ చికిత్స).
+E: first + aid = first aid.
+#4e-9
+T: పదాల జాబితా:\nschool, shirt, steel, suit, shoot, shade, ship, said\n"shoes" మొదటి శబ్దంతోనే మొదలయ్యే పదాలున్న జాబితా ఏది?
+X: shoes "sh" (ష్) శబ్దంతో మొదలవుతుంది. shirt, ship, shade, shoot అన్నీ "sh" తో మొదలవుతాయి.
+E: 'shoes' begins with the sound 'sh'. So do shirt, ship, shade and shoot.
+#4e-10
+T: ఈ సూచన ఎక్కడ కనిపిస్తుంది?\n⟨1⟩
+X: "Return books here" – పుస్తకాలు ఇక్కడ తిరిగి ఇవ్వండి. ఇది గ్రంథాలయంలో ఉంటుంది.
+E: Books are borrowed and returned in a library.
+#4e-11
+T: తప్పులు లేని వాక్యాన్ని ఎంచుకోండి.
+X: పేర్లు పెద్ద అక్షరంతో మొదలవ్వాలి: The Taj Mahal, Agra.
+E: Names begin with capital letters: Taj Mahal, Agra.
+#4e-12
+T: తప్పులు లేని వాక్యాన్ని ఎంచుకోండి.
+X: Yes తర్వాత కామా (,) పెట్టాలి: Yes, I will do my work.
+E: Put a comma after 'Yes'.
+#4e-13
+T: సరైన అకారాది (ABC) క్రమంలో ఉన్న పదాల సమూహం ఏది?
+X: మొదటి అక్షరాలు చూడండి: D, I, K, M, S – Dinesh, Ishit, Kumar, Mita, Shankar.
+E: Look at the first letters: D, I, K, M, S.
+#4e-14
+T: ఖాళీకి సరిపోయే పదం ఎంచుకోండి.\nరాముకు వీధుల్లో సైకిలు తొక్కడం ఇష్టం, ________ రోడ్డుపై పెద్ద బస్సులు, వేగంగా వచ్చే కార్ల భయంతో అమ్మ తరచుగా ఒప్పుకోదు.
+X: రెండు భాగాలు ఒకదానికొకటి వ్యతిరేకంగా ఉన్నాయి (ఇష్టం – ఒప్పుకోదు). అలాంటప్పుడు but (కానీ).
+E: The two ideas are opposite, so we join them with 'but'.
+#4e-15
+T: ఖాళీకి సరిపోయేది ఎంచుకోండి.\nఅమ్మ మార్కెట్ నుంచి ___________, నాతో ఆడుకుంటుంది.
+X: భవిష్యత్తు గురించి చెప్పేటప్పుడు when తర్వాత will రాదు; వర్తమాన కాలం వాడాలి. mummy ఏకవచనం కాబట్టి comes back.
+E: After 'when' we use the simple present for the future: Mummy comes back.
+#4e-16
+T: ఖాళీకి సరిపోయేది ఎంచుకోండి.\nజగ్గు తాబేలులా __________ నడుస్తాడు.
+X: తాబేలు నెమ్మదిగా నడుస్తుంది: slowly.
+E: A tortoise walks slowly.
+#4e-17
+T: ఖాళీకి సరిపోయేది ఎంచుకోండి.\nకారు ఒకసారి _______ మందిని మాత్రమే తీసుకెళ్ళగలదు.
+X: మనుషులను లెక్కించగలం. లెక్కించగలిగే వాటికి "a few" వాడతాం; లెక్కించలేని వాటికి "a little".
+E: People can be counted, so we say 'a few people'.
+#4e-18
+T: ఖాళీకి సరిపోయేది ఎంచుకోండి.\nమూడు వాహనాల్లో బస్సు _________.
+X: మూడు లేదా అంతకంటే ఎక్కువ వాటిని పోల్చేటప్పుడు the + -est: the biggest.
+E: When comparing three or more things we use 'the biggest'.
+#4e-19
+T: వాక్యాన్ని పూర్తి చేసే సరైన జవాబు ఎంచుకోండి.\nఅతను ఒడ్డున చేపలు పడుతూ _________, అప్పుడు నదిలో ఒక మనిషి టోపీ తేలుతూ రావడం చూశాడు.
+X: గతంలో ఒక పని జరుగుతుండగా ఇంకో పని జరిగింది. జరుగుతున్న పనికి was + -ing: was sitting.
+E: An action going on in the past when another happened: 'was sitting'.
+#4e-20
+T: వాక్యాన్ని పూర్తి చేసే సరైన జవాబు ఎంచుకోండి.\nనిన్న కిటికీ అద్దం పగలగొట్టింది ______ అని నాకు తెలుసు.
+X: ఖాళీ తర్వాత are ఉంది, "the one" ఏకవచనం. you are సరిపోతుంది; I కి am, she కి is వస్తాయి.
+E: 'are' goes with 'you'. 'I' needs 'am' and 'she' needs 'is'.
+#4e-21
+T: వాక్యాన్ని పూర్తి చేసే సరైన జవాబు ఎంచుకోండి.\nరామన్ ఒక గ్రామంలో ఉంటాడు. అక్కడ భార్యాపిల్లలతో ఉంటాడు. ________ గ్రామంలో అందరూ రైతులే.
+X: ముందే చెప్పిన గ్రామం గురించి మళ్ళీ చెబుతున్నాం. కాబట్టి the village.
+E: We are talking about the village already mentioned, so we use 'the'.
+#4e-22
+T: కింది ప్రశ్నకు సరైన జవాబు ఎంచుకోండి.\nనీ పెన్సిల్ ఏ రంగు?
+X: It's = It is. పూర్తి వాక్యం: It's red.
+E: It's = It is. "It's red." is a full correct sentence.
+#4e-23
+T: 'మేకలు చేసే శబ్దం' అనే అర్థం వచ్చే పదం ఏది?
+X: మేక అరుపును bleat అంటారు. మిగిలినవి తప్పు స్పెల్లింగులు.
+E: The sound a goat makes is a 'bleat'.
+#4e-24
+T: తప్పు లేని వాక్యం ఏది?
+X: ఒక పోస్ట్‌మన్ కుక్క: the postman's dog ( 's తో). dog తర్వాత 's అవసరం లేదు.
+E: The dog of the postman = the postman's dog.
+#4e-25
+T: సరైన స్పెల్లింగ్ ఎంచుకోండి.
+X: సరైనది jungle (అడవి): jung + le.
+E: The correct spelling is 'jungle'.
+#4e-26
+T: ఇచ్చిన పదాలను సరైన అకారాది (ABC) క్రమంలో పెట్టండి.\nlife, house, tank, people, goat
+X: మొదటి అక్షరాలు: g, h, l, p, t → goat, house, life, people, tank.
+E: First letters in order: g, h, l, p, t.
+#4e-27
+T: ఖాళీకి సరైన పదం ఎంచుకోండి.\nఅమ్మ నా కోసం కొత్త బూట్ల _______ కొంది.
+X: రెండు కలిసి ఉండేదాన్ని pair (జత) అంటారు. pear ఒక పండు, pare అంటే తొక్క తీయడం.
+E: Two that go together make a 'pair'. 'Pear' is a fruit.
+#4e-28
+T: ఖాళీకి సరైన పదం ఎంచుకోండి.\nటీచర్ తరగతిలోకి వచ్చినప్పుడు మమ్మల్ని _______ ఉండమన్నారు.
+X: quiet = నిశ్శబ్దంగా. quite అంటే "చాలా / పూర్తిగా".
+E: 'quiet' means silent. 'quite' means very or fully.
+#4e-29
+T: తప్పు లేని వాక్యం ఏది?
+X: Yes తర్వాత కామా, పేరు West Bengal రెండు పదాలూ పెద్ద అక్షరాలతో.
+E: A comma after 'Yes' and capital letters in 'West Bengal'.
+#4e-30
+T: ఖాళీకి సరైన పదం ఎంచుకోండి.\nగొంగళి పురుగులు వీలైనన్ని ఎక్కువ ఆకులు _________.
+X: Caterpillars బహువచనం, కాబట్టి క్రియ -es లేకుండా: munch (నమలడం).
+E: 'Caterpillars' is plural, so we use 'munch'.
+#4e-31
+T: 'more' కు వ్యతిరేక పదం ___________.
+X: more (ఎక్కువ) × less (తక్కువ). most × least.
+E: The opposite of 'more' is 'less'; of 'most' it is 'least'.
+#4e-32
+T: 'tooth' తో కలిసి కొత్త పదం చేసేది ఏది?
+X: tooth + paste = toothpaste (పండ్ల పేస్టు).
+E: tooth + paste = toothpaste.
+#4e-33
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nకారు ఒకసారి _________ మందిని మాత్రమే తీసుకెళ్ళగలదు.
+X: మనుషులను లెక్కించగలం కాబట్టి "a few people".
+E: People can be counted, so we say 'a few people'.
+#4e-34
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nమూడు వాహనాల్లో బస్సు _______.
+X: మూడింటిని పోలుస్తున్నాం: the biggest.
+E: Comparing three things: 'the biggest'.
+#4e-35
+T: సరైన అకారాది (ABC) క్రమంలో ఉన్న పదాల సమూహం ఏది?
+X: మొదటి అక్షరాలు b, d, f, g, j: black, drive, fight, goal, jute.
+E: First letters in order: b, d, f, g, j.
+#4e-36
+T: పేరా చదివి, కింది వాక్యాన్ని సరిగ్గా పూర్తి చేయండి.\nసింగ్ గారు (శ్రీమతి) ముప్పై పెన్సిళ్ళ పెట్టె కొన్నారు. తనకు రెండు కావాలి; మిగిలినవి నలుగురు పిల్లలకు సమానంగా పంచాలనుకున్నారు. ఇంటికి వస్తుండగా పెట్టె చేతి నుంచి జారి, రెండు పెన్సిళ్ళు కాలువలోకి దొర్లిపోయాయి. మిగిలిన పెన్సిళ్ళను పిల్లలకు ఎలా పంచాలా అని ఆమె ఆలోచించారు.\nమొదట్లో సింగ్ గారు _________________ అనుకున్నారు.
+X: "She needed two pencils for herself" – తన కోసం రెండు ఉంచుకోవాలనుకున్నారు.
+E: The paragraph says, "She needed two pencils for herself."
+#4e-37
+T: పేరా చదివి, కింది వాక్యాన్ని సరిగ్గా పూర్తి చేయండి.\nసింగ్ గారు (శ్రీమతి) ముప్పై పెన్సిళ్ళ పెట్టె కొన్నారు. తనకు రెండు కావాలి; మిగిలినవి నలుగురు పిల్లలకు సమానంగా పంచాలనుకున్నారు. ఇంటికి వస్తుండగా పెట్టె చేతి నుంచి జారి, రెండు పెన్సిళ్ళు కాలువలోకి దొర్లిపోయాయి. మిగిలిన పెన్సిళ్ళను పిల్లలకు ఎలా పంచాలా అని ఆమె ఆలోచించారు.\nఇంటికి వెళ్ళే దారిలో ___________.
+X: "two pencils rolled away into a gutter" – రెండు పెన్సిళ్ళు పోయాయి.
+E: Two pencils rolled away into a gutter, so she lost two pencils.
+#4e-38
+T: స్పెల్లింగ్ తప్పున్న పదాన్ని ఎంచుకోండి.
+X: సరైనది writing (write నుంచి e తీసి ing). ఒకే t ఉండాలి.
+E: The correct spelling is 'writing' with one t.
+#4e-39
+T: స్పెల్లింగ్ తప్పున్న పదాన్ని ఎంచుకోండి.
+X: సరైనది bangle (గాజు): bang + le.
+E: The correct spelling is 'bangle'.
+#4e-40
+T: "How I flew" కథలో ఫ్లిక్ ఒక కామిక్ పాత్ర. ఎగరడానికి ఒక మార్గం కనిపెట్టి దాని గురించి చెబుతున్నాడు. కానీ కింది బొమ్మలు, మాటలు క్రమం తప్పాయి. బొమ్మలు చూసి, వాటి కింది వాక్యాలు చదివి, కథ సరైన క్రమం ఉన్నది ఎంచుకోండి.\n⟨1⟩
+X: ముందు రెక్కలు కట్టుకున్నాడు → వేగంగా పరుగెత్తాడు → చేతులు ఎత్తి ఎగిరి దూకాడు → ఎగరడం మొదలుపెట్టి సంతోషించాడు.
+E: First he tied the wings, then ran fast, then jumped up high and at last began to fly.
+#4e-41
+T: "How I Flew" కథలో ఫ్లిక్ ఒక కామిక్ పాత్ర. ఎగరడానికి ఒక మార్గం కనిపెట్టి దాని గురించి చెబుతున్నాడు. బొమ్మలు చూసి, వాటి కింది వాక్యాలు చదివి జవాబు చెప్పండి.\n⟨1⟩\nఫ్లిక్ ఆకులతో ఏమి చేశాడు?
+X: "I tied the leaf wings to my arms" – ఆకులతో రెక్కలు చేసుకున్నాడు.
+E: He says, "I tied the leaf wings to my arms."
+#4e-42
+T: తప్పున్న వాక్యం ఏది?
+X: ఓడ నీటి కింద కాదు, నీటిపై ప్రయాణిస్తుంది. under బదులు on ఉండాలి.
+E: A ship sails on the water, not under it.
+#4e-43
+T: 'steam' లోని అక్షరాలను మార్చి పెడితే 'స్నేహితులు' అనే అర్థం వచ్చే పదం వస్తుంది. ఆ పదం ఏది?
+X: mates = స్నేహితులు. meats అంటే మాంసాలు; మిగిలినవి పదాలు కావు.
+E: 'mates' means friends.
+#4e-44
+T: గీత గీసిన పదం శబ్దానికి దగ్గరగా ఉండి, వాక్యాన్ని అర్థవంతంగా పూర్తి చేసే పదం ఎంచుకోండి.\nటెన్నిస్ కోర్టుకు బంకమట్టి _______ వేశారు.
+X: court – coat శబ్దాలు దగ్గరగా ఉన్నాయి. "a coat of clay" = బంకమట్టి పూత.
+E: 'coat' sounds close to 'court', and 'a coat of clay' means a layer of clay.
+#4e-45
+T: 'మేకలు చేసే శబ్దం' అనే అర్థం వచ్చే పదం ఏది?
+X: మేక అరుపును bleat అంటారు.
+E: The sound a goat makes is a 'bleat'.
+#4e-46
+T: వాక్యానికి సరిపోయే బొమ్మ ఎంచుకోండి.\nమామిడికాయలు చెట్టు నుంచి రాలుతున్నాయి.
+X: "are falling" – ఇప్పుడు పడుతూ ఉన్నాయి. A లో చాలా కాయలు గాలిలో కిందకు పడుతున్నాయి. D లో ఇప్పటికే నేలపై పడి ఉన్నాయి.
+E: 'are falling' means they are in the air now, as in A. In D they have already fallen.
+#4e-47
+T: వాక్యానికి సరిపోయే బొమ్మ ఎంచుకోండి.\nమీరా సూట్‌కేసుపై మందమైన చారలు ఉన్నాయి.
+X: thick stripes = మందమైన చారలు – B. C లో సన్నని చారలు ఉన్నాయి.
+E: B has thick stripes. C has thin stripes.
+#4e-48
+T: వాక్యంలో ఏ భాగంలో తప్పు ఉంది?\nవాళ్ళందరూ ఖాళీ సమయంలో ఆటలు ఆడరు.
+X: "Not all of them" బహువచనం, కాబట్టి play games రావాలి, plays కాదు.
+E: 'Not all of them' is plural, so it should be 'play games'.
+#4e-49
+T: 'REAPS' లోని అక్షరాలను మార్చి పెట్టి 'ఒక రకం ఆయుధం' అనే అర్థం వచ్చే పదాన్ని గుర్తించండి.
+X: spear = ఈటె (బల్లెం). spare అంటే అదనపుది, pears పండ్లు.
+E: A 'spear' is a weapon.
+#4e-50
+T: నిఘంటువులో 'lemon' కంటే ముందు వచ్చే పదం ఏది?
+X: j అక్షరం l కంటే ముందు వస్తుంది: jackal. leopard లో l-e-o, lemon (l-e-m) తర్వాత వస్తుంది.
+E: 'j' comes before 'l', so 'jackal' comes before 'lemon'.
+#4e-51
+T: 'th' శబ్దం మిగిలిన పదాల కంటే వేరుగా ఉన్న పదం ఏది?
+X: think లో "థ" (గాలి శబ్దం). this, those, them లో "ద" లాంటి శబ్దం.
+E: In 'think' the 'th' is soft. In this, those and them it is voiced.
+#4e-52
+T: A, B, C, D కలిసి ఒక పేరా అవుతాయి. ఒక భాగంలో తప్పు ఉంది.\nతప్పున్న భాగాన్ని గుర్తించండి.
+X: Amit అనేది పేరు; పెద్ద అక్షరంతో Amit's story అని రాయాలి.
+E: 'Amit' is a name, so it must begin with a capital letter.
+#4e-53
+T: A, B, C, D కలిసి ఒక పేరా అవుతాయి. ఒక భాగంలో తప్పు ఉంది.\nతప్పున్న భాగాన్ని గుర్తించండి.
+X: "were very crowded" తర్వాత పూర్ణ విరామం లేదా and/so ఉండాలి: The shops were very crowded, so they had to wait.
+E: A full stop or a joining word is missing after 'crowded'.
+#4e-54
+T: కలిపి చదివితే అర్థవంతంగా ఉండే వాక్యాల జంట ఏది?
+X: తేనె తియ్యగా ఉంటుంది, చీమలకు చాలా ఇష్టం – అర్థవంతం. కుక్క రాయదు, పేరును రొట్టెలో పెట్టలేం, పాలను నమలలేం.
+E: Honey is sweet and ants love it. The other pairs make no sense.
+#4e-55
+T: ఇచ్చిన పదాల గుంపుకు చెందని పదం ఏది?\nshort, fat, small, boy, sad, soft
+X: boy నామవాచకం (పేరు). మిగిలినవన్నీ విశేషణాలు (ఎలా ఉందో చెప్పేవి).
+E: 'boy' is a noun. All the others are describing words (adjectives).
+#4e-56
+T: సరైన స్పెల్లింగ్ ఉన్న పదం ఏది?
+X: beginning: begin + n + ing – మధ్యలో రెండు n లు.
+E: beginning = begin + n + ing.
+#4e-57
+T: 'మూసివేయు' అనీ, 'దగ్గర' అనీ రెండు అర్థాలున్న పదం ఏది?
+X: close = మూసివేయు (Close the door), దగ్గర (close to my house).
+E: 'close' means shut and also near.
+#4e-58
+T: నిఘంటువులో ప్రతి పేజీ పైన ఆ పేజీలోని మొదటి, చివరి పదాలు ముద్రిస్తారు.\n'spill' అర్థం ఏ పేజీలో దొరుకుతుంది?
+X: spick, spill, spin – spil అనేది spic తర్వాత, spin ముందు వస్తుంది.
+E: 'spill' comes after 'spick' and before 'spin'.
+#4e-59
+T: నిఘంటువులో ప్రతి పేజీ పైన ఆ పేజీలోని మొదటి, చివరి పదాలు ముద్రిస్తారు.\nపైన 'idiot', 'ignite' ఉన్న పేజీలో ఉండే పదం __________.
+X: idiot తర్వాత if, ఆ తర్వాత ignite. idea అనేది idiot కంటే ముందు; ignorant, improve తర్వాత వస్తాయి.
+E: The order is idea, idiot, if, ignite, ignorant, improve. So 'if' is on that page.
+#4e-60
+T: "నువ్వు ఎక్కడికి వెళ్తున్నావు?" ప్రశ్నకు సరైన జవాబు ఏది?
+X: home ముందు to రాదు: I am going home.
+E: We do not use 'to' before 'home': I am going home.
+#4e-61
+T: వీటిలో ఆదేశం (ఆజ్ఞ) ఇచ్చే వాక్యం ఏది?
+X: "Take care to look..." – చేయమని నేరుగా చెబుతోంది. "Please tell me" మర్యాదగా చేసే అభ్యర్థన.
+E: "Take care to look..." tells us to do something. "Please tell me" is a request.
+#4e-62
+T: ముఖంలోని ఏ భాగం పేరు నిఘంటువులో అన్నిటికంటే ముందు వస్తుంది?
+X: మొదటి అక్షరాలు: cheek (c), ears (e), eyes (e), nose (n). c ముందు వస్తుంది.
+E: 'c' comes before 'e' and 'n', so 'cheek' is first.
+#4e-63
+T: కింది వాక్యాన్ని సరిచేయడానికి ఏ మార్పు చేయాలి?\nమిఠాయి దుకాణంలో అన్ని రకాల వస్తువులు ఉన్నాయి.
+X: all తర్వాత బహువచనం: all kinds of things.
+E: After 'all' we use the plural: all kinds of things.
+#4e-64
+T: వీటిలో సరైన వాక్యం ఏది?
+X: "ప్రతి ఉదయం గీత నిద్రలేవగానే నవ్వుతుంది" – A లో పదాల క్రమం సరిగ్గా ఉంది.
+E: Only A has the words in the right order.
+#4e-65
+T: కింది రెండు వాక్యాలను ఒకటిగా బాగా కలిపేది ఏది?\nలీనా కొన్ని బిస్కెట్లు చేసింది. మీరా ఏమీ చేయలేదు.
+X: రెండూ వ్యతిరేక విషయాలు కాబట్టి but (కానీ) తో కలపాలి.
+E: The two facts are opposite, so they are joined with 'but'.
+#4e-66
+T: ఈ పదాల్లో నిఘంటువులో రెండవదిగా వచ్చేది ఏది?\nerase, elephant, erupt, elegant, emerald
+X: క్రమం: elegant, elephant, emerald, erase, erupt. రెండవది elephant.
+E: The order is elegant, elephant, emerald, erase, erupt.
+#4e-67
+T: బ్రాకెట్లలోని పదానికి బదులుగా బాగా సరిపోయే మాట ఏది?\n(సాధారణంగా) నేను నడకకు వెళ్ళడానికి చాలా త్వరగా నిద్రలేస్తాను.
+X: as a rule = సాధారణంగా (usually).
+E: 'As a rule' means usually.
+#4e-68
+T: __________ బాగుంది, రసవంతంగా ఉంది.\nవాక్యాన్ని బాగా పూర్తి చేసే పదం ఏది?
+X: రసవంతంగా ఉండేది పండు: pear (బేరిపండు).
+E: A pear is a juicy fruit.
+#4e-69
+T: తరగతిని _______ ఉండమన్నారు.\nవాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఏది?
+X: quiet = నిశ్శబ్దం. quite = చాలా, quit = మానేయు.
+E: 'quiet' means silent.
+#4e-70
+T: కింది పదాలను ఎలా అమరిస్తే సరైన వాక్యం వస్తుంది?\nis/Sunil/fond/wearing/T-shirts/very/of/large
+X: fond of + -ing: Sunil is very fond of wearing large T-shirts (సునీల్‌కు పెద్ద టీషర్టులు వేసుకోవడం చాలా ఇష్టం).
+E: We say 'fond of wearing': Sunil is very fond of wearing large T-shirts.
+#4e-71
+T: ఈ ఉదయం మా టీచర్ పళ్ళను ఎలా జాగ్రత్తగా చూసుకోవాలో ______.\nవాక్యాన్ని అర్థవంతంగా పూర్తి చేసే పదం ఏది?
+X: "this morning" – జరిగిపోయిన పని. teach గతకాల రూపం taught.
+E: It happened this morning, so we use the past tense 'taught'.
+#4e-72
+T: నా గదిలోని పుస్తకాల సంఖ్య దాదాపు అయిదు వందలకు ______.\nవాక్యాన్ని అర్థవంతంగా పూర్తి చేసే పదం ఏది?
+X: సంఖ్య పెరిగింది: has increased to. reached తర్వాత to రాదు.
+E: A number 'increases to' something. 'reached' is not followed by 'to'.
+#4e-73
+T: 'down' తో కలిసి కొత్త పదం చేసేది ఏది?
+X: down + pour = downpour (కుండపోత వాన).
+E: down + pour = downpour, heavy rain.
+#4e-74
+T: 'పొడి నేల' అనీ, 'పొడి చేసిన' అనీ రెండు అర్థాలున్న పదం ఏది?
+X: ground = నేల; grind గతకాలం ground = పొడి చేసిన.
+E: 'ground' means land and also the past form of 'grind'.
+#4e-75
+T: పొగమంచు వాతావరణంలో ఏమీ కనిపించలేదు.\nగీత గీసిన పదానికి (foggy) వ్యతిరేక పదం '__________'.
+X: foggy = మంచు కమ్మిన × clear = స్పష్టమైన.
+E: The opposite of 'foggy' is 'clear'.
+#4e-76
+T: కింది వాక్యంలో 'back' కు ఉన్న అర్థమే ఏ వాక్యంలో ఉంది?\n'ఆమె కవరు వెనుక వైపున కొన్ని విషయాలు రాసుకుంది.'
+X: ఇక్కడ back = వెనుక వైపు. D: "The back of the scale" – స్కేలు వెనుక వైపు.
+E: Here 'back' means the reverse side, as in 'the back of the scale'.
+#4e-77
+T: ఈ పుస్తకాల పేర్లను అకారాది క్రమంలో పెడితే రెండవదిగా వచ్చేది ఏది?
+X: The తర్వాతి పదం చూడాలి: Dirty, House, Little, Old. రెండవది House.
+E: Look at the word after 'The': Dirty, House, Little, Old. House is second.
+#4e-78
+T: వాక్యాన్ని పూర్తి చేసే సరైనది ఎంచుకోండి.\nచిన్నారి తన అమ్మకు ఒక పూల __________ ఇచ్చింది.
+X: పూల గుత్తిని bouquet అంటారు.
+E: A bunch of flowers is called a 'bouquet'.
+#4e-79
+T: 'సముద్రపు నీరు పొంగడం, తగ్గడం' అనీ, 'కట్టిన' అనీ అర్థాలున్న, ఒకేలా పలికే పదాల జంట ఏది?
+X: tide = ఆటుపోటు, tied = కట్టిన. రెండూ ఒకేలా పలుకుతారు.
+E: 'tide' is the rise and fall of the sea and 'tied' means fastened.
+#4e-80
+T: అకారాది క్రమంలో మూడవదిగా వచ్చే పదం ఏది?
+X: క్రమం: animal, anklet, annual, answer. మూడవది annual.
+E: The order is animal, anklet, annual, answer.
+#4e-81
+T: స్పెల్లింగ్ తప్పు లేనిది ఎంచుకోండి.\nప్రకాశ్ అక్కడే ఉండి తాను ఉన్న __________ చిత్రాలు తీయాలనుకున్నాడు.
+X: environment (పరిసరాలు) సరైన స్పెల్లింగ్: environ + ment.
+E: 'environment' is spelt correctly: environ + ment.
+#4e-82
+T: వీటిలో సమాచారాన్ని అడిగే వాక్యం ఏది?
+X: ప్రశ్న గుర్తుతో "What is the temperature?" (ఉష్ణోగ్రత ఎంత?) సమాచారం అడుగుతోంది.
+E: "What is the temperature?" is a question asking for information.
+#4e-83
+T: వాక్యం సరిగ్గా ఉండాలంటే ఏ పదాన్ని మార్చాలి?\nరాత్రి నిశ్శబ్దంలో ఒంటరి కుక్క బిగ్గరగా మొరిగింది.
+X: వాక్యంలో ప్రధాన క్రియ లేదు. barking ఒక్కటే క్రియ కాలేదు; barked రావాలి.
+E: 'barking' alone cannot be the verb. It should be 'barked'.
+#4e-84
+T: కింది పదాలను సరైన వాక్యంగా అమర్చినది ఎంచుకోండి.\nroom/came/into/she's/who/girl/the/my
+X: She's the girl who came into my room – నా గదిలోకి వచ్చిన అమ్మాయి ఈమే.
+E: She's the girl who came into my room.
+#4e-85
+T: వాక్యాన్ని అర్థవంతంగా పూర్తి చేసేది ఎంచుకోండి.\nమా అత్తను చూడడానికి నాతో రావాలని __________ అనుకోలేదు, కాబట్టి నేను ఒంటరిగా వెళ్ళాను.
+X: ఒంటరిగా వెళ్ళాను అంటే ఎవరూ రాలేదు: Nobody.
+E: I went on my own, so nobody wanted to join me.
+#4e-86
+T: వాక్యాన్ని అర్థవంతంగా పూర్తి చేసేది ఎంచుకోండి.\nఅతను సమయానికి రైల్వే స్టేషన్‌కు రాలేదు. __________, రైలు తప్పిపోయింది.
+X: As a result = దాని ఫలితంగా.
+E: 'As a result' shows what happened because he was late.
+#4e-87
+T: సరైన వాక్యం ఏది?
+X: పోలిక: not as tall as; taller than. "Ravi is not as tall as he is" సరైనది.
+E: We say 'as tall as' or 'taller than'.
+#4e-88
+T: హోటల్లో భోజనం చివరలో ఏ మాట వినిపిస్తుంది?
+X: భోజనం అయ్యాక బిల్లు అడుగుతాం: Can I have my bill please?
+E: After the meal we ask for the bill.
+#4e-89
+T: ఖాళీకి బాగా సరిపోయే పదం ఏది?\nనువ్వు పిండి __________, నేను పప్పు చేయడం మొదలుపెట్టనా?
+X: knead = (పిండి) పిసుకు. need = అవసరం. రెండూ ఒకేలా పలుకుతారు.
+E: We 'knead' dough. 'need' sounds the same but means want.
+#4e-90
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\nదాని తీగలను __________, ఎలక్ట్రిక్ డోర్‌బెల్ మోగదు.
+X: disconnect = dis + connect (కనెక్షన్ తీసేయు).
+E: disconnect = dis + connect.
+#4e-91
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\nవిహారయాత్రలో అందరూ __________ సమయం గడిపారు.
+X: pleasant (ఆహ్లాదకరమైన) సరైనది. మిగిలినవి lovely, enjoyable, wonderful అని ఉండాలి.
+E: 'pleasant' is correct. The others should be lovely, enjoyable and wonderful.
+#4e-92
+T: ఏ పదంలో అచ్చు శబ్దం వేరుగా ఉంది?
+X: down, town, brown లో "ఔ" శబ్దం; thrown లో "ఓ" శబ్దం.
+E: down, town and brown have the sound 'ow' as in cow; 'thrown' has 'oh'.
+#4e-93
+T: వీటిలో సరైన స్పెల్లింగ్ ఉన్న పదం ఏది?
+X: mischievous (అల్లరి): mis-chie-vous. చివర ious కాదు, ous.
+E: The correct spelling is mischievous: mis-chie-vous.
+#4e-94
+T: 'rain' తో కలిసి కొత్త పదం చేసేది ఏది?
+X: rain + bow = rainbow (ఇంద్రధనస్సు).
+E: rain + bow = rainbow.
+#4e-95
+T: ఇచ్చిన ప్రశ్నకు సరైన జవాబు ఎంచుకోండి.\n"నీ వయస్సు ఎంత?"
+X: I am + సంఖ్య + years old → I'm eight years old.
+E: We say: I am + number + years old.
+#4e-97
+T: స్పెల్లింగ్ తప్పు లేని పదం ఏది?
+X: beginning: begin + n + ing.
+E: beginning = begin + n + ing.
+#4e-98
+T: నిఘంటువులో పైన 'idiot' నుంచి 'ignite' ఉన్న పేజీలో ఉండే పదం __________.
+X: క్రమం: idea, idiot, if, ignite, ignorant, improve. ఆ పేజీలో if ఉంటుంది.
+E: The order is idea, idiot, if, ignite, ignorant, improve.
+#4e-99
+T: 'సుశ్రుతుడు – శతాబ్దాల క్రితం జీవించిన ప్రసిద్ధ భారతీయ శస్త్రచికిత్స నిపుణుడు' గురించి ఇంటర్నెట్‌లో తెలుసుకోవడానికి సరైన వెతుకు పదాలు ఏవి?
+X: ఆయన ప్రాచీన కాలంలో వైద్యం చేశారు: ancient medical practices (ప్రాచీన వైద్య పద్ధతులు).
+E: He was a doctor of ancient times, so 'ancient medical practices' will help.
+#4e-101
+T: కింది ప్రతి పదంలోనూ లేని అక్షరాలు ఏవి?\nbe_ _y\nso _ _y\nca_ _y\nhu_ _y
+X: rr: berry, sorry, carry, hurry. నాలుగింటికీ rr మాత్రమే సరిపోతుంది.
+E: rr gives berry, sorry, carry and hurry.
+#4e-102
+T: స్నేహితుడి ఫోన్ నంబరు తెలుసుకోవడానికి మనం ___________ వాడాలి.
+X: directory = ఫోన్ నంబర్ల పుస్తకం. atlas = పటాల పుస్తకం, dictionary = నిఘంటువు, album = ఫొటోల పుస్తకం.
+E: A telephone directory lists phone numbers.
+#4e-103
+T: A, B, C, D కలిసి ఒక వాక్యం అవుతాయి. తప్పున్న భాగాన్ని ఎంచుకోండి.\nThe colour of / his shoes / are / dark brown. (అతని బూట్ల రంగు ముదురు గోధుమ.)
+X: కర్త "The colour" ఏకవచనం, కాబట్టి is రావాలి, are కాదు.
+E: The subject is 'The colour', which is singular. It should be 'is'.
+#4e-104
+T: కింది ప్రశ్నకు సరైన జవాబు ఎంచుకోండి.\n"నువ్వు ఇంటికి ఎలా వెళ్తావు?"
+X: ఇచ్చిన వాటిలో "I will go walking" సరైనది. by walk అనేది తప్పు; on foot అనవచ్చు.
+E: 'by walk' is wrong. 'I will go walking' (or 'on foot') is right.
+#4e-105
+T: నీ జవాబులో చాలా errors ఉన్నాయి.\n'errors' అంటే __________.
+X: errors = mistakes (తప్పులు).
+E: 'errors' means mistakes.
+#4e-106
+T: కింది వాక్యాలను బాగా కలిపేది ఏది?\nవాళ్ళు హోంవర్క్ చేస్తూ ఉండాలి. వాళ్ళు మాట్లాడుతూనే ఉన్నారు.
+X: చేయాల్సింది ఒకటి, చేస్తున్నది ఇంకోటి – వ్యతిరేకం కాబట్టి but.
+E: What they should do and what they do are opposite, so we use 'but'.
+#4e-107
+T: రాణి రాసిన కింది వాక్యంలో ఒక పదం తప్పుగా వాడినట్టు టీచర్ గుర్తించారు. అది ఏది?\nతెలివైనవాడు బలహీనుణ్ణి నమ్మే తప్పు ఎప్పుడూ చేయడు.
+X: week = వారం. ఇక్కడ weak (బలహీనమైన) రావాలి. రెండూ ఒకేలా పలుకుతారు.
+E: 'week' is seven days. It should be 'weak', meaning not strong.
+#4e-108
+T: ఇక్కడి పదాల జాబితా చూడండి:\nwings\nclaws\nfeathers\nbeak\nఈ జాబితాను అకారాది క్రమంలో పెడితే 'legs' ఎక్కడ వస్తుంది?
+X: క్రమం: beak, claws, feathers, legs, wings. f, w ల మధ్య l వస్తుంది.
+E: The order is beak, claws, feathers, legs, wings.
