@@ -1744,3 +1744,217 @@ E: 'from scratch' means from the very beginning.
 T: 'గాలికి సంబంధించిన పని', 'పిడికిలి దెబ్బ' – రెండు అర్థాలూ ఉన్న పదం ఏది?
 X: blow = (గాలి) వీచు; a blow = దెబ్బ. gust = ఒక్కసారిగా వీచే గాలి మాత్రమే.
 E: The wind can 'blow', and a 'blow' is a stroke with the fist. 'gust' is only a rush of wind.
+#6e-65
+T: కింది పదాల్లో నిఘంటువులో మూడవదిగా వచ్చేది ఏది?\nlitmus, lithe, litre, litter, little
+X: నాలుగవ అక్షరం h, m, r, t, t: lithe, litmus, litre, litter, little. మూడవది litre.
+E: The fourth letters are h, m, r, t, t: lithe, litmus, litre, litter, little. The third is 'litre'.
+#6e-66
+T: భవనం పదవ అంతస్తు బాల్కనీ నుంచి కిందకు చూసినప్పుడల్లా తన 'loses her head' అని నా స్నేహితురాలు అంటుంది.\n'to lose one's head' అంటే అర్థం:
+X: to lose one's head = కంగారుపడి ఏమి చేయాలో తోచకపోవడం.
+E: 'to lose one's head' means to get into a panic.
+#6e-67
+T: వీటిలో అభిప్రాయం (opinion) ఏది?
+X: "fascinating", "must-read" అనేవి చెప్పేవారి అభిప్రాయం. మిగిలినవి సరిచూడగల వాస్తవాలుగా చెప్పినవి.
+E: 'fascinating' and 'must-read' show what a person feels. The others are stated as facts.
+#6e-68
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసే పదం ఏది?\nషమ్మీ ఆ విషయం ఎవరికీ చెప్పలేదు, ఎందుకంటే అది __________.
+X: confidential = రహస్యమైన. confident = నమ్మకంతో ఉన్న; confidence = నమ్మకం.
+E: 'confidential' means secret. 'confident' means sure of oneself.
+#6e-69
+T: తప్పు ఉన్న వాక్యం ఏది?
+X: Everyone ఏకవచనం: Everyone ... is busy అని ఉండాలి.
+E: 'Everyone' is singular, so it should be 'Everyone ... is busy'.
+#6e-70
+T: ఫోరెన్సిక్ సైన్స్‌పై తాజా ప్రాజెక్టు కోసం విద్యార్థులను చాలా __________ పని చేయమన్నారు.\nసరైన స్పెల్లింగ్‌తో ఖాళీని నింపేది ఏది?
+X: reference = సంప్రదింపు (పుస్తకాలు చూసి సమాచారం సేకరించడం). r-e-f-e-r-e-n-c-e.
+E: The correct spelling is 'reference' – looking up books for information.
+#6e-71
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nరోజు చివర ఏమీ లేకుండా తిరిగి వచ్చినందుకు ఆ జేబుదొంగను __________ కొట్టారు.
+X: beaten black and blue = ఒళ్ళంతా కమిలిపోయేలా కొట్టడం.
+E: 'black and blue' means covered with bruises.
+#6e-72
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nసమస్య తీరకపోయినా, సుదీర్ఘ చర్చలు __________ సహాయపడ్డాయి.
+X: clear the air = అపార్థాలు, అనుమానాలు తొలగించడం.
+E: 'clear the air' means to remove doubts and bad feeling.
+#6e-73
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nనేను నిర్ణయం తీసుకునే ముందు అమ్మ ఆ కార్యక్రమం మంచి చెడులు వివరించింది; ఇప్పుడు __________.
+X: the ball is in my court = ఇప్పుడు నిర్ణయం నా చేతుల్లో ఉంది.
+E: 'the ball is in my court' means it is now my turn to decide.
+#6e-74
+T: కింది వాక్యంలో పెద్ద అక్షరాల (capital) తప్పును ఎలా సరిచేయాలి?\nPrakash asked the librarian, ''When will the summer workshops at the British council Library begin?''
+X: British Council Library ఒక సంస్థ పేరు – మూడు పదాలకూ పెద్ద అక్షరం: Council.
+E: British Council Library is the name of a place, so 'Council' needs a capital C.
+#6e-75
+T: ''Apply butter and place cucumber slices between two slices of bread to make a sandwich.'' (శాండ్‌విచ్ చేయడానికి వెన్న రాసి, రెండు బ్రెడ్ ముక్కల మధ్య దోసకాయ ముక్కలు పెట్టాలి.)\nపై వాక్యం ⟪PASSIVE VOICE⟫ లో:
+X: వర్తమానం: butter is applied (ఏకవచనం), slices are placed (బహువచనం).
+E: In the present passive: butter is applied (singular) and slices are placed (plural).
+#6e-76
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nటాక్సీ డ్రైవర్ రద్దీ నగరంలో నేర్పుగా నడిపాడు, ఎందుకంటే అతనికి __________.
+X: know it like the back of one's hand = అరచేతిలా (బాగా) తెలుసు.
+E: 'to know it like the back of his hand' means to know it very well.
+#6e-77
+T: కింది వాక్యం ఉద్దేశ్యం ఏమిటి?\nThis is the funniest scene that I have witnessed! (నేను చూసిన అతి హాస్యభరితమైన దృశ్యం ఇదే!)
+O: వాస్తవం చెప్పడం | ప్రశ్న అడగడం | ఆజ్ఞ ఇవ్వడం | ఉత్సాహాన్ని చూపడం
+X: చివర ఆశ్చర్యార్థకం (!) ఉంది – ఉత్సాహం/ఆశ్చర్యం చూపుతుంది.
+E: The exclamation mark shows strong feeling – excitement.
+#6e-78
+T: గుర్రాన్ని ⟪వర్ణించడానికి⟫ కింది వాక్యానికి ఏది కలపవచ్చు?\nI fancy a horse __________. (నాకు ఒక గుర్రం కావాలని ఉంది)
+X: with a beautiful black coat = అందమైన నల్లని వెంట్రుకలతో – గుర్రం ఎలా ఉందో చెబుతుంది.
+E: 'with a beautiful black coat' tells how the horse looks.
+#6e-79
+T: కింది వాక్యాన్ని సరిగ్గా ఎలా రాయాలి?\nthe summer adventure trip will include the following swimming rappelling river crossing and trekking (వేసవి సాహస యాత్రలో ఈత, తాడుతో దిగడం, నది దాటడం, ట్రెక్కింగ్ ఉంటాయి)
+X: 'the following' తర్వాత కోలన్ (:), తర్వాత జాబితాలో కామాలు. river crossing ఒకే అంశం.
+E: A colon after 'the following' and commas in the list. 'river crossing' is one item.
+#6e-80
+T: గీత గీసిన పదం ⟪సరైన⟫ రూపం ఏది?\nఅనీలకు రాత్రంతా జ్వరం ⟦risen⟧ (పెరుగుతూ) ఉంది: Anila's temperature has been ___ all night.
+X: has been + క్రియ-ing: has been rising = పెరుగుతూనే ఉంది.
+E: 'has been' takes the -ing form for a continuing action: 'has been rising'.
+#6e-81
+T: Indirect Speech లో సరైన రూపం ఎంచుకోండి.\n''All right I will search once more,'' said the pawnbroker. ("సరే, మరోసారి వెతుకుతాను" అన్నాడు వడ్డీ వ్యాపారి.)
+X: All right → agreed; I will → he would.
+E: 'All right' becomes 'agreed' and 'I will' becomes 'he would'.
+#6e-82
+T: Direct Speech లో సరైన రూపం ఎంచుకోండి.\nMy teacher sternly asked us to stop writing and look at her. (రాయడం ఆపి తనను చూడమని టీచర్ కఠినంగా చెప్పారు.)
+X: టీచర్ మాటల్లో: ''Stop writing and look at me.'' (her → me), S పెద్ద అక్షరం.
+E: In the teacher's own words 'her' becomes 'me': ''Stop writing and look at me.''
+#6e-83
+T: గీత గీసిన పదాలకు బదులుగా ⟪బాగా⟫ సరిపోయేది ఏది?\nమంజుల ⟦బహుమతి రహస్యాన్ని అనుకోకుండా బయటపెట్టింది⟧.
+X: gave the game away = రహస్యాన్ని పొరపాటున బయటపెట్టడం.
+E: 'gave the game away' means let out a secret without meaning to.
+#6e-84
+T: గీత గీసిన పదాలకు బదులుగా ⟪బాగా⟫ సరిపోయేది ఏది?\nనేను క్యాంటీన్‌లో త్వరగా తిని వచ్చేవరకు నా సామాను ⟦చూసుకోమని (look after)⟧ తోటి ప్రయాణికుణ్ణి అడిగాను.
+X: keep an eye on = కనిపెట్టి ఉండడం, చూసుకోవడం.
+E: 'keep an eye on' means to look after or watch.
+#6e-85
+T: కింది వాక్యంలో వాడిన '⟦critical⟧' కు ⟪వ్యతిరేక⟫ పదం ఏది?\n⟦కీలకమైన (critical)⟧ విషయాలను చూసుకుంటే విజయం సాధించడానికి ఎంతో తోడ్పడుతుంది.
+X: critical = చాలా ముఖ్యమైన. వ్యతిరేకం insignificant = ముఖ్యం కాని.
+E: Here 'critical' means very important. Its opposite is 'insignificant'.
+#6e-86
+T: ఖాళీకి ⟪బాగా⟫ సరిపోయే పదం ఏది?\nఅమ్మ పొయ్యిపై పాలు కాగుతుండగా సేల్స్‌మన్‌తో మాట్లాడడానికి వెళ్ళింది. __________ ఆమె పొయ్యి ఆపడం మరచిపోయింది, పాలు పొంగి గట్టుపై పడ్డాయి.
+X: Since = ఎందుకంటే/కాబట్టి – కారణాన్ని తెలుపుతుంది.
+E: 'Since' gives the reason: she forgot to turn off the stove, so the milk boiled over.
+#6e-87
+T: కింది వాక్యం Passive Voice ఏది?\nCut the loaf of bread into thin slices. (బ్రెడ్‌ను సన్నని ముక్కలుగా కోయండి.)
+X: ఆజ్ఞావాక్యం: Cut → is to be cut (కోయాల్సి ఉంది).
+E: A command 'Cut' becomes 'is to be cut' in the passive.
+#6e-88
+T: వ్యాకరణ పరంగా సరైన వాక్యం కావడానికి ఏది చేర్చాలి?\nసమిత వీధిలో నడుస్తూ వెళ్తోంది, __________
+X: was walking ..., when she saw = నడుస్తుండగా చూసింది. ఒక పని జరుగుతుండగా ఇంకోటి జరిగింది: when.
+E: One action was going on when another happened: 'was walking ..., when she saw'.
+#6e-89
+T: ఈ వాక్యాన్ని Direct Speech లో రాయండి.\nThe teacher asked the class to write an autobiography of a walnut. (వాల్‌నట్ ఆత్మకథ రాయమని టీచర్ తరగతికి చెప్పారు.)
+X: said to the class, తర్వాత కొటేషన్లో ''Write ...'' పెద్ద W తో.
+E: 'said to the class', a comma, and the words in speech marks starting with capital W.
+#6e-90
+T: ⟪తప్పు⟫ ఉన్న వాక్యం ఏది?
+X: people బహువచనం: people ... are selected అని ఉండాలి.
+E: 'people' is plural, so it should be 'are selected'.
+#6e-91
+T: ఒక అక్షరాన్ని మార్చితే '⟦ఖరీదైన (expensive)⟧' అనే అర్థం వచ్చే పదం ఏది?
+X: NEAR → DEAR (ఖరీదైన, ప్రియమైన).
+E: NEAR → DEAR, which means expensive.
+#6e-92
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\nపండ్ల రసం డబ్బా తరగతి మొత్తానికి __________ కాదని నా స్నేహితుడు అన్నాడు.
+X: sufficient = సరిపడా. రెండు f లు, తర్వాత -icient.
+E: 'sufficient' (enough) has two f's and then -icient.
+#6e-93
+T: సరైన స్పెల్లింగ్‌తో వాక్యాన్ని పూర్తి చేయండి.\nఆర్టికల్ (a, an, the) __________ నియమాన్ని గుర్తుంచుకోవడం చాలా కష్టం.
+X: omission = వదిలేయడం. ఒక m, రెండు s లు.
+E: 'omission' (leaving out) has one m and two s's.
+#6e-94
+T: వాక్యాన్ని అర్థవంతంగా పూర్తి చేసే పదం ఏది?\nఅసలు దొంగ దొరికాడు; అమాయకులను పోలీసులు __________.
+X: released = విడుదల చేశారు. relieved = ఊరట పొందిన.
+E: 'released' means set free. 'relieved' means free from worry.
+#6e-95
+T: గీత గీసిన పదాల సరైన అర్థం ఎంచుకోండి.\nప్రవీణ్ గారు కంప్యూటర్ కొనాలనుకున్నారు; కానీ ⟦hard up⟧ గా ఉండడంతో వాయిదా వేశారు.\nఅంటే ఆయన __________.
+X: hard up = డబ్బుకు ఇబ్బందిగా ఉండడం.
+E: 'hard up' means short of money.
+#6e-96
+T: కింది వాక్యాన్ని Reported Speech లో సరిగ్గా రాసింది ఏది?\nHe peeped out of the window and said, ''What a cloudy day!'' (కిటికీలోంచి చూసి "ఎంత మబ్బుగా ఉందో!" అన్నాడు.)
+X: ఆశ్చర్యార్థక వాక్యం: said → exclaimed that it was a cloudy day.
+E: For an exclamation, 'said' becomes 'exclaimed that it was a cloudy day'.
+#6e-97
+T: ⟪సరైన స్పెల్లింగ్⟫ ఉన్న పదం ఎంచుకోండి.
+X: refer + ed → r రెండుసార్లు: referred. f ఒక్కటే.
+E: refer + ed doubles the r: referred, with one f.
+#6e-98
+T: ''⟦సమయం, శ్రమ వృథా (waste of time and effort)⟧'' అయిన ప్రాజెక్టుకు వ్యతిరేకం
+X: worthwhile = చేసిన శ్రమకు తగిన విలువ ఉన్న.
+E: 'worthwhile' means worth the time and effort.
+#6e-99
+T: ⟪తప్పు లేని⟫ వాక్యం ఎంచుకోండి.
+X: go shopping (for అవసరం లేదు); enjoy తర్వాత myself ఉండాలి.
+E: We say 'go shopping' without 'for', and 'enjoyed myself'.
+#6e-104
+T: 'అంత ఒత్తిడిని తట్టుకునేలా తయారుచేయకపోవడంతో టైటానిక్ రెండుగా విరిగింది, వెనుక భాగం కిందకు వంగింది, పొగగొట్టాలన్నీ ఊడిపోయాయి.'\nఈ మాటల నుంచి ఏమి ఊహించవచ్చు?
+X: 'Not designed to take such a strain' = అంత ఒత్తిడి వస్తుందని తయారీదారులు అనుకోలేదు.
+E: 'Not designed to take such a strain' shows that the makers did not expect such pressure.
+#6e-105
+T: గీత గీసిన పదబంధం సరైన అర్థం ఎంచుకోండి.\nకొందరు ఎప్పుడూ పనులను ⟦at the eleventh hour⟧ చేస్తారు.
+X: at the eleventh hour = చివరి నిమిషంలో.
+E: 'at the eleventh hour' means at the last moment.
+#6e-106
+T: ఈ కలగాపులగం పదాలను సరైన వాక్యంగా అమరిస్తే ఏది వస్తుంది?\nhe/simple man/acts like/money/even/has/if/a/lot/he/a/of
+X: అర్థం: చాలా డబ్బు ఉన్నా అతను సామాన్యుడిలా ప్రవర్తిస్తాడు.
+E: It means that he is rich but behaves like a simple man.
+#6e-107
+T: ⟪వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.⟫\n⟪ఈ పట్టణంలో __________ ఉండడానికి మంచి చోటు లేదు.⟫
+X: isn't (నిషేధం) తర్వాత anywhere వాడాలి. nowhere వాడితే రెండు నిషేధాలు అవుతాయి.
+E: After 'isn't' we use 'anywhere'. 'nowhere' would make two negatives.
+#6e-108
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఏది?\nచాలా ట్రాఫిక్ ఉంది, పార్టీకి సమయానికి చేరలేం; కానీ ______________.
+X: better late than never = అసలు వెళ్ళకపోవడం కంటే ఆలస్యంగానైనా వెళ్ళడం మేలు.
+E: 'better late than never' means coming late is better than not coming at all.
+#6e-109
+T: ⟪విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి.⟫ (మీకు కావాల్సినవి: కొంత కాగితం; పెన్సిల్; పెన్ను, నీలం లేదా నలుపు అయితే మంచిది; మీ నోటుపుస్తకం.)
+X: the following తర్వాత కోలన్ (:). ఒక అంశంలో కామా ఉంది కాబట్టి అంశాల మధ్య సెమికోలన్ (;).
+E: A colon follows 'the following'. Since one item has a comma inside, the items are separated by semicolons.
+#6e-110
+T: ⟦wind⟧ (చుట్టు/మెలితిప్పు), ⟦ఒకదాని చుట్టూ ఇంకోటి తిప్పడం⟧ – రెండిటికీ సమానార్థం ఉన్న పదం ఏది?
+X: twist = మెలితిప్పు, చుట్టు.
+E: 'twist' means to wind and to turn one thing around another.
+#6e-111
+T: ⟪వాక్యంలోని తప్పును గుర్తించేది ఏది?⟫\n⟪He is too active person to do such dull job.⟫ (ఇంత విసుగైన పని చేయడానికి అతను చాలా చురుకైనవాడు.)
+X: సరైన వాక్యం: He is too active a person to do such a dull job.
+E: The correct sentence is: He is too active a person to do such a dull job.
+#6e-112
+T: ⟪కింది వాక్యానికి సరైన విరామ చిహ్నం ఎంచుకోండి.⟫\n⟪నువ్వు మాకు ఎంత గొప్ప ఆలోచన ఇచ్చావు __________⟫
+X: "What a great...!" ఆశ్చర్య వాక్యం – ఆశ్చర్యార్థకం (!).
+E: 'What a great idea...!' is an exclamation, so it ends with '!'.
+#6e-113
+T: గీత గీసిన పదాల అర్థాన్ని తెలిపేది ఎంచుకోండి.\nహారిణి తనకిష్టమైన గాజు పోగొట్టుకొని ⟦down in the dumps⟧ గా ఉంది.
+X: down in the dumps = బాధగా, దిగులుగా.
+E: 'down in the dumps' means sad and gloomy.
+#6e-114
+T: గీత గీసిన పదాలకు అతి దగ్గరి అర్థం ఎంచుకోండి.\nపరీక్షలో ఒక ప్రశ్న చాలా క్లిష్టంగా ఉండడంతో ఆమె ఇంకా దాన్ని ⟦get her head round⟧ చేసుకోవడానికి ప్రయత్నిస్తోంది.
+X: get one's head round = కష్టమైన దాన్ని అర్థం చేసుకోవడం.
+E: 'to get one's head round' something means to understand something difficult.
+#6e-115
+T: ⟪హరి, ఆదిత్యల మధ్య సంభాషణ కలగాపులగంగా ఉంది.⟫ ⟪సరైన క్రమం ఎంచుకోండి.⟫\n1) ⟪హరి⟫: బయట ఎందుకు నిలబడ్డావు? లోపలికి రా. ముంబై నుంచి ఎప్పుడు వచ్చావు?\n2) ⟪హరి⟫: హాయ్ ఆదిత్య. ఎలా ఉన్నావు?\n3) ⟪ఆదిత్య⟫: ఈ ఉదయమే, శతాబ్ది ఎక్స్‌ప్రెస్‌లో\n4) ⟪ఆదిత్య⟫: బాగున్నాను, థాంక్స్.
+X: పలకరింపు (2) → జవాబు (4) → ఎప్పుడు వచ్చావు? (1) → ఈ ఉదయమే (3).
+E: Greeting (2) → reply (4) → When did you return? (1) → Just this morning (3).
+#6e-116
+T: కింది వాక్యం తర్వాత ⟪బాగా⟫ సరిపోయేది ఏది?\nI went to bed early last night. (నిన్న రాత్రి త్వరగా పడుకున్నాను.)
+X: మరుసటి రోజు చాలా పనులు ఉన్నాయి – అందుకే త్వరగా పడుకున్నాడు.
+E: Having a lot to do the next day is the reason for sleeping early.
+#6e-117
+T: కఠినమైన ప్రవర్తన, విచిత్రమైన రూపం ఉన్నా రామ్ నిజానికి చాలా మంచి మనసున్నవాడు.\nఅతన్ని ___________ అనవచ్చు.
+X: a rough diamond = పైకి మొరటుగా ఉన్నా లోపల మంచివాడు.
+E: 'a rough diamond' is someone who seems rough but is really good.
+#6e-118
+T: కింది వాక్యాల్లో ఒకదానిలో మాత్రమే గీత గీసిన పదబంధానికి సరైన అర్థం ⟪లేదు⟫. ఆ వాక్యాన్ని గుర్తించండి.
+X: hit the jackpot = పెద్ద మొత్తం గెలవడం; "పోగొట్టుకోవడం" తప్పు.
+E: 'hit the jackpot' means to win a big sum, not to lose it.
+#6e-119
+T: ⟪విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఏది?⟫
+X: మాట్లాడినవారి సొంత మాటలకే కొటేషన్లు, దానికి ముందు కామా: D. మిగిలినవి indirect speech.
+E: Speech marks are only for the speaker's own words, with a comma before: D. The others are indirect speech.
+#6e-120
+T: ⟪కింది వాక్యంలో 'it' దేన్ని సూచిస్తుంది?⟫\n⟪మరుసటి రోజు వాళ్ళు బిల్లు కట్టడానికి హోటల్‌కు వెళ్ళినప్పుడు,⟫ ⟪అప్పటికే⟫ ⟦⟪అది (it)⟫⟧ ⟪చెల్లించి ఉందని తెలిసింది.⟫
+X: చెల్లించేది బిల్లు – it = bill.
+E: What is paid is the bill, so 'it' means the bill.
+#6e-121
+T: 'sweet' (తీయని/ముద్దైన) అని ⟪వర్ణించలేనిది⟫ ఏది?
+O: గెంతు | పిల్లి పిల్ల | చిరునవ్వు | పసిపాప
+X: a sweet kitten, a sweet smile, a sweet baby అంటాం. sweet leap అనం.
+E: We say a sweet kitten, smile or baby, but not a sweet leap.
