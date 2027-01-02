@@ -1558,3 +1558,264 @@ E: In each model: 2,00,979 < 2,03,618; 3,30,247 < 3,33,856; 2,23,690 < 2,26,328.
 T: మీనుకు ప్రతి శనివారం యోగా తరగతి. ఒక సంవత్సరంలో ⟪గరిష్ఠంగా⟫ ఎన్ని యోగా తరగతులు ఉండవచ్చు? (లీపు సంవత్సరం కాదనుకోండి)
 X: 365 = 52 × 7 + 1. జనవరి 1 శనివారమైతే 53 శనివారాలు.
 E: 365 = 52 × 7 + 1. If 1 January is a Saturday there are 53 Saturdays.
+#7e-1
+T: కింది వాక్యాన్ని అర్థవంతంగా పూర్తి చేసేది ఏది?\nపై అధికారి వచ్చేసరికే సమస్య _____________.
+X: సమస్య పరిష్కరించబడింది – passive; అధికారి రాకముందే – past perfect: had already been solved.
+E: The problem was solved by someone (passive) before he arrived (past perfect): had already been solved.
+#7e-2
+T: తప్పు ⟪లేని⟫ వాక్యం ఎంచుకోండి. (నెలలో నాలుగో శనివారం కూడా బడి పనిచేస్తుందని ప్రిన్సిపాల్ ప్రకటించారు.)
+X: declared తర్వాత కామా, కొటేషన్‌లో మొదటి అక్షరం పెద్దది, on the fourth Saturday. C లో The Principal తర్వాత కామా తప్పు.
+E: A comma after 'declared', a capital letter in the speech marks and 'on the fourth Saturday'. In C the comma after 'The Principal' is wrong.
+#7e-3
+T: గీత గీసిన పదానికి అతి దగ్గరి అర్థం ఎంచుకోండి.\nసిబ్బంది తక్కువ, రోగులు ఎక్కువైన ఆసుపత్రి వెంటనే ⟦సహాయం (aid)⟧ కోరింది.
+X: aid = assistance = సహాయం. assistants, helpers, servants మనుషులు.
+E: 'aid' means assistance (help). The others are people.
+#7e-4
+T: సిగ్గుగా అనిపిస్తే 'embarrassed' అంటాం.\n'సిగ్గుతో నిండిన క్షణం' కు ఏమంటాం?
+X: a moment of embarrassment – నామవాచకం: -ment.
+E: A moment of 'embarrassment' – the noun form ends in -ment.
+#7e-5
+T: గీత గీసిన పదం 'great' తో ప్రాస కలిసే వాక్యం ఎంచుకోండి.
+X: great, gait – "ఏ" శబ్దం (ఎయిట్). heat, beat, greet లో "ఈ" శబ్దం.
+E: 'great' and 'gait' have the same long a sound. 'heat', 'beat' and 'greet' have the ee sound.
+#7e-6
+T: ఖాళీకి సరైన జవాబు ఎంచుకోండి.\nమా నాన్న 'calls a spade a spade' రకం మనిషి. అంటే ఆయన _______.
+X: call a spade a spade = ఉన్నది ఉన్నట్టు ముఖం మీద చెప్పడం.
+E: 'to call a spade a spade' means to say plainly what one thinks.
+#7e-7
+T: కింది పదాలను ABC క్రమంలో పెడితే మూడవది ఏది?\n⟨1⟩
+X: నాలుగవ, అయిదవ అక్షరాలు: mould, mound, mourn, mouse, mouth. మూడవది mourn.
+E: mould, mound, mourn, mouse, mouth. The third is 'mourn'.
+#7e-8
+T: కింది పదాల సమూహానికి చెంద⟪ని⟫ పదం ఏది?\n⟨1⟩
+X: miserable, heart-broken, wretched = చాలా బాధలో ఉన్న. respectable = గౌరవించదగిన.
+E: miserable, heart-broken and wretched mean very unhappy. 'respectable' means worthy of respect.
+#7e-9
+T: రద్దీగా ఉన్న చోట కూర్చోవాలంటే ఎలా అడగడం సరైనది?
+X: Is this seat taken? = ఈ సీటులో ఎవరైనా ఉన్నారా? – మర్యాదగా అడిగే పద్ధతి.
+E: 'Is this seat taken?' is the polite way to ask if someone is sitting there.
+#7e-10
+T: ఖాళీకి సరిపోయే పదం ఏది?\n_________ అభ్యాసాలు పూర్తి చేయమని టీచర్ విద్యార్థులకు చెప్పారు.
+X: సరైన స్పెల్లింగ్ grammar (వ్యాకరణం) – చివర -ar.
+E: The correct spelling is 'grammar', ending in -ar.
+#7e-11
+T: ఖాళీలకు సరైనవి ఎంచుకోండి.\n('x' అంటే 'ఏదీ అక్కర్లేదు')\nమదర్ థెరిసా 'మిషనరీస్ ఆఫ్ చారిటీ' అనే సన్యాసినుల సంఘం స్థాపకురాలు: Mother Teresa was ___ founder of ___ order of nuns.
+X: స్థాపకురాలు ఒక్కరే – the founder; order అచ్చు శబ్దంతో మొదలు – an order.
+E: There was only one founder – 'the'; 'order' begins with a vowel sound – 'an'.
+#7e-12
+T: సరైన ABC క్రమంలో ఉన్న పదాల సమూహం ఏది?
+X: మూడవ అక్షరాలు a, e, i, o, u: Prateek, Prema, Pritish, Promilla, Prutha – D.
+E: The third letters are a, e, i, o, u: Prateek, Prema, Pritish, Promilla, Prutha – D.
+#7e-13
+T: గీత గీసిన భాగానికి బదులుగా సరిపోయేది ఎంచుకోండి.\nనా స్నేహితుడు ⟦అసలు విషయానికి రాకుండా ఏదేదో మాట్లాడడం⟧ కంటే చెప్పాలనుకున్నది సూటిగా చెబితే బాగుండు.
+X: beating around the bush = అసలు విషయం చెప్పకుండా చుట్టూ తిప్పడం.
+E: 'beating around the bush' means not coming to the point.
+#7e-14
+T: ఖాళీని నింపే పదం ఏది?\nనల్ల పిల్లులు అశుభమని చాలామంది మూఢనమ్మకస్తులు ______.
+X: సరైన స్పెల్లింగ్ believe – l తర్వాత i, తర్వాత e.
+E: The correct spelling is 'believe' – i before e.
+#7e-15
+T: కింది వాక్యానికి మర్యాదపూర్వక జవాబు ఏది?\nThank you very much. (చాలా ధన్యవాదాలు)
+X: You're welcome. = పర్వాలేదు, సంతోషం – థాంక్యూకు ఇచ్చే జవాబు.
+E: 'You're welcome' is the polite reply to thanks.
+#7e-16
+T: సరైన వాక్యం ఎంచుకోండి. (మాకు నలభై మూడు పావురాలు ఉన్నాయని మితేశ్ గారు గర్వంగా చెప్పారు.)
+X: Mr. Mitesh పెద్ద అక్షరాలు; proudly తర్వాత కామా; We పెద్ద W; చివర పూర్ణవిరామం కొటేషన్ లోపల.
+E: Capitals in 'Mr. Mitesh', a comma after 'proudly', capital W in 'We' and the full stop inside the speech marks.
+#7e-17
+T: VETERINARIAN అంటే ఎవరు?
+X: veterinarian = పశు వైద్యుడు.
+E: A veterinarian is an animal doctor.
+#7e-18
+T: ''MYSTERIOUS'' కు అతి దగ్గరి అర్థం ఎంచుకోండి.
+X: mysterious = అంతుచిక్కని, రహస్యమైన = secretive.
+E: 'mysterious' means hard to understand, full of secrets.
+#7e-19
+T: ఖాళీకి సరైన జవాబు ఎంచుకోండి.\nజిగ్నేశ్ ఇప్పటికే రెండు గంటలకు పైగా ఆలస్యం. అతను మళ్ళీ బస్సు _______ missed.
+X: must have missed = తప్పిపోయి ఉంటాడు (దాదాపు ఖచ్చితమైన ఊహ).
+E: 'must have missed' shows we are almost sure about something in the past.
+#7e-20
+T: ఖాళీకి సరిపోయే పదం ఏది?\nతలుపు తట్టిన శబ్దం బట్టి తలుపు _________ ఎవరో ఉన్నారు.
+X: at the door = తలుపు దగ్గర.
+E: We say 'at the door'.
+#7e-21
+T: తప్పు ⟪లేని⟫ వాక్యం ఎంచుకోండి. (తన పనివాడు రాముతో ఉదయం మాట్లాడతానని టీచర్ చెప్పారు.)
+X: Ramu, her servant, – వివరణ ఇచ్చే పదాలకు ముందు, తర్వాత కామాలు. said that తర్వాత కామా, కొటేషన్ వద్దు.
+E: 'her servant' explains Ramu, so it has commas on both sides. No comma or speech marks after 'said that'.
+#7e-22
+T: ''Sir/ Madam'' తో మొదలయ్యే అధికారిక లేఖ రాస్తున్నారు.\nదాన్ని ఎలా ముగించడం సరైనది?
+X: అధికారిక లేఖకు Yours faithfully. lovingly, affectionately దగ్గరివారికి.
+E: A formal letter ends with 'Yours faithfully'. 'lovingly' and 'affectionately' are for family and friends.
+#7e-23
+T: కింది పదాలను ABC క్రమంలో పెడితే నాలుగవది ఏది?\n⟨1⟩
+X: మూడవ అక్షరాలు g, l, n, p, t: wiggle, willow, winning, wiper, witch. నాలుగవది wiper.
+E: The third letters are g, l, n, p, t: wiggle, willow, winning, wiper, witch. The fourth is 'wiper'.
+#7e-24
+T: 're' అనే ఉపసర్గకు 'మళ్ళీ చేయడం' అనే అర్థం ఏ పదంలో ఉంది?
+X: re + do = redo (మళ్ళీ చేయు). refuse = నిరాకరించు, remember = గుర్తుంచుకొను, register = నమోదు.
+E: re + do = redo (do again). In the others 're' is just part of the word.
+#7e-25
+T: ⟪సరైన స్పెల్లింగ్ ఉన్న పదం ఎంచుకొని వాక్యాన్ని పూర్తి చేయండి.⟫\n⟪ఆటలో పాల్గొనే ఆటగాళ్ళందరినీ ______________ అనవచ్చు.⟫
+X: compete → competitor: competitors (పోటీదారులు).
+E: compete → competitor: 'competitors'.
+#7e-26
+T: ఉప్పు, టాల్కం పౌడర్ మిశ్రమాన్ని ______ చేయడం కష్టం.\nవాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఏది?
+X: సరైన స్పెల్లింగ్ separate (వేరు చేయు) – మధ్యలో "par".
+E: The correct spelling is 'separate' – with 'par' in the middle.
+#7e-27
+T: సరైన స్పెల్లింగ్ ఉన్న పదం ఎంచుకోండి.\nపదాల అర్థాలను మనం ___________ లో చూస్తాం.
+X: dictionary = నిఘంటువు – చివర -ary.
+E: The correct spelling is 'dictionary', ending in -ary.
+#7e-28
+T: స్పెల్లింగ్ ⟪తప్పు⟫ ఉన్న వాక్యం ఎంచుకోండి.
+X: attendence తప్పు; సరైనది attendance (హాజరు).
+E: 'attendence' is wrong; the correct spelling is 'attendance'.
+#7e-29
+T: స్పెల్లింగ్ ⟪తప్పు⟫ ఉన్న వాక్యం ఎంచుకోండి.
+X: occurrance తప్పు; సరైనది occurrence.
+E: 'occurrance' is wrong; the correct spelling is 'occurrence'.
+#7e-30
+T: స్పెల్లింగ్ ⟪తప్పు⟫ ఉన్న పదం ఎంచుకోండి.
+X: సరైనది committee – m, t, e మూడూ రెండేసి సార్లు.
+E: The correct spelling is 'committee' – double m, double t and double e.
+#7e-31
+T: వాక్యాన్ని బాగా పూర్తి చేసే పదం ఎంచుకోండి.\nవాషింగ్ మెషీన్లు, మిక్సీలు ఉపయోగపడే గృహ ___________.
+X: appliances = ఇంట్లో వాడే (విద్యుత్) ఉపకరణాలు.
+E: 'appliances' are machines used at home.
+#7e-32
+T: వాక్యాన్ని బాగా పూర్తి చేసేది ఎంచుకోండి.\nఈ టికెట్‌తో మా కొత్త సైబర్ కేఫ్‌లో ఉచిత ఇంటర్నెట్ వాడే హక్కు మీకు ఉంటుంది: This ticket __________ free access.
+X: entitle someone to something = ఒకదానికి అర్హత ఇవ్వడం.
+E: We say 'entitles you to' something.
+#7e-33
+T: వాక్యాన్ని బాగా పూర్తి చేసేది ఎంచుకోండి.\nపై అధికారి వచ్చేసరికే సమస్య _____________.
+X: సమస్య పరిష్కరించబడింది – passive; అధికారి రాకముందే – past perfect: had already been solved.
+E: The problem was solved by someone (passive) before he arrived (past perfect): had already been solved.
+#7e-34
+T: విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి. (నేను పులిపై కాలుస్తుండగా భయపడిన నా స్నేహితుడు నా చేయి కదిపాడు.)
+X: As ... tiger ఉపవాక్యం ముగిసిన చోటే కామా.
+E: The comma comes only where the 'As ... tiger' clause ends.
+#7e-35
+T: వ్యాకరణం సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి. (నాలుగో శనివారం బడి పనిచేస్తుందని ప్రిన్సిపాల్ ప్రకటించారు.)
+X: declared తర్వాత కామా; కొటేషన్‌లో The పెద్ద T; on the fourth Saturday.
+E: A comma after 'declared', capital T in the speech marks and 'on the fourth Saturday'.
+#7e-36
+T: వ్యాకరణం సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి. (మేము భోజనం చేశామా అని ఆయన అడిగాడు.)
+X: Indirect ప్రశ్న: asked if + we had eaten (కర్త ముందు, క్రియ తర్వాత), కామా లేదు.
+E: Indirect question: asked if + we had eaten, with no comma.
+#7e-38
+T: గీత గీసిన పదం 'great' తో ప్రాస కలిసే వాక్యం ఎంచుకోండి.
+X: great, gait – "ఏ" శబ్దం (ఎయిట్). heat, beat, greet లో "ఈ" శబ్దం.
+E: 'great' and 'gait' have the same long a sound. 'heat', 'beat' and 'greet' have the ee sound.
+#7e-39
+T: టాంగాలో కుదుపుల ప్రయాణం తర్వాత నేను అలసిపోయాను: I felt exhausted after the bumpy ride in the Tonga.\nవాక్యంలో 'ride' ఏ భాషాభాగం?
+O: విశేషణం (adjective) | క్రియా విశేషణం (adverb) | నామవాచకం (noun) | క్రియ (verb)
+X: the bumpy ride – the, విశేషణం తర్వాత వచ్చింది కాబట్టి నామవాచకం (ప్రయాణం).
+E: 'the bumpy ride' – it follows 'the' and an adjective, so it is a noun.
+#7e-40
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nకర్మాగారంలో సమస్యను సరిచేయడంలో _________________ విభాగం చాలా బిజీగా ఉంది.
+X: maintain → maintenance (నిర్వహణ) – స్పెల్లింగ్ మారుతుంది.
+E: maintain → 'maintenance' – the spelling changes.
+#7e-41
+T: గీత గీసిన పదబంధం సరైన అర్థం ఎంచుకోండి.\nజీవితం ఎప్పుడూ ⟦a bed of roses⟧ కాదని పెద్దలు తరచూ అంటారు.
+X: a bed of roses = గులాబీల పాన్పు – సుఖమైన, విలాసవంతమైన దారి.
+E: 'a bed of roses' means an easy, luxurious life.
+#7e-42
+T: గీత గీసిన పదబంధం సరైన అర్థం ఎంచుకోండి.\nతప్పు చేసిన తరగతి తమ తప్పు ఒప్పుకొని ధైర్యంగా ⟦face the music⟧ చేయాలని నిర్ణయించుకుంది.
+X: face the music = చేసిన పనికి ఫలితాన్ని/శిక్షను అనుభవించడం.
+E: 'to face the music' means to accept the results of what one has done.
+#7e-43
+T: కింది వాక్యంలో '⟦benevolent⟧' అర్థం ఏమిటి?\nరామ్ సింగ్ గారు తన అవార్డు డబ్బును గ్రామంలో ఇద్దరు పిల్లల చదువుకు ఇచ్చారు కాబట్టి గ్రామస్థులు ఆయన్ను ⟦benevolent⟧ వ్యక్తి అనుకున్నారు.
+X: benevolent = దయగల, ఉదారమైన = generous.
+E: 'benevolent' means kind and generous.
+#7e-44
+T: కింది వాక్యాలను బాగా పూర్తి చేసేది ఏది?\nవాళ్ళ చిలిపి నవ్వులు, సరదా తీరు చూస్తే నా గురించి చేస్తున్న వ్యాఖ్యలు నిజంగా అన్నవి కావని తెలిసింది. వాళ్ళు నన్ను కేవలం ___________.
+X: pulling my leg = ఆటపట్టించడం.
+E: 'pulling my leg' means teasing me for fun.
+#7e-45
+T: మామిడి సీజన్ కానప్పుడు తక్కువ మామిడికాయలు కొంటారు అని తెలిపే వాక్యం ఏది?
+X: fewer దేని ముందు ఉంటే దాని సంఖ్య తక్కువ: fewer mangoes = తక్కువ మామిడికాయలు. fewer people = తక్కువ మంది.
+E: 'fewer' goes with the word after it: 'fewer mangoes'. 'Fewer people' means a smaller number of people.
+#7e-46
+T: '⟦fix⟧' కు 'ఏర్పాటు/సిద్ధం చేయడం' అనే అర్థం ఏ వాక్యంలో ఉంది?
+X: fix dinner = భోజనం సిద్ధం చేయడం. A అతికించు, B బాగుచేయు, C ఇబ్బంది.
+E: 'fix dinner' means to arrange or prepare it. In A it means attach, in B repair and in C trouble.
+#7e-47
+T: 'ఆర్కెస్ట్రా వినడానికి గుమిగూడిన శ్రోతలు' కు ఒకే పదం ఏది?
+X: audience = శ్రోతలు, ప్రేక్షకులు. spectators ఆటలు చూసేవారు; mob అల్లరి మూక.
+E: 'audience' is a group of listeners. Spectators watch games and a mob is a disorderly crowd.
+#7e-48
+T: వ్యాకరణ పరంగా సరైన వాక్యం ఏది?
+X: కుటుంబంలో పెద్దవారికి elder brother. older than (to కాదు); elder తర్వాత than/to వాడం.
+E: We use 'elder' for a family member. It should be 'older than', and 'elder' is not used with 'to'.
+#7e-49
+T: కింది వాక్యాన్ని Indirect Speech లో సరిగ్గా రాసింది ఏది?\nసరస్వతి, ''నా గురించి ఎక్కువ బాధపడకండి, నేను బాగానే ఉన్నాను'' అంది.
+X: Don't → not to; me → her; I am → she was; said తర్వాత కామా లేదు.
+E: Don't → not to; me → her; I am → she was; no comma after 'said'.
+#7e-50
+T: ఈ వాక్యంలో తప్పు ఏ భాగంలో ఉంది?\n⟦Twenty kilometres are not a long distance these days⟧. (ఈ రోజుల్లో ఇరవై కిలోమీటర్లు పెద్ద దూరం కాదు.)
+X: మొత్తం దూరాన్ని ఒకే పరిమాణంగా తీసుకుంటాం: Twenty kilometres is not...
+E: A distance is taken as one amount, so it is singular: 'is not a long distance'.
+#7e-51
+T: శతాబ్దాల క్రితం జీవించిన ప్రసిద్ధ భారత శస్త్రవైద్యుడు సుశ్రుతుడి గురించి రీటా ఇంటర్నెట్‌లో వెతకాలి.\nఏ వెతుకు పదాలు సరిపోతాయి?
+X: ancient medical practices = ప్రాచీన వైద్య పద్ధతులు – కాలం, విషయం రెండూ సరిపోతాయి.
+E: 'ancient medical practices' fits both the time and the subject.
+#7e-52
+T: తప్పు ఉన్న వాక్యం ఏది?
+X: D లో warned తర్వాత కామా లేదు, If పెద్ద అక్షరంతో లేదు, చివర పూర్ణవిరామం బయట ఉంది.
+E: In D there is no comma after 'warned', 'If' has no capital and the full stop is outside the speech marks.
+#7e-53
+T: '⟦chivalrous⟧' కు ⟪వ్యతిరేక⟫ అర్థం ఉన్న పదం ఏది?
+X: chivalrous = (మహిళల పట్ల) మర్యాద, వీరత్వం గల = gallant. వ్యతిరేకం ungallant.
+E: 'chivalrous' means gallant – brave and polite. The opposite is 'ungallant'.
+#7e-54
+T: వ్యాకరణ పరంగా ⟪తప్పుగా⟫ ఉన్న వాక్యం ఏది?
+X: statues బహువచనం: their statues look alike అని ఉండాలి.
+E: 'statues' is plural, so it should be 'look alike'.
+#7e-55
+T: కింది వాక్యంలో కర్త (subject) ఎవరు?\n'Please tidy your room before dinner.' (రాత్రి భోజనానికి ముందు నీ గది సర్దుకో.)
+X: ఆజ్ఞావాక్యంలో కర్త కనిపించదు: (You) please tidy... – you.
+E: In a request or command the subject 'you' is understood.
+#7e-56
+T: కింది వాక్యాన్ని Direct Speech లో సరిగ్గా రాసింది ఏది?\nఒకేసారి రెండు కంటే ఎక్కువ చాక్లెట్లు తినడం అత్యాశ అనుకుంటున్నావా అని కృష్ణ అమ్మను అడిగింది.
+X: she thought → Do you think, it was → it is; చివర ?.
+E: she thought → 'Do you think', it was → 'it is', ending with '?'.
+#7e-57
+T: న్యాయవాది ⟦think on his feet⟧ చేయగలగాలి.\nగీత గీసిన పదబంధం ఎలా ఆలోచించే వ్యక్తిని సూచిస్తుంది?
+X: think on one's feet = అప్పటికప్పుడు త్వరగా ఆలోచించి స్పందించడం.
+E: 'to think on one's feet' means to think and answer very quickly.
+#7e-58
+T: కింది వాక్యం వాస్తవం (factual) అయ్యేలా పూర్తి చేసేది ఏది?\nమొసళ్ళు నోరు తెరిచి నిద్రపో____________.
+X: are able = పోగలవు – సరిచూడగల వాస్తవం. సంతోషం, ఇష్టం, సంకోచం మనకు తెలియవు.
+E: 'are able' can be checked, so it is a fact. We cannot know if they are happy or hesitant.
+#7e-59
+T: ఖాళీలను సరిగ్గా నింపే పదాల జత ఏది?\n__________ లేడీబర్డ్ __________ బ్లూబాటిల్ పక్షి కాదు: ___ the ladybird ___ the bluebottle is a bird.
+X: రెండూ కీటకాలే: Neither ... nor = ఇదీ కాదు, అదీ కాదు.
+E: Both are insects, so 'Neither ... nor'.
+#7e-60
+T: స్పెల్లింగ్ ⟪తప్పుగా⟫ ఉన్న పదం ఏది?
+X: బ్రిటిష్ ఇంగ్లీషులో quarrelled – రెండు l లు.
+E: In British English it is 'quarrelled' with double l.
+#7e-61
+T: 'దుర్మార్గమైన', 'రెండు చివరల మధ్య (సగటు)' – రెండు అర్థాలూ ఉన్న పదం ఏది?
+X: mean = నీచమైన; the mean = సగటు, మధ్యస్థం.
+E: 'mean' can be unkind, and 'the mean' is the average.
+#7e-62
+T: 'గట్టిగా బిగించనిది,\nకనిపించేంత దూరం చివరి భాగం.'\nమొదటి వరుస సమాస పదంలో మొదటి భాగానికి, రెండవది రెండవ భాగానికి సూచన. ఆ సమాస పదం ఏది?
+X: Not held tight = LOOSE (వదులు); farthest part = END (చివర): LOOSE-END.
+E: Not held tight = LOOSE; the farthest part = END: LOOSE-END.
+#7e-63
+T: '⟦కొరకడం (biting)⟧' ను నేరుగా సూచించ⟪ని⟫ పదం ఏది?
+X: nibble, gnaw, chomp – కొరికే రకాలు. consume = తినేయడం/వాడేయడం.
+E: nibble, gnaw and chomp are ways of biting. 'consume' means to eat or use up.
+#7e-64
+T: ఇచ్చిన వాక్యానికి సమానార్థం ఉన్నది ఏది?\nIf you do not take heed, you will again be put to shame. (జాగ్రత్తపడకపోతే మళ్ళీ సిగ్గుపడాల్సి వస్తుంది.)
+X: If ... not = Unless. Unless తర్వాత మళ్ళీ not రాదు.
+E: If ... not = Unless, and no second 'not' after it.
+#7e-65
+T: ఇచ్చిన వాక్యానికి సమానార్థం ఉన్నది ఏది?\nAs soon as Monica saw the finishing line, she decided to make a final effort to complete the race first. (ముగింపు గీత చూడగానే మోనికా ముందుగా పూర్తి చేయడానికి చివరి ప్రయత్నం చేయాలనుకుంది.)
+X: No sooner did + కర్త + see ... than – than తప్పనిసరి, did తో మూల రూపం see.
+E: The pattern is: No sooner did + subject + see ... than.
+#7e-66
+T: ఇచ్చిన వాక్యానికి సమానార్థం ఉన్నది ఏది?\nThe dancer is not allowed to sing or speak. (నర్తకి పాడకూడదు, మాట్లాడకూడదు – అనుమతి లేదు.)
+X: is forbidden = అనుమతి లేదు. refrains = తానే మానుకోవడం; prefers to avoid = ఇష్టపడకపోవడం.
+E: 'is forbidden' means not allowed. 'refrains' and 'prefers to avoid' are one's own choice.
