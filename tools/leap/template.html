@@ -339,7 +339,7 @@ function sayQ(it,ord,ex){
 /* ---------- question html ---------- */
 const IB={},IMS=n=>{const c=n.split('.')[0];if(!IB[c])IB[c]=JSON.parse(document.getElementById('im'+c).textContent);return IB[c][n]};
 const img=(n,c,mx)=>{if(n=='X')return '<div class="nox">🖼️ బొమ్మ PDF లో లేదు</div>';const d=IMS(n),k=Math.min(1.4,560/d[1]);return `<img class="${c||'fig'}" style="--w:${Math.round(d[0]*k)}px;${mx?`--m:${Math.round(d[0]/mx*100)}%;`:''}aspect-ratio:${d[0]}/${d[1]}" src="data:image/webp;base64,${d[2]}" alt="ప్రశ్న బొమ్మ">`};
-const imi=n=>{if(n=='X')return '<span class="nox">?</span>';const d=IMS(n);return `<img class="ii" style="height:${(d[1]/(d[1]>15?8.5:12)).toFixed(2)}em" src="data:image/webp;base64,${d[2]}" alt="">`};
+const imi=n=>{if(n=='X')return '<span class="nox">?</span>';const d=IMS(n);return `<img class="ii" style="width:${(d[0]/(d[1]>15?8.5:12)).toFixed(2)}em;height:auto;aspect-ratio:${d[0]}/${d[1]}" src="data:image/webp;base64,${d[2]}" alt="">`};
 function segs(s,F){let h=[],i=0;String(s).replace(/⟨(\d+)⟩/g,(m,n,at)=>{h.push([s.slice(i,at).trim(),0]);h.push(['',+n]);i=at+m.length});h.push([s.slice(i).trim(),0]);return h}
 const lc=s=>/[\u0c00-\u0c7f]/.test(s)?'te':/[\u0900-\u097f]/.test(s)?'hi':'en';
 function rich(s,F,c,en){return segs(s).map(g=>g[1]?(F[g[1]-1]?img(F[g[1]-1]):''):g[0]?`<div class="${c}" ${en?`lang="${lc(g[0])}"`:''}>${txt(g[0],F)}</div>`:'').join('')}
