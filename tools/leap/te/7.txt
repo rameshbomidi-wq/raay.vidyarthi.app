@@ -1819,3 +1819,231 @@ E: The pattern is: No sooner did + subject + see ... than.
 T: ఇచ్చిన వాక్యానికి సమానార్థం ఉన్నది ఏది?\nThe dancer is not allowed to sing or speak. (నర్తకి పాడకూడదు, మాట్లాడకూడదు – అనుమతి లేదు.)
 X: is forbidden = అనుమతి లేదు. refrains = తానే మానుకోవడం; prefers to avoid = ఇష్టపడకపోవడం.
 E: 'is forbidden' means not allowed. 'refrains' and 'prefers to avoid' are one's own choice.
+#7e-67
+T: ఇచ్చిన వాక్యానికి సమానార్థం ఉన్నది ఏది?\nShe is one of the few students who writes well. (బాగా రాసే కొద్దిమంది విద్యార్థుల్లో ఆమె ఒకరు.)
+X: కొద్దిమందే బాగా రాస్తారు, ఆమె వారిలో ఒకరు: చాలామంది కంటే బాగా రాస్తుంది.
+E: Only a few write well and she is one of them, so she writes better than most.
+#7e-68
+T: గీత గీసిన పదాలకు బదులుగా సరైనది ఎంచుకోండి.\nఅది ⟦touch-and-go⟧ శస్త్రచికిత్స కాబోతోంది; కాబట్టి తెలిసిన బంధువులందరూ వాళ్ళను చూడడానికి వెళ్ళారు.
+X: touch-and-go = ఫలితం ఏమవుతుందో తెలియని, ప్రమాదకరమైన = very risky.
+E: 'touch-and-go' means risky, with an uncertain result.
+#7e-69
+T: గీత గీసిన పదాలకు బదులుగా సరైనది ఎంచుకోండి.\nపరీక్షలకు ఆరు వారాలే ఉంది; అందుకే సునీల్ ⟦keep his nose to the grindstone⟧ చేయడానికి ప్రయత్నిస్తున్నాడు.
+X: keep one's nose to the grindstone = ఆపకుండా కష్టపడి పనిచేయడం.
+E: 'to keep one's nose to the grindstone' means to go on working very hard.
+#7e-70
+T: గీత గీసిన పదాల సరైన అర్థం ఎంచుకోండి.\nఆ విషయంలో నిపుణురాలు ఆమె ఒక్కతే కాబట్టి ⟦pick her brains⟧ చేస్తానని మెరీనా స్నేహితురాలితో చెప్పింది.
+X: pick someone's brains = బాగా తెలిసినవారిని అడిగి సమాచారం తెలుసుకోవడం.
+E: 'to pick someone's brains' means to ask for information from a person who knows.
+#7e-71
+T: ''But they need to be penalised,'' said the Class Monitor. ("కానీ వాళ్ళకు శిక్ష పడాలి" అన్నాడు క్లాస్ లీడర్.)\nదీన్ని సరిగ్గా Indirect లో చెప్పేది ఏది?
+X: But – అభ్యంతరం: protested saying that; need → needed.
+E: 'But' shows protest: 'protested saying that'; need → needed.
+#7e-72
+T: '⟦ఒక పని/ప్రణాళిక (an undertaking)⟧' అనే అర్థం, '⟦తెరపై వేయు (flash onto a screen)⟧' అనే క్రియార్థం రెండూ ఉన్న పదం ఏది?
+X: a project = ప్రాజెక్టు; to project = తెరపై బొమ్మ వేయడం.
+E: A 'project' is a planned piece of work, and 'to project' is to throw a picture on a screen.
+#7e-73
+T: '⟦gingerly⟧' కు వ్యతిరేక పదం ఏది?
+X: gingerly = చాలా జాగ్రత్తగా. వ్యతిరేకం recklessly = అజాగ్రత్తగా.
+E: 'gingerly' means very carefully. The opposite is 'recklessly'.
+#7e-74
+T: సాధారణంగా '⟦for⟧' తో ⟪రాని⟫ క్రియ ఏది?
+X: ask for, pay for, wait for అంటాం. bother with/about అంటాం.
+E: We say ask for, pay for and wait for, but 'bother with' or 'bother about'.
+#7e-75
+T: వాక్యాన్ని పూర్తి చేసే సరైనది ఎంచుకోండి.\n'⟦ఒకరికొకరు పూర్తిగా భిన్నమైన⟧' ఇద్దరు వ్యక్తులు __________.
+X: like chalk and cheese = అసలు పోలిక లేనివాళ్ళు. as thick as thieves = ప్రాణ స్నేహితులు.
+E: 'like chalk and cheese' means completely different. 'as thick as thieves' means very close friends.
+#7e-76
+T: వాక్యాన్ని పూర్తి చేసే సరైనది ఎంచుకోండి.\n'⟦అప్పులు లేకుండా చిన్న వ్యాపారంలో నిలదొక్కుకోవడానికి ప్రయత్నించే⟧' వ్యక్తి __________ చేయగలడు.
+X: keep one's head above water = (డబ్బు) కష్టాల్లో మునిగిపోకుండా నెట్టుకురావడం.
+E: 'to keep one's head above water' means to just manage with one's money.
+#7e-77
+T: ఆధునిక పరికరాలతో 1900 తర్వాత నమోదైన అతి పెద్ద భూకంపం 1960 మే 22న ⟦చిలీ నగరంలో వచ్చింది; రిక్టర్ స్కేలుపై 9.5⟧.\nగీత గీసిన పదాలను రాసే సరైన పద్ధతి ఏది?
+X: city సాధారణ పదం – చిన్న c; Chile, Richter (శాస్త్రవేత్త పేరు) పెద్ద అక్షరాలు.
+E: 'city' is a common noun – small c; 'Chile' and 'Richter' (a scientist's name) need capitals.
+#7e-78
+T: has / Suresh / accidents / three / bad / June / in / been / since\nకలగాపులగంగా ఉన్న పదాలను అర్థవంతమైన వాక్యంగా అమర్చేది ఏది?
+X: కర్త + has been in + three bad accidents + since June.
+E: Subject + has been in + three bad accidents + since June.
+#7e-79
+T: విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఏది?
+X: B ఆశ్చర్య వాక్యం – ! సరైనది. A ప్రశ్న – ? కావాలి; C ఆజ్ఞ – . కావాలి; D లో కామా, పెద్ద అక్షరం తప్పులు.
+E: B is an exclamation and '!' fits. A is a question and needs '?', C is a command and needs '.', and D has comma and capital mistakes.
+#7e-80
+T: కింది వాక్యాన్ని Reported Speech లో సరిగ్గా రాసింది ఏది?\nబీనా స్నేహితురాలితో, ''నిన్న సాయంత్రం బిజీగా ఉన్నావా?'' అంది.
+X: ప్రశ్న: asked if; were → had been; last evening → the previous evening.
+E: A question: 'asked if'; were → had been; last evening → the previous evening.
+#7e-81
+T: కింది వాక్యాన్ని Direct Speech లో సరిగ్గా రాసింది ఏది?\nఅప్పుడు తన పని చేసుకోనివ్వమని తల్లి కూతుర్ని కోరింది.
+X: requested → Please; let her → let me; then → now.
+E: requested → 'Please'; let her → 'let me'; then → 'now'.
+#7e-82
+T: వార్తాపత్రిక శీర్షికను Passive Voice లో ⟪బాగా⟫ విస్తరించింది ఏది?\nCentre Pulled up for Not Keeping Yamuna Clean (యమునను శుభ్రంగా ఉంచనందుకు కేంద్రానికి మందలింపు)
+X: తాజా వార్త – present perfect passive: has been pulled up.
+E: It is recent news – present perfect passive: 'has been pulled up'.
+#7e-83
+T: విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఏది?
+X: C: Ramesh's, జాబితాలో కామాలు సరైనవి. A students' కావాలి; B your కావాలి; D hours కు ' వద్దు.
+E: C has Ramesh's and the commas in the list right. A needs students', B needs 'your' and D needs no apostrophe in 'hours'.
+#7e-84
+T: సరైన స్పెల్లింగ్ ఎంచుకొని వాక్యాన్ని పూర్తి చేయండి.\n__________ వ్యక్తికి ఏ పని చేసినా వ్యతిరేకత ఎదురవుతుంది.
+X: aggressive (దూకుడైన) – రెండు g లు, రెండు s లు.
+E: 'aggressive' has double g and double s.
+#7e-85
+T: సరైన స్పెల్లింగ్ ఎంచుకొని వాక్యాన్ని పూర్తి చేయండి.\nపొడవైన __________ నింపడానికి చాలా సమయం పడుతుందని కుమార్ గారికి తెలిసింది.
+X: questionnaire (ప్రశ్నావళి) – రెండు n లు, చివర -aire.
+E: 'questionnaire' has double n and ends in -aire.
+#7e-86
+T: విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి. ("ఎంత అందమైన రోజు!" అన్నాడు.)
+X: said తర్వాత కామా; What పెద్ద W; ఆశ్చర్యార్థకం కొటేషన్ లోపల.
+E: A comma after 'said', capital W in 'What' and '!' inside the speech marks.
+#7e-87
+T: వాక్యంలో తప్పు ఉన్న భాగం ఎంచుకోండి.\nThe girl looked at herself in the mirror for the last time and rush out of the house. (ఆ అమ్మాయి చివరిసారి అద్దంలో చూసుకొని ఇంటి నుంచి పరుగెత్తింది.)
+X: looked గత కాలం; రెండవ క్రియ కూడా rushed అని ఉండాలి.
+E: 'looked' is past tense, so the second verb must be 'rushed'.
+#7e-88
+T: వాక్యంలో తప్పు ఉన్న భాగం ఎంచుకోండి.\nDespite of the problems he faced, he enjoyed his journey. (సమస్యలు ఎదురైనా ప్రయాణాన్ని ఆనందించాడు.)
+X: Despite తర్వాత of రాదు: Despite the problems లేదా In spite of the problems.
+E: 'Despite' takes no 'of': 'Despite the problems' or 'In spite of the problems'.
+#7e-89
+T: గీత గీసిన పదానికి బదులుగా ఏది వాడవచ్చు?\nఅతను ⟦వెంటనే⟧ ఉపన్యాసం ఇవ్వగల రకం మనిషి.
+X: at the drop of a hat = ఏ ఆలస్యం లేకుండా, అప్పటికప్పుడే.
+E: 'at the drop of a hat' means at once, without waiting.
+#7e-90
+T: Active Voice లో ఉన్న వార్తా శీర్షిక ఏది?
+X: President Awards Children – కర్త (President) పని చేస్తున్నారు. Reported, Built by, Killed – passive.
+E: In 'President Awards Children' the subject does the action. 'Reported', 'Built by' and 'Killed' are passive.
+#7e-91
+T: కింది వాక్యానికి సరైన Active Voice రూపం ఎంచుకోండి.\nNo anaesthetic, no surgery and no discomfort had been involved in the treatment. (చికిత్సలో మత్తుమందు, శస్త్రచికిత్స, ఇబ్బంది ఏవీ లేవు.)
+X: had been involved (past perfect passive) → had involved: The treatment hadn't involved any...
+E: 'had been involved' (past perfect passive) → 'hadn't involved any'.
+#7e-92
+T: ఇచ్చిన వాక్యాన్ని Reported Speech లో సరిగ్గా రాసింది ఏది?\nమురళి నాన్నతో, ''నా పుట్టినరోజుకు కొత్త చొక్కా కొన్నారా?'' అన్నాడు.
+X: asked if; Have you bought → he had bought; me → him; my → his.
+E: 'asked if'; Have you bought → he had bought; me → him; my → his.
+#7e-93
+T: ఇచ్చిన వాక్యాన్ని Direct Speech లో సరిగ్గా రాసింది ఏది?\nక్రమం తప్పకుండా తినకపోతే పుండ్లు (అల్సర్లు) వస్తాయని డాక్టర్ రోగితో చెప్పారు.
+X: didn't → don't; would → will; said to the patient తర్వాత కామా, that లేదు.
+E: didn't → don't; would → will; a comma after 'patient' and no 'that'.
+#7e-94
+T: గీత గీసిన పదానికి బదులుగా ఏది వాడవచ్చు?\nసుమిత్ ⟦తప్ప (except)⟧ అందరూ పాల్గొన్నారు.
+X: but for = తప్ప.
+E: 'but for' means except.
+#7e-95
+T: వాక్యాన్ని బాగా పూర్తి చేసే పదం ఎంచుకోండి.\nఆమె నైపుణ్యం కంటే __________ చురుకైన క్రీడాకారిణి.
+X: active (విశేషణం) ముందు క్రియా విశేషణం: physically = శారీరకంగా.
+E: Before the adjective 'active' we need an adverb: 'physically'.
+#7e-96
+T: ⟪స్పెల్లింగ్ తప్పు⟫ ఉన్న వాక్యం ఎంచుకోండి.
+X: attendence తప్పు; సరైనది attendance (హాజరు).
+E: 'attendence' is wrong; the correct spelling is 'attendance'.
+#7e-97
+T: ⟪స్పెల్లింగ్ తప్పు⟫ ఉన్న వాక్యం ఎంచుకోండి.
+X: occurrance తప్పు; సరైనది occurrence.
+E: 'occurrance' is wrong; the correct spelling is 'occurrence'.
+#7e-99
+T: వ్యాకరణ పరంగా సరైన వాక్యం ఎంచుకోండి. (మేము భోజనం చేశామా అని అడిగాడు.)
+X: Indirect ప్రశ్న: asked if we had taken – కామా లేదు, కర్త క్రియకు ముందు.
+E: Indirect question: 'asked if we had taken' – no comma, and the subject comes before the verb.
+#7e-100
+T: ఇచ్చిన వాక్యాన్ని Direct Speech లో సరైన విరామ చిహ్నాలతో రాసింది ఏది?\nపోయిన సైకిల్‌ను ఏదో ఒక రోజు, ఎలాగైనా, ఎక్కడో ఒకచోట కనుక్కుంటానని అతను చెప్పాడు.
+X: he said మాటల మధ్యలో వచ్చింది: రెండు భాగాలకూ కొటేషన్లు; మొదటి భాగం చివర కామా లోపల; he said తర్వాత కామా.
+E: 'he said' comes in between: both parts have speech marks, with a comma inside the first and after 'said'.
+#7e-101
+T: '⟦fix⟧' కు '⟦ఏర్పాటు/సిద్ధం చేయడం (arrange)⟧' అనే అర్థం ఏ వాక్యంలో ఉంది?
+X: fix dinner = భోజనం సిద్ధం చేయడం. A అతికించు, B బాగుచేయు, C ఇబ్బంది.
+E: 'fix dinner' means to arrange it. In A it means attach, in B repair and in C trouble.
+#7e-103
+T: Interviewer (to Shah Rukh Khan): You have been ranked Number One in films for nearly a decade now. (దాదాపు పదేళ్ళుగా మీరు సినిమాల్లో నంబర్ వన్‌గా ఉన్నారు.)\nదీన్ని Indirect రూపంలో సరిగ్గా రాసింది ఏది?
+X: You → he; have been → had been; now → then.
+E: You → he; have been → had been; now → then.
+#7e-104
+T: Twenty kilometres are not a long distance these days. (ఈ రోజుల్లో ఇరవై కిలోమీటర్లు పెద్ద దూరం కాదు.)\nవాక్యంలో ⟪తప్పు⟫ ఏ భాగంలో ఉంది?\nతప్పు లేకపోతే 'D' ఎంచుకోండి.
+X: మొత్తం దూరాన్ని ఒకే పరిమాణంగా తీసుకుంటాం: is not a long distance.
+E: A distance is taken as one amount, so it is singular: 'is not a long distance'.
+#7e-105
+T: గీత గీసిన పదబంధం అర్థం ఎంచుకోండి.\nపరీక్షలకు ఆరు వారాలే ఉంది; అందుకే సునీల్ ⟦keep his nose to the grindstone⟧ చేయడానికి ప్రయత్నిస్తున్నాడు.
+X: keep one's nose to the grindstone = ఆపకుండా కష్టపడి పనిచేయడం.
+E: 'to keep one's nose to the grindstone' means to go on working very hard.
+#7e-106
+T: వాక్యాన్ని సరిగ్గా పూర్తి చేసేది ఎంచుకోండి.\nపై అధికారి వచ్చేసరికే సమస్య __________.
+X: సమస్య పరిష్కరించబడింది – passive; అధికారి రాకముందే – past perfect: had already been solved.
+E: The problem was solved by someone (passive) before he arrived (past perfect): had already been solved.
+#7e-107
+T: ఇచ్చిన వాక్యానికి సమానార్థం ఉన్నది ఏది?\nPull out the crumb tray and clean it with a brush or cloth. (ట్రేను బయటకు తీసి బ్రష్ లేదా గుడ్డతో శుభ్రం చేయండి.)
+X: ఆజ్ఞ/సూచనకు passive: should be pulled out and cleaned.
+E: An instruction in the passive is: 'should be pulled out and cleaned'.
+#7e-108
+T: ⟦⟪abnormal⟫⟧ లోని ⟦⟪o⟫⟧ శబ్దమే ఏ పదంలో ఉంది?
+X: abnormal, resort – "ఆ" (నార్మల్, రిజార్ట్) శబ్దం. revolt, reopen లో "ఓ"; renovate లో "అ".
+E: 'abnormal' and 'resort' have the long 'or' sound. 'revolt' and 'reopen' have 'oh', and 'renovate' a weak sound.
+#7e-109
+T: ⟪వాక్యం అర్థవంతంగా పూర్తయ్యే పదాల క్రమం ఎంచుకోండి.⟫\n⟪తనకిష్టమైన సంగీత కార్యక్రమం విన్నాక, ఆమె హోంవర్క్‌గా ఇచ్చిన అభ్యాసానికి __________ ఉన్న అధ్యాయాన్ని చదవడానికి __________.⟫
+X: proceeds = ముందుకు సాగుతుంది; precedes = ముందు వస్తుంది.
+E: 'proceeds' means goes on to do; 'precedes' means comes before.
+#7e-110
+T: ⟪సరైన స్పెల్లింగ్ ఉన్న పదం ఎంచుకోండి.⟫\n⟪అనిరుధ్ చాలా ___________ విద్యార్థి; ఏ పని చేపట్టినా కచ్చితమైన ప్రణాళిక పాటిస్తాడు.⟫
+X: meticulous = ప్రతి చిన్న విషయంలో శ్రద్ధ చూపే. మిగిలినవి disciplined, systematic, orderly అని ఉండాలి.
+E: 'meticulous' is spelt correctly. The others should be disciplined, systematic and orderly.
+#7e-111
+T: సరైన స్పెల్లింగ్ ఉన్న పదం ఎంచుకోండి.\nసిద్ధార్థ్ మేనేజింగ్ డైరెక్టర్‌గా బాధ్యతలు తీసుకోగానే అతని _____________ సంస్థ గురించి చాలా సూచనలు ఇచ్చాడు.
+X: predecessor = ఆ పదవిలో ముందు ఉన్నవారు. pre-de-cess-or.
+E: 'predecessor' is the person who held the post before. pre-de-cess-or.
+#7e-112
+T: ⟪కింది వాక్యానికి సమానార్థం ఉన్నది ఎంచుకోండి.⟫\n⟪The school should have sent him away.⟫ (బడి అతన్ని పంపించి ఉండాల్సింది.)
+X: should have + V3 = చేయాల్సింది, కానీ చేయలేదు.
+E: 'should have sent' means it was the right thing to do but was not done.
+#7e-113
+T: ⟪అర్థం మారకుండా కింది వాక్యాన్ని సరిగ్గా చెప్పేది ఎంచుకోండి.⟫\n⟪లలిత, ''ఆ నేరానికి అతనే బాధ్యుడై ఉంటాడు'' అంది.⟫
+X: said → stated; must be → must have been (జరిగిన దాని గురించి ఊహ). may అయితే అర్థం మారుతుంది.
+E: said → stated; must be → must have been. 'may' would change the meaning.
+#7e-114
+T: ⟪పదాలు సరైన క్రమంలో ఉన్నది ఎంచుకోండి.⟫\n⟪I wonder how Gretta knows __________.⟫ (అది ఎంత బరువుందో గ్రెట్టాకు ఎలా తెలుసో!)
+X: వాక్యంలోని ప్రశ్నా భాగం: how much + it + weighs.
+E: In an indirect question the order is: how much + it + weighs.
+#7e-115
+T: విరామ చిహ్నాలు సరిగ్గా ఉన్న వాక్యం ఎంచుకోండి. (ఈ ఏడాది ప్రిన్సిపాల్ తీసుకోవాల్సి వచ్చిన కష్టమైన నిర్ణయాలు చూస్తే, ఆయన రాజీనామా చేయాలనుకోవడంలో ఆశ్చర్యం లేదు.)
+X: it's = it is, he's = he has; మొదటి భాగం ముగిసిన చోట కామా.
+E: it's = it is, he's = he has, and a comma where the first part ends.
+#7e-116
+T: ⟪రెండు వాక్యాలను సరిగ్గా కలిపేది ఎంచుకోండి.⟫\n⟪వాళ్ళు ఆ పట్టణానికి తప్పక వెళ్తారు. ఆ పట్టణం ఎక్కడుందో చాలామందికి తెలియదు.⟫
+X: The location of the town → whose location (దాని యొక్క).
+E: 'The location of the town' becomes 'whose location'.
+#7e-117
+T: వాక్యాన్ని పూర్తి చేసే సరైనది ఎంచుకోండి.\nఅమిషకు కూతురి చదువు విషయంలో టీచర్‌తో __________ (గొడవ) అయింది.
+X: a run-in with = ఒకరితో గొడవ/వాదన.
+E: 'a run-in with' someone means a quarrel with them.
+#7e-118
+T: వాక్యం అర్థానికి సరిపోయేది ఎంచుకోండి.\nమిడ్‌టర్మ్‌లో కష్టమైన పేపరును మాలో ఎవరూ పూర్తి చేయలేకపోయాం; కాబట్టి తర్వాతి స్థాయికి మేము __________.
+X: all in the same boat = అందరం ఒకే కష్ట పరిస్థితిలో ఉన్నాం.
+E: 'in the same boat' means in the same difficult situation.
+#7e-119
+T: 'శతాబ్దాల క్రితం జీవించిన ప్రసిద్ధ భారత శస్త్రవైద్యుడు సుశ్రుతుడు' గురించి ఇంటర్నెట్‌లో వెతకడానికి సరిపోయే పదాలు ఏవి?
+X: ancient medical practices = ప్రాచీన వైద్య పద్ధతులు – కాలం, విషయం రెండూ సరిపోతాయి.
+E: 'ancient medical practices' fits both the time and the subject.
+#7e-120
+T: ⟪వాక్యాన్ని బాగా పూర్తి చేసేది ఎంచుకోండి.⟫\n⟪నేను ఆట స్థలానికి బయలుదేరబోతుండగా __________.⟫
+X: was (గత కాలం): my mum asked if I had already done – indirect ప్రశ్న, past perfect.
+E: 'was' is past: 'my mum asked if I had already done' – an indirect question in the past perfect.
+#7e-121
+T: వాక్యాన్ని బాగా పూర్తి చేసేది ఎంచుకోండి.\n⟪వాళ్ళ కుక్కపిల్ల గత సోమవారం పారిపోయింది. __________ వాళ్ళు దాన్ని చూడలేదు.⟫
+X: since = అప్పటి నుంచి.
+E: 'since' means from that time till now.
+#7e-122
+T: ⟪A quadilateral that has each pair of adjacent sides equal must necessarily be a rhombus.⟫ (ప్రతి జత ఆసన్న భుజాలు సమానంగా ఉన్న చతుర్భుజం తప్పక రాంబస్.)\n⟪పై వాక్యంలో స్పెల్లింగ్ ⟦తప్పుగా⟧ ఉన్న పదం ఏది?⟫
+X: సరైనది quadrilateral (quadri = నాలుగు, lateral = భుజాలు).
+E: The correct spelling is 'quadrilateral' (quadri = four, lateral = sides).
+#7e-123
+T: ⟪వాక్యాన్ని పూర్తి చేసే సరైన స్పెల్లింగ్ గుర్తించండి.⟫\n⟪నా స్నేహితురాలికి జంతువులను చూసుకోవడం ఇష్టం. పెద్దయ్యాక __________ కావాలనుకుంటోంది.⟫
+X: veterinarian = పశు వైద్యుడు/వైద్యురాలు: vet-er-in-ar-ian.
+E: 'veterinarian' (animal doctor): vet-er-in-ar-ian.
+#7e-124
+T: ⟪విరామ చిహ్నాలు ⟦సరిగ్గా⟧ ఉన్నది ఎంచుకోండి.⟫ ("అర్థమైంది, ఇక్కడే వేచి ఉండండి, నా తల్లిదండ్రులను పిలుస్తాను" అన్నాడు అబ్బాయి బాల్కనీ వైపు చూపుతూ.)
+X: మాటలకే కొటేషన్లు; I understand తర్వాత కామా లోపల; రెండవ భాగం Please పెద్ద P తో.
+E: Speech marks only for the words spoken, a comma after 'I understand' and capital P in 'Please'.
+#7e-125
+T: ⟪వాక్యాన్ని బాగా పూర్తి చేసేది ఎంచుకోండి.⟫\n⟪చిన్న విషయాన్ని పెద్దది చేస్తే మీరు __________.⟫
+X: make a mountain out of a molehill = గోరంతను కొండంత చేయడం.
+E: 'to make a mountain out of a molehill' means to make a small thing seem big.
