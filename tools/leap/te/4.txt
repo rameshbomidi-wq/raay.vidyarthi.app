@@ -1190,8 +1190,8 @@ X: 1 పడితే కారు తర్వాతి గడికి వె�
 E: With 1 the car moves to the next space, which says "Go back 3 steps". Going back 3 reaches X.
 #4m1-298
 T: సయ్యద్ పేక ముక్కలతో ఇల్లు కడుతున్నాడు. అతను ఎన్ని ముక్కలు వాడాడు?\n⟨1⟩
-X: ఒక్కో అంతస్తులో ఏటవాలు ముక్కలు, అడ్డ ముక్కలు విడిగా లెక్కించి కూడండి: మొత్తం 26.
-E: Count the slanting cards and the flat cards on each floor and add them: 26.
+X: ఏటవాలు ముక్కలు: 2 + 4 + 6 + 8 = 20. అడ్డంగా ఉన్నవి: 1 + 2 + 3 = 6. మొత్తం 20 + 6 = 26.
+E: Slanting cards: 2 + 4 + 6 + 8 = 20. Flat cards: 1 + 2 + 3 = 6. Total 26.
 #4m1-299
 T: అవరోహణ (పెద్ద నుంచి చిన్న) క్రమంలో సంఖ్యలున్న జాబితా ఏది?
 X: 623 > 326 > 263 > 236.
@@ -3298,8 +3298,8 @@ X: P 0.5 దగ్గర ఉంది. 0.5 + 3.5 = 4, అక్కడ C ఉం�
 E: P is at 0.5. 0.5 + 3.5 = 4, which is point C.
 #4s2-102
 T: ఈ బొమ్మల్లో కప్ప పాదం ఏది?
-X: కప్ప వెనుక పాదంలో పొడవైన వేళ్ళ మధ్య పలుచని పొర ఉంటుంది; ఈదడానికి సాయపడుతుంది.
-E: A frog's foot has long toes with thin skin between them, which helps it to swim.
+X: కప్ప కాలి చివర పొడవైన సన్నని వేళ్ళు ఉంటాయి – B. A బాతు పాదం, D గిట్ట ఉన్న జంతువుది.
+E: A frog's foot has long thin toes – B. A is a duck's webbed foot and D is a hoof.
 #4s2-105
 T: గుంపుకు చెందనిదాన్ని గుర్తించండి.\n⟨1⟩
 O: బాతు | కలువ | తామర | కుందేలు

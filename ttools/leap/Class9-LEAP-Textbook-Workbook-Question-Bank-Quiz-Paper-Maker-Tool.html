@@ -64,7 +64,7 @@ label.ck input{width:24px;height:24px;flex:none;accent-color:var(--p2)}
 .qt{font-size:1.1em;font-weight:600;white-space:pre-line;overflow-wrap:anywhere}
 .qs{color:var(--mut);white-space:pre-line;overflow-wrap:anywhere}
 .qt u{text-decoration-thickness:2px;text-underline-offset:4px}
-.mean{background:#f7f5fb;border-radius:12px;padding:8px 12px;margin-top:8px;white-space:pre-line}
+.mean,.exp{overflow-wrap:anywhere}.mean{background:#f7f5fb;border-radius:12px;padding:8px 12px;margin-top:8px;white-space:pre-line}
 .fig{display:block;max-width:100%;max-height:340px;height:auto;margin:10px 0;border-radius:6px;background:#fff}
 .opts{display:grid;gap:10px;margin-top:14px;grid-template-columns:1fr}
 .opts.im{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -187,7 +187,7 @@ textarea{font:inherit;display:block;width:100%;border:2px solid var(--ln);border
 .po img{max-width:calc(100% - 28px);max-height:84px}
 .po small{display:block;font-size:.88em}
 .pp{border:1.5px solid #000;border-radius:6px;padding:8px 12px;margin:8px 0;white-space:pre-line;break-inside:avoid}
-.ps .mean{background:none;padding:0;margin-top:2px;font-size:.92em}
+.ps .mean,.exp{overflow-wrap:anywhere}.mean{background:none;padding:0;margin-top:2px;font-size:.92em}
 .kt{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));border:1px solid #000;border-width:1px 0 0 1px}
 .kt div{border:1px solid #000;border-width:0 1px 1px 0;padding:3px 7px;font-weight:600}
 .ke{padding:5px 0;border-bottom:1px solid #ccc;break-inside:avoid}
@@ -708,7 +708,7 @@ function optsH(it,ord,o){ // o:{pick,show,btn}
 function expH(it,ord,o){
  const k=ord.indexOf(it.a);let a=`(${L4[k]})`;
  if(!(it.of&&it.of[it.a].length)&&it.o[it.a]!=L4[k])a+=' '+txt(lang=='en'||!it.ot?it.o[it.a]:it.ot[it.a]);
- return `<div class="exp"><h3>✅ సరైన జవాబు: ${a}</h3>${it.u||!it.x?(it.x?`<p>${esc(it.x)}</p>`:''):(lang!='en'?`<p>${esc(it.x)}</p>`:'')+(lang!='te'?`<p class="qs" lang="en">${esc(it.e)}</p>`:'')}</div>`+(o?diagH(it,o.pick):'')+(it.w?`<div class="note">📝 ${esc(it.w)}</div>`:'')}
+ return `<div class="exp"><h3>✅ సరైన జవాబు: ${a}</h3>${it.u||!it.x?(it.x?`<p>${txt(it.x)}</p>`:''):(lang!='en'?`<p>${txt(it.x)}</p>`:'')+(lang!='te'?`<p class="qs" lang="en">${txt(it.e)}</p>`:'')}</div>`+(o?diagH(it,o.pick):'')+(it.w?`<div class="note">📝 ${esc(it.w)}</div>`:'')}
 function pasH(p,open){const y=PS[p];if(y)return `<details class="pas" ${open?'open':''}><summary>📖 ఈ ప్రశ్నకు ఇచ్చిన సమాచారం</summary>${rich(y.h,y.f,'en',1)}${y.te&&lang!='en'?`<div class="mean">🔹 ${esc(y.te)}</div>`:''}</details>`;const x=PAS[p];return `<details class="pas" ${open?'open':''}><summary>📖 ${esc(x.h)} – చదవండి</summary><div class="en" lang="en">${esc(x.en)}</div>${lang!='en'?`<div class="mean">${esc(x.te)}</div>`:''}<button class="btn l" data-sp="${p}" style="margin-top:8px">🔊 వినండి</button><div class="note">📝 ${PNOTE}</div></details>`}
 /* ---------- nav ---------- */
 const NAV=[['home','🏠','హోమ్'],['bank','📚','ప్రశ్నల నిధి (Item Bank)'],['quiz','✍️','క్విజ్ / పరీక్ష'],['paper','📄','ప్రశ్నపత్రం తయారీ'],['make','✏️','నా ప్రశ్న తయారీ'],['train','🎓','మూల్యాంకన శిక్షణ'],['res','📊','ఫలితాలు'],['help','❓','ఎలా వాడాలి']];
